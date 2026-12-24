@@ -1,5 +1,5 @@
 // The opening: draw a loop, see the square inside it, meet the edge of what is known, fall through.
-import '../legacy/experiments.js';
+import '../widgets/experiments.js';
 
 const find = window.MOTU.experiments['inscribed-square'].core.find;
 const $ = (id) => document.getElementById(id);
