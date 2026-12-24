@@ -4,6 +4,8 @@ Sixty-six things nobody can explain, laid out as an ocean you can dive into. Eve
 
 Live at https://themapofunknown.vercel.app
 
+![The map from the side: an island above the waterline and lights on the slopes below, each named and placed by how long it has been open](docs/map.jpg)
+
 ## Run it
 
 You need Node 22 or later.
