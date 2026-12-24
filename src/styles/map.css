@@ -80,7 +80,7 @@ body #depth:not(.on) { opacity: 0; }
 #deepest b { display: block; margin-top: 0.8em; font: 500 clamp(1.1875rem, 1.7vw, 1.5rem)/1.3 var(--sans); letter-spacing: 0; color: var(--magenta-lit); }
 
 /* The title in the sky */
-#welcome { position: fixed; z-index: 3; left: calc(24px + env(safe-area-inset-left)); top: 74px; width: min(420px, 33vw); color: var(--ink); opacity: 0; pointer-events: none; }
+#welcome { position: fixed; z-index: 3; left: calc(24px + env(safe-area-inset-left)); top: 74px; width: min(470px, 34vw); color: var(--ink); opacity: 0; pointer-events: none; }
 #welcome.on { opacity: 1; }
 body:is(.at-intro, .is-reading, .is-chart, .is-deep) #welcome { opacity: 0; }
 #welcome h2 { font: 600 clamp(1.5625rem, 2.35vw, 2.125rem)/1.08 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
