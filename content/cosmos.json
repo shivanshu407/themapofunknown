@@ -9,21 +9,21 @@
       "asked": {
         "year": 1979,
         "approx": false,
-        "who": "Alan Guth, in a notebook at Stanford's accelerator laboratory"
+        "who": "Alan Guth, trying to explain why magnetic monopoles are missing"
       },
-      "scene": "One night in December 1979 Alan Guth, a young physicist on a short contract at Stanford's accelerator laboratory, headed a notebook page “Spectacular realization”. A brief, violent stretching of newborn space would explain why the universe is so smooth and so flat. The idea spread fast among cosmologists. Nobody has yet shown that it happened.",
-      "known": "Opposite ends of the sky have the same temperature to about one part in 100,000, although light has never had time to pass between them. Space is flat to within a fraction of one per cent. Inflation would explain both at a stroke: one small, even patch was blown up to cover everything we see. It also predicts that quantum jitters seeded the galaxies, and that the seeds were slightly stronger on large scales than on small. ESA's Planck satellite measured that slope, and it fits.",
-      "unknown": "Fitting is weaker than proving. Inflation is a large family of models with no agreed field to drive it and no agreed way to start. Its sharpest signature would be a swirl left in the oldest light by primordial gravitational waves. A telescope at the South Pole seemed to find one in 2014, and the signal turned out to be mostly dust in our own galaxy. The benchmark limit now allows such waves less than 3.6 per cent of the strength of the ordinary ripples.",
+      "scene": "On the night of 6 December 1979 Alan Guth, a temporary researcher at Stanford's accelerator laboratory, sat up late over a problem about magnetic monopoles. The next day he wrote \"SPECTACULAR REALIZATION\" above his calculations. A brief, violent stretching of newborn space would explain why the universe is so smooth and so flat. Nobody has yet shown that it happened.",
+      "known": "Opposite ends of the sky have the same temperature to better than one part in 10,000, although light has never had time to pass between them. Space is flat to within a fraction of one per cent. Inflation would explain both at a stroke: one small, even patch was blown up to cover everything we see. It also predicts that quantum jitters seeded the galaxies, and that the seeds were slightly stronger on large scales than on small. ESA's Planck satellite measured that slope, and it fits.",
+      "unknown": "Fitting is weaker than proving. Inflation is a large family of models with no agreed field to drive it and no agreed way to start. Its sharpest signature would be a swirl left in the oldest light by primordial gravitational waves. A telescope at the South Pole seemed to find one in 2014, but most or all of it was dust in our own galaxy. The benchmark limit, at 95 per cent confidence, puts such waves below 3.6 per cent of the power in the galaxy-seeding ripples.",
       "ideas": [
         {
           "id": "slow-rolling-field",
           "name": "A slow-rolling field",
-          "text": "An unknown field held enormous energy, stretched space, then decayed into ordinary matter. One idea accounts for smoothness, flatness and the slope of the ripples. Nobody has seen the field, and the lack of gravitational waves has already ruled out many of its simplest versions."
+          "text": "An unknown field held enormous energy, stretched space, then decayed into ordinary matter. One idea accounts for smoothness, flatness and the slope of the ripples. Nobody has seen the field, and the lack of gravitational waves already counts against many of its simplest versions."
         },
         {
           "id": "bounce",
           "name": "A bounce",
-          "text": "An earlier universe contracted slowly and rebounded, smoothing itself on the way in. That does the same job and predicts almost no primordial gravitational waves, so an empty search suits it. The rebound needs physics that nobody has worked out convincingly."
+          "text": "An earlier universe contracted slowly and rebounded, smoothing itself on the way in. That does the same job and predicts almost no primordial gravitational waves, so an empty search suits it. The rebound needs exotic energy or a change to Einstein's gravity, and no version is agreed."
         },
         {
           "id": "mirror-universe",
@@ -31,17 +31,17 @@
           "text": "Latham Boyle, Kieran Finn and Neil Turok proposed that the big bang was a mirror, with time and antimatter running the other way behind it. No inflating field is needed. Their account of where the ripples came from is young and little tested."
         }
       ],
-      "settle": "Swirls of polarised light, called B-modes, seen across the whole sky and in several colours so that dust can be ruled out. Finding them would come close to proof. Failing to find them would leave inflation alive, because some versions make almost none.",
+      "settle": "Swirls of polarised light, called B-modes, seen across the whole sky and in several colours so that dust can be ruled out. Finding them would be the strongest evidence yet. Failing to find them would leave inflation alive, because some versions make almost none.",
       "next": {
         "when": "2036",
-        "what": "Planned launch of LiteBIRD, a Japanese-led satellite that will map the whole sky for swirls left by primordial gravitational waves.",
+        "what": "Planned launch, in Japan's 2036 fiscal year, of LiteBIRD, a satellite to test inflation by seeking swirls left by primordial gravitational waves.",
         "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/future/litebird.html"
       },
       "working": [
         {
           "who": "BICEP/Keck, South Pole",
           "what": "Separating the faint swirls in the oldest light from the glow of dust in our galaxy.",
-          "url": "https://arxiv.org/html/2509.21648v1"
+          "url": "https://arxiv.org/abs/2509.21648v1"
         },
         {
           "who": "Simons Observatory, Chile",
@@ -60,7 +60,7 @@
           "title": "BICEP/Keck XIII: Improved Constraints on Primordial Gravitational Waves",
           "by": "BICEP/Keck Collaboration",
           "year": 2021,
-          "url": "https://arxiv.org/pdf/2110.00483"
+          "url": "https://arxiv.org/abs/2110.00483"
         },
         {
           "title": "Planck 2018 results. VI. Cosmological parameters",
@@ -69,28 +69,28 @@
           "url": "https://arxiv.org/abs/1807.06209v3"
         },
         {
-          "title": "Planck: gravitational waves remain elusive",
-          "by": "European Space Agency",
-          "year": 2015,
-          "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_gravitational_waves_remain_elusive"
+          "title": "The growth of inflation",
+          "by": "Symmetry Magazine",
+          "year": 2004,
+          "url": "https://www.symmetrymagazine.org/article/december-2004january-2005/growth-inflation"
         },
         {
-          "title": "CPT-Symmetric Universe",
+          "title": "The Big Bang, CPT, and neutrino dark matter",
           "by": "Latham Boyle, Kieran Finn and Neil Turok",
           "year": 2018,
           "url": "https://arxiv.org/abs/1803.08930v2"
         },
         {
-          "title": "Before the Big Bang",
-          "by": "MIT Technology Review",
-          "year": 2003,
-          "url": "https://www.technologyreview.com/2003/02/01/234514/before-the-big-bang"
+          "title": "TASI Lectures on Early Universe Cosmology: Inflation, Baryogenesis and Dark Matter",
+          "by": "James Cline",
+          "year": 2018,
+          "url": "https://arxiv.org/abs/1807.08749"
         }
       ],
       "doors": [
         {
           "to": "magnetic-monopoles",
-          "why": "Guth came to inflation while asking why nobody finds magnetic monopoles. Many unified theories say the big bang made swarms of them, and inflation would have thinned them to almost none. Finding monopoles in large numbers would make inflation hard to keep."
+          "why": "Guth found inflation while puzzling over missing magnetic monopoles. Grand unified theories say the big bang made swarms of them, and inflation would have thinned them to almost none. Finding heavy monopoles in large numbers would mean the thinning failed, or that they were made afterwards."
         },
         {
           "to": "cosmic-size",
@@ -98,11 +98,11 @@
         },
         {
           "to": "quantum-gravity",
-          "why": "If inflation left gravitational waves behind, they began as quantum jitters of space itself. Seeing them would be the first sign that gravity obeys quantum rules, which is the working assumption behind every attempt at a theory of quantum gravity."
+          "why": "If inflation left gravitational waves behind, they began as quantum jitters of space itself. Some physicists argue that seeing them would be the first direct evidence that gravity obeys quantum rules, the working assumption behind most attempts at a theory of quantum gravity."
         },
         {
           "to": "beginning",
-          "why": "Inflation moves the puzzle of a beginning without removing it. A 2003 theorem showed that a universe always expanding on average cannot have done so for ever, so even an inflating universe needs something before it."
+          "why": "Inflation moves the puzzle of a beginning without removing it. A 2003 theorem showed that a universe always expanding on average cannot have done so for ever, so even an inflating universe needs some other physics at its start."
         }
       ],
       "checked": "2026-12-24"
@@ -118,9 +118,9 @@
         "approx": false,
         "who": "Fritz Zwicky, weighing the Coma cluster of galaxies"
       },
-      "scene": "In 1933 Fritz Zwicky, a Swiss astronomer working in California, looked at how fast the galaxies in the Coma cluster were moving. They were going far too quickly for the stars he could see to hold them together. He gave the missing stuff a name, dunkle Materie, and the puzzle then lay mostly ignored for decades.",
+      "scene": "In 1933 Fritz Zwicky, a Swiss astronomer working in California, looked at how fast the galaxies in the Coma cluster were moving. They were going far too quickly for the stars he could see to hold them together. He called the missing stuff dunkle Materie, dark matter, and for decades few astronomers took the idea up.",
       "known": "Whatever it is, there is about five times as much of it as of all the atoms put together. It holds galaxies together, bends the light of things behind it and left its print on the oldest light in the sky. Particles of it may be drifting through you now. LUX-ZEPLIN, a tank of liquid xenon almost a mile under South Dakota, has looked harder than anyone. The analysis it released in December 2025, covering 417 days of data, found none.",
-      "unknown": "Every sign of dark matter so far comes from its gravity, and gravity weighs things without saying what they are. The obvious answer, ordinary matter too dim to see, fails because the first nuclear reactions in the universe fix how many atoms there can be. In September 2026 LUX-ZEPLIN reported a single energetic collision that its known backgrounds struggle to explain, at 2.6 sigma. A discovery needs 5. The team says plainly that it is not claiming dark matter, and only more data will tell.",
+      "unknown": "Every sign of dark matter so far comes from its gravity, and gravity weighs things without saying what they are. The obvious answer, ordinary matter too dim to see, fails because the first nuclear reactions in the universe fix how many atoms there can be. In September 2026 LUX-ZEPLIN reported a single energetic collision that its known backgrounds struggle to explain, at 2.6 sigma. A discovery, safe from flukes, needs 5. The team says plainly that it is not claiming dark matter, and only more data will tell.",
       "ideas": [
         {
           "id": "wimps",
@@ -135,7 +135,7 @@
         {
           "id": "primordial-black-holes",
           "name": "Primordial black holes",
-          "text": "Black holes formed in the first moments of time would need no new particle. Watching Andromeda's stars for sudden brightenings has ruled out a wide band of masses as the whole answer. A gap remains for black holes about as heavy as asteroids."
+          "text": "Black holes formed in the first moments of time would need no new particle. In 2026 one team reported 12 possible sightings against Andromeda's stars; another says they are ordinary variable stars. Such searches rule out many masses, but ones as heavy as asteroids remain possible."
         },
         {
           "id": "different-gravity",
@@ -146,7 +146,7 @@
       "settle": "The same signal caught repeatedly in detectors made of different materials, rising and falling as Earth circles the Sun. Failing that, enough tiny black holes seen passing in front of stars to make up the whole missing weight.",
       "next": {
         "when": "2028",
-        "what": "LUX-ZEPLIN is due to pass 1,000 days of searching, more than double the total behind its 2025 result.",
+        "what": "LUX-ZEPLIN is due to have collected more than 1,000 days of data, over twice the total behind its 2025 result.",
         "url": "https://newscenter.lbl.gov/2025/12/08/lz-sets-a-worlds-best-in-the-hunt-for-galactic-dark-matter/"
       },
       "working": [
@@ -158,7 +158,7 @@
         {
           "who": "XENONnT, Gran Sasso, Italy",
           "what": "Hunting the same heavy particles in a separate tank of xenon under a mountain.",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/41385687/"
+          "url": "https://arxiv.org/abs/2502.18005"
         },
         {
           "who": "ADMX, Seattle",
@@ -166,12 +166,7 @@
           "url": "https://arxiv.org/html/2504.07279v2"
         }
       ],
-      "help": [
-        {
-          "what": "Look for gravitational lenses in Euclid images with Space Warps. Lenses show where mass lies, seen or unseen.",
-          "url": "https://www.zooniverse.org/projects/aprajita/space-warps-esa-euclid"
-        }
-      ],
+      "help": [],
       "sources": [
         {
           "title": "The Redshift of Extragalactic Nebulae (1933), English translation",
@@ -198,16 +193,16 @@
           "url": "https://newscenter.lbl.gov/2026/09/01/lz-sees-surprising-result-in-search-for-dark-matter/"
         },
         {
-          "title": "Microlensing constraints on primordial black holes with the Subaru/HSC Andromeda observation",
-          "by": "Hiroko Niikura and colleagues",
-          "year": 2019,
-          "url": "https://arxiv.org/abs/1701.02151"
+          "title": "Eppur non si trovano Vol. 2: No Planetary-mass Primordial Black Holes toward the Andromeda Galaxy",
+          "by": "Przemek Mróz and Andrzej Udalski",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2604.00111"
         }
       ],
       "doors": [
         {
           "to": "early-black-holes",
-          "why": "If any of the first giant black holes was born in the opening moments of time, before stars, then such relics exist and smaller ones could supply some of the dark matter. If those giants all grew from collapsing gas, that hint disappears."
+          "why": "If any of the first giant black holes was born in the opening moments of time, before stars, then such relics exist and smaller ones could supply some of the dark matter. If those giants all grew from collapsing gas, that support disappears."
         },
         {
           "to": "neutrino-mass",
@@ -235,9 +230,9 @@
         "approx": false,
         "who": "Two rival supernova teams, led by Saul Perlmutter and by Brian Schmidt with Adam Riess"
       },
-      "scene": "In 1998 two rival teams of astronomers were measuring how quickly gravity was slowing the expansion of space. They used exploding stars as lamps of known brightness. More than fifty of the distant ones looked too faint, which put them too far away. The expansion was speeding up, and neither team could find a mistake.",
-      "known": "Whatever drives the speed-up accounts for roughly 70 per cent of the energy in the universe today. The simplest answer is Einstein's cosmological constant: empty space holds a fixed energy that never thins out. DESI, an instrument on a telescope in Arizona, tested that in 2025 with a map of more than 14 million galaxies and quasars. Joined to other data, the map preferred a dark energy that has weakened with time, by between 2.8 and 4.2 sigma depending on the supernovae used.",
-      "unknown": "Physicists usually ask for 5 sigma before they claim a discovery, and the strongest form of the hint has shrunk. When the Dark Energy Survey recalibrated its supernovae, 4.2 sigma became 3.2. So nobody can yet say whether dark energy changes. A bolder claim, that the ages of exploding stars have fooled us and nothing is speeding up, has been firmly contested. The plain constant has its own trouble: quantum theory predicts a value absurdly too large.",
+      "scene": "In 1998 two rival teams of astronomers were measuring how quickly gravity was slowing the expansion of space. They used exploding stars as lamps of known brightness. More than fifty of the distant ones looked too faint, which put them too far away. The expansion was speeding up, and neither team could find an error to explain it away.",
+      "known": "Whatever drives the speed-up accounts for roughly 70 per cent of the energy in the universe today. The simplest answer is Einstein's cosmological constant: empty space holds a fixed energy that never thins out. DESI, an instrument on a telescope in Arizona, tested that in 2025 with a map of more than 14 million galaxies and quasars. Joined to other data, the map preferred a dark energy that has weakened with time. The hint came out at 2.8 to 4.2 sigma, a measure of how unlikely a fluke is, depending on the supernovae used.",
+      "unknown": "Physicists usually want 5 sigma before claiming a discovery, and the strongest form of the hint has shrunk. When the Dark Energy Survey recalibrated its supernovae, 4.2 sigma became 3.2, and DESI's July 2026 update gives 3.0 to 3.5. Nobody can yet say whether dark energy changes. A bolder claim, that the ages of exploding stars have fooled us and nothing is speeding up, has been firmly contested. The plain constant has its own trouble: quantum theory predicts an absurdly large value.",
       "ideas": [
         {
           "id": "cosmological-constant",
@@ -247,12 +242,12 @@
         {
           "id": "fading-field",
           "name": "A fading field",
-          "text": "A field filling space could be running down, as the DESI map hints. The best fits have it crossing a line that the simplest fields cannot cross, so either the true theory is richer or the data mislead."
+          "text": "A field filling space could be running down, as the DESI map hints. DESI's best fits have it crossing a line that the simplest fields cannot cross. Some physicists answer that a simple field fits well enough. Others suspect a richer theory, or misleading data."
         },
         {
           "id": "faulty-yardstick",
           "name": "A flaw in the yardsticks",
-          "text": "Supernovae recorded by different telescopes must be matched very precisely, and a small slip would look like change. Recalibration has already weakened the hint. Yet DESI's map and the oldest light show a milder pull the same way with no supernovae at all."
+          "text": "Supernovae recorded by different telescopes must be matched very precisely, and a small slip would look like change. Recalibrating one survey has already weakened the hint. Yet DESI's map and the oldest light pull the same way, at 2.7 sigma, with no supernovae at all."
         },
         {
           "id": "gravity-at-distance",
@@ -262,7 +257,7 @@
       ],
       "settle": "The same change appearing past 5 sigma in at least two independent methods, such as galaxy maps and supernovae with agreed calibration. A result that hugs the constant would be harder to finish, since a smaller change could always hide inside the errors.",
       "next": {
-        "when": "June 2027",
+        "when": "Mid-2027",
         "what": "First cosmology release from ESA's Euclid, testing dark energy with the shapes and positions of galaxies.",
         "url": "https://www.cosmos.esa.int/web/euclid/dr1-timeline"
       },
@@ -275,11 +270,11 @@
         {
           "who": "Dark Energy Survey",
           "what": "Combining supernovae, lensing and galaxy clustering from its complete six-year survey.",
-          "url": "https://arxiv.org/pdf/2605.27221"
+          "url": "https://arxiv.org/abs/2605.27221"
         },
         {
           "who": "Roman Space Telescope, NASA",
-          "what": "Launched in August 2026 to find distant supernovae and map galaxies in infrared light.",
+          "what": "Launched in August 2026 to explore dark energy and dark matter across vast swathes of sky.",
           "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
         }
       ],
@@ -304,10 +299,10 @@
           "url": "https://eprints.lancs.ac.uk/id/eprint/237908/"
         },
         {
-          "title": "Is Dark Energy Getting Weaker? New Evidence Strengthens the Case.",
-          "by": "Quanta Magazine",
-          "year": 2025,
-          "url": "https://www.quantamagazine.org/is-dark-energy-getting-weaker-new-evidence-strengthens-the-case-20250319/"
+          "title": "DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints",
+          "by": "DESI Collaboration",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2607.27410"
         },
         {
           "title": "The Nobel Prize in Physics 2011: press release",
@@ -349,11 +344,11 @@
       "asked": {
         "year": 1933,
         "approx": true,
-        "who": "Paul Dirac, ending his Nobel lecture with stars made of antimatter"
+        "who": "Paul Dirac, imagining stars of antimatter in his Nobel lecture"
       },
-      "scene": "In Stockholm in December 1933 Paul Dirac, aged 31, ended his Nobel lecture by wondering aloud. His equation treated matter and antimatter as equals. It might then be an accident that Earth is built from one and not the other, he said, and half the stars might be the other way round.",
+      "scene": "Paul Dirac used his Nobel lecture in 1933 to wonder aloud. His equation treated matter and antimatter as equals. It might then be an accident that Earth is built from one and not the other, he said, and half the stars might be the other way round. No telescope of the day could have told the two kinds apart.",
       "known": "No such stars have been found. Where a region of antimatter touched ours the border would glow in gamma rays, and no such borders show. Yet the big bang should have made both kinds equally, and they destroy each other on contact. About one particle in a billion survived, and everything we see is built from that remainder. In 1967 Andrei Sakharov listed what any explanation needs. One item is a law of nature that treats matter and antimatter slightly differently.",
-      "unknown": "The laws do differ, by too little. In 2025 the LHCb experiment at CERN saw the difference for the first time in baryons, the family that includes the proton: 2.45 per cent in one kind of decay. Add up every such effect in the known laws and the universe should still be almost empty. Physicists call the missing process baryogenesis, which names the event and explains nothing. Nobody knows which particles tipped the balance, or when.",
+      "unknown": "The laws do treat matter and antimatter differently, by too little. In 2025 the LHCb experiment at CERN saw the difference for the first time in baryons, the family that includes the proton: 2.45 per cent in one kind of decay. Add up every such effect in the known laws and the universe should still be almost empty. Physicists call the missing process baryogenesis, which names the event and explains nothing. Nobody knows which particles tipped the balance, or when.",
       "ideas": [
         {
           "id": "leptogenesis",
@@ -368,14 +363,14 @@
         {
           "id": "hidden-antimatter",
           "name": "Antimatter in hiding",
-          "text": "Whole regions of antimatter could lie beyond our view, or a few antistars nearer home. A handful of possible antihelium nuclei recorded on the Space Station keeps the idea alive. None is confirmed, and nobody knows what would have sorted the two apart."
+          "text": "Whole regions of antimatter could lie beyond our view, or a few antistars nearer home. About ten possible antihelium nuclei recorded on the Space Station keep the idea alive. None is confirmed, and nobody knows what would have sorted the two apart."
         }
       ],
       "settle": "No experiment can replay the event. The strongest case would join a clear difference between neutrinos and antineutrinos to proof that a neutrino is its own antiparticle. A collider finding the particles needed for a boiling early universe would favour the rival.",
       "next": {
-        "when": "2028",
-        "what": "Japan's Hyper-Kamiokande is due to start, comparing neutrinos with antineutrinos in far greater numbers than before.",
-        "url": "https://www.u-tokyo.ac.jp/focus/en/articles/z0208_00226.html"
+        "when": "June 2028",
+        "what": "Japan's Hyper-Kamiokande is due to start taking data, comparing neutrinos with antineutrinos in far greater numbers than before.",
+        "url": "https://www.kek.jp/wp-content/uploads/2026/07/2026KEK_SAC_Final.pdf"
       },
       "working": [
         {
@@ -386,11 +381,11 @@
         {
           "who": "T2K, Japan, and NOvA, United States",
           "what": "Pooling two neutrino beams to look for a difference between neutrinos and antineutrinos.",
-          "url": "https://www.icrr.u-tokyo.ac.jp/en/news/17245/"
+          "url": "https://arxiv.org/abs/2510.19888"
         },
         {
           "who": "ALPHA, CERN",
-          "what": "Trapping antihydrogen and measuring its energy levels, to compare them with those of ordinary hydrogen.",
+          "what": "Measuring the energy levels of antihydrogen ever more finely, to compare them with those of ordinary hydrogen.",
           "url": "https://science.ubc.ca/news/2026-06/ubc-researchers-help-measure-tiny-energy-gap-antimatter-improved-precision"
         }
       ],
@@ -403,10 +398,10 @@
           "url": "https://arxiv.org/pdf/2503.16954"
         },
         {
-          "title": "Joint neutrino oscillation analysis from the T2K and NOvA experiments",
-          "by": "T2K and NOvA Collaborations",
-          "year": 2025,
-          "url": "https://eprints.whiterose.ac.uk/id/eprint/234025/1/s41586-025-09599-3.pdf"
+          "title": "Fireball anti-nucleosynthesis",
+          "by": "Michael Fedderke and colleagues",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2402.15581"
         },
         {
           "title": "The matter-antimatter asymmetry problem",
@@ -421,10 +416,10 @@
           "url": "https://arxiv.org/pdf/astro-ph/9707087"
         },
         {
-          "title": "Paul A.M. Dirac: Nobel Prize in Physics 1933",
-          "by": "Nobel Foundation",
-          "year": 1933,
-          "url": "https://www.nobelprize.org/prizes/physics/1933/dirac"
+          "title": "Gravitational matter-antimatter impact interactions (quotes Dirac's Nobel lecture)",
+          "by": "Klaus Wilhelm and Bhola Dwivedi",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2203.15512"
         }
       ],
       "doors": [
@@ -442,7 +437,7 @@
         },
         {
           "to": "cosmic-rays",
-          "why": "If stars made of antimatter exist, their debris should turn up among the cosmic rays as antihelium. One confirmed nucleus would overturn the usual view that the antimatter is gone. Years of catching none make hidden antimatter harder to believe in."
+          "why": "If stars made of antimatter exist, their debris should turn up among the cosmic rays as antihelium. Ordinary collisions almost never make its heavy form, so one confirmed nucleus would shake the view that the antimatter is gone. Years without one make hidden antimatter harder to believe in."
         }
       ],
       "checked": "2026-12-24"
@@ -456,9 +451,9 @@
       "asked": {
         "year": 1854,
         "approx": false,
-        "who": "Hermann von Helmholtz, in a public lecture in Königsberg"
+        "who": "Hermann von Helmholtz, in a popular lecture in Königsberg"
       },
-      "scene": "In 1854 Hermann von Helmholtz, then a professor of physiology in Königsberg, gave a public lecture that followed the new science of heat to its end. Every engine wastes some warmth. Let that run on for long enough, he said, and the whole universe settles at one temperature, after which nothing can happen.",
+      "scene": "In February 1854 Hermann von Helmholtz, a German physician and physicist, gave a popular lecture in Königsberg that followed the new science of heat to its end. Every engine wastes some warmth. Let that run on for long enough, he said, and the whole universe settles at one temperature, after which nothing can happen.",
       "known": "The universe is about 13.8 billion years old and its expansion is speeding up. If dark energy stays constant, the forecast is long and cold. The last small stars burn out after some 100 trillion years. Galaxies come apart. The black holes left behind evaporate over spans as long as 10 to the power 100 years, a one followed by a hundred zeros. A universe like that never quite stops. It runs out of differences, and the whole age of starlight is its opening moment.",
       "unknown": "That forecast rests on one assumption: that dark energy will behave for ever as it does now. Nobody knows what dark energy is, so nobody can promise. Hints in 2025 that it is weakening reopened older endings, and a recalibration of the supernova data then took some force out of the hints. Better measurements only sharpen the past. A field that has barely moved since the big bang could still start to roll.",
       "ideas": [
@@ -475,19 +470,19 @@
         {
           "id": "big-rip",
           "name": "The big rip",
-          "text": "If dark energy grew denser with time it would in the end pull apart galaxies, planets and atoms. The equations allow it. Most physicists doubt it, because energy of that kind tends to make empty space itself unstable."
+          "text": "If dark energy kept growing denser without limit, it would in the end pull apart galaxies, planets and atoms. The equations allow it. Theorists are wary, because the simplest ways of building such energy make empty space itself unstable."
         },
         {
           "id": "vacuum-decay",
           "name": "A collapse of the vacuum",
-          "text": "The measured Higgs mass suggests that empty space may not be in its lowest state. A bubble of the true one would spread at almost the speed of light. One calculation expects about 10 to the power 139 years' grace, if no unknown particles interfere."
+          "text": "The measured Higgs mass suggests that empty space may not be in its lowest state. A bubble of a lower state would spread at almost the speed of light. One calculation's best guess is about 10 to the power 161 years' grace, if no unknown particles interfere."
         }
       ],
       "settle": "Nothing can settle it outright, since every measurement describes the past. The nearest thing would be a theory of dark energy that passes other tests and can be run forwards. Proof that dark energy is fading would at least remove the simplest ending.",
       "next": {
         "when": "2027",
         "what": "DESI's first dark energy results from its completed five-year map, the best test yet of a constant dark energy.",
-        "url": "https://www.desi.lbl.gov/2026/04/15/desi-reaches-mapping-milestone-surpassing-expectations/"
+        "url": "https://newscenter.lbl.gov/2026/04/15/desi-completes-planned-3d-map-of-the-universe-and-continues-exploring/"
       },
       "working": [
         {
@@ -507,13 +502,13 @@
           "title": "A Dying Universe: The Long Term Fate and Evolution of Astrophysical Objects",
           "by": "Fred Adams and Gregory Laughlin",
           "year": 1997,
-          "url": "https://arxiv.org/pdf/astro-ph/9701131"
+          "url": "https://arxiv.org/abs/astro-ph/9701131"
         },
         {
           "title": "Scale Invariant Instantons and the Complete Lifetime of the Standard Model",
           "by": "Anders Andreassen, William Frost and Matthew Schwartz",
           "year": 2018,
-          "url": "https://arxiv.org/pdf/1707.08124"
+          "url": "https://arxiv.org/abs/1707.08124"
         },
         {
           "title": "Phantom Energy and Cosmic Doomsday",
@@ -524,14 +519,14 @@
         {
           "title": "Physicist: After 33 billion years, universe 'will end in a big crunch'",
           "by": "Cornell Chronicle",
-          "year": 2026,
+          "year": 2025,
           "url": "https://news.cornell.edu/node/331616"
         },
         {
-          "title": "Bluff your way in the second law of thermodynamics",
-          "by": "Jos Uffink",
-          "year": 2001,
-          "url": "https://arxiv.org/pdf/cond-mat/0005327"
+          "title": "The Source of Solar Energy, ca. 1840-1910: From Meteoric Hypothesis to Radioactive Speculations",
+          "by": "Helge Kragh",
+          "year": 2016,
+          "url": "https://arxiv.org/abs/1609.02834"
         }
       ],
       "doors": [
@@ -569,9 +564,9 @@
         "approx": false,
         "who": "ESA's Planck team, whose first figure undercut the one from nearby stars"
       },
-      "scene": "In March 2013 the team behind the Planck satellite published the most detailed portrait yet of the infant universe. From it they worked out how fast space should be expanding today. Their answer, about 67, was lower than the 74 or so that Adam Riess's group had measured with pulsating stars. Neither side found an error.",
-      "known": "The units are kilometres per second for every megaparsec of distance, and a megaparsec is about 3.3 million light years. Planck's final analysis of the oldest light gives 67.4, give or take 0.5. In 2026 a large collaboration pooled pulsating stars, red giants, exploding stars and other markers and got 73.5, give or take 0.8. Leaving out any one method barely moved the answer. A gap that wide is very hard to blame on chance.",
-      "unknown": "Either the measurements hide a mistake or the story of what happened between then and now is missing something. The obvious culprit, one bad rung on the ladder of distances, is harder to defend now that many rungs agree. Wendy Freedman's group disagrees: its red giant stars seen with the Webb telescope give about 70, close enough to both sides to suggest no crisis. New physics has trouble too, because changes that repair this number tend to spoil others.",
+      "scene": "In March 2013 the team behind the Planck satellite published its first results from the oldest light in the universe. From that light they worked out how fast space should be expanding today. Their answer, about 67, was lower than the 74 or so that Adam Riess's group had measured with pulsating stars. Nobody could explain the difference.",
+      "known": "The units are kilometres per second for every megaparsec of distance, and a megaparsec is about 3.3 million light years. Planck's final analysis of the oldest light gives 67.4, give or take 0.5. In a paper published in 2026, a large collaboration pooled pulsating stars, red giants, exploding stars and other markers and got 73.5, give or take 0.8. Leaving out any one method moved that by no more than about 1. A gap that wide is very hard to blame on chance.",
+      "unknown": "Either the measurements hide a mistake or the story of what happened between then and now is missing something. The obvious culprit, one bad rung on the ladder of methods that measure distance, is harder to defend now that many rungs agree. Wendy Freedman's group disagrees: its red giant stars, seen with the Hubble and Webb telescopes, give about 70, and it sees no need for new physics. New physics has trouble too, because changes that repair this number tend to spoil others.",
       "ideas": [
         {
           "id": "hidden-error",
@@ -586,12 +581,12 @@
         {
           "id": "local-void",
           "name": "We live in a void",
-          "text": "If our galaxy sits in a large, thinly filled region, nearby space would expand faster than average. Some counts of galaxies hint at a dip. A hollow deep enough to explain the gap would be a freak in the standard picture."
+          "text": "If our galaxy sits in a large, thinly filled region, nearby space would expand faster than average. Some counts of galaxies hint at one. A hollow big enough to explain the gap would be a freak in the standard picture, and measured distances favour a smaller one."
         }
       ],
       "settle": "A method that uses neither the ladder of distances nor the oldest light, good to about one per cent. Colliding neutron stars, whose gravitational waves carry their own distance, are the cleanest hope. Too few have been caught so far.",
       "next": {
-        "when": "June 2027",
+        "when": "Mid-2027",
         "what": "Euclid's first cosmology release adds an independent record of how expansion changed over billions of years.",
         "url": "https://www.cosmos.esa.int/web/euclid/dr1-timeline"
       },
@@ -609,7 +604,7 @@
         {
           "who": "TDCOSMO",
           "what": "Timing flickers in quasars split into several images by gravity, which skips the ladder altogether.",
-          "url": "https://arxiv.org/pdf/2610.14881"
+          "url": "https://arxiv.org/abs/2610.14881"
         }
       ],
       "help": [],
@@ -618,7 +613,7 @@
           "title": "The Local Distance Network: a community consensus report on the measurement of the Hubble constant at 1% precision",
           "by": "H0DN Collaboration, Astronomy & Astrophysics",
           "year": 2026,
-          "url": "https://www.aanda.org/articles/aa/full_html/2026/04/aa57993-25/aa57993-25.html"
+          "url": "https://arxiv.org/abs/2510.23823"
         },
         {
           "title": "Planck 2018 results. VI. Cosmological parameters",
@@ -656,7 +651,7 @@
         },
         {
           "to": "neutrino-mass",
-          "why": "An extra, unseen kind of neutrino in the early universe would have sped its expansion and could ease the Hubble tension. Experiments chasing the source of neutrino mass look for just such hidden partners, so a find in one would be felt in the other."
+          "why": "An extra, unseen kind of neutrino in the early universe would have sped its expansion and could ease the Hubble tension a little, though the oldest light leaves it little room. Neutrino mass experiments look for such hidden partners, so a find in one would touch the other."
         }
       ],
       "checked": "2026-12-24"
@@ -674,7 +669,7 @@
       },
       "scene": "In May 1931 the journal Nature printed a short letter from Georges Lemaître, a Belgian priest and physicist. He suggested that the world began as a single quantum, before space and time had any meaning. Aristotle had argued the opposite some 2,300 years earlier: the heavens never started and will never stop.",
       "known": "Run the expansion backwards and the universe grows hotter and denser until, about 13.8 billion years ago, the known laws give out. From the first seconds onwards the story is solid. The hydrogen and helium made in the first few minutes match what telescopes find, and light released some 380,000 years later still reaches us from every direction. The big bang theory describes that hot, dense phase. Despite its name, it does not say what set it going, or whether it came first.",
-      "unknown": "Push Einstein's equations back far enough and density becomes infinite, which most physicists read as the theory failing. Quantum gravity should take over there, and nobody has a finished version. In 2003 Arvind Borde, Alan Guth and Alexander Vilenkin proved that a universe always expanding on average cannot have done so for ever. Something else must come first, and the proof does not say what. If time itself began, some argue, asking what came before has no meaning.",
+      "unknown": "Push Einstein's equations back far enough and density becomes infinite, which most physicists read as the theory failing. Quantum gravity should take over there, and nobody has a finished version. In 2003 Arvind Borde, Alan Guth and Alexander Vilenkin proved that a universe always expanding on average cannot have done so for ever. Some other physics must describe its earliest edge, and the proof does not say what. If time itself began, some argue, asking what came before has no meaning.",
       "ideas": [
         {
           "id": "no-boundary",
@@ -684,7 +679,7 @@
         {
           "id": "bounce",
           "name": "A bounce",
-          "text": "An earlier universe collapsed, reached a limit and sprang back. Loop quantum gravity, one unfinished theory, gives such a rebound in simplified models. Some physicists read oddities in the oldest light as traces of it, and most think chance explains them as well."
+          "text": "An earlier universe collapsed, reached a limit and sprang back. Loop quantum gravity, one unfinished theory, gives such a rebound in simplified models. Some physicists read oddities in the oldest light as traces of it, though those oddities may be no more than chance."
         },
         {
           "id": "something-from-nothing",
@@ -701,14 +696,14 @@
           "url": "https://perimeterinstitute.ca/news/a-mirror-universe-might-tell-a-simpler-story-neil-turok"
         },
         {
-          "who": "Abhay Ashtekar and colleagues, Penn State",
-          "what": "Calculating what a bounce would have left in the oldest light.",
-          "url": "https://science.psu.edu/news/Ashtekar7-2020"
+          "who": "Loop cosmologists in Madrid and Erlangen",
+          "what": "Calculating what a bounce before inflation would have left in the oldest light.",
+          "url": "https://arxiv.org/abs/2605.14657"
         },
         {
           "who": "Simons Observatory, Chile",
           "what": "Searching the oldest light for gravitational waves from the first instants.",
-          "url": "https://arxiv.org/pdf/2609.26938"
+          "url": "https://arxiv.org/abs/2609.26938"
         }
       ],
       "help": [],
@@ -717,7 +712,7 @@
           "title": "Inflationary spacetimes are not past-complete",
           "by": "Arvind Borde, Alan Guth and Alexander Vilenkin",
           "year": 2003,
-          "url": "https://arxiv.org/pdf/gr-qc/0110012"
+          "url": "https://arxiv.org/abs/gr-qc/0110012"
         },
         {
           "title": "Planck 2018 results. VI. Cosmological parameters",
@@ -726,10 +721,10 @@
           "url": "https://arxiv.org/abs/1807.06209v3"
         },
         {
-          "title": "This Month in Physics History: Lemaître proposes the universe had a beginning",
-          "by": "APS News",
-          "year": 2026,
-          "url": "https://www.aps.org/apsnews/2026/05/lemaitre-proposes-universe-beginning"
+          "title": "Cosmology and the Origin of the Universe: Historical and Conceptual Perspectives",
+          "by": "Helge Kragh",
+          "year": 2017,
+          "url": "https://arxiv.org/abs/1706.00726"
         },
         {
           "title": "Physicists Debate Hawking's Idea That the Universe Had No Beginning",
@@ -768,16 +763,16 @@
       "id": "early-black-holes",
       "field": "cosmos",
       "name": "Early Black Holes",
-      "question": "How did giant black holes grow so soon after the Big Bang?",
+      "question": "How did giant black holes grow so soon after the big bang?",
       "status": "open",
       "asked": {
         "year": 1991,
         "approx": true,
         "who": "Edwin Turner, asking how the most distant quasars had time to form"
       },
-      "scene": "When the James Webb Space Telescope began sending pictures home in 2022, small red specks turned up in one deep field after another. Nobody had predicted them. Most are seen as they were when the universe was young, and many seem to hold a black hole wrapped in dense gas. Astronomers call them little red dots.",
-      "known": "Enormous black holes were in place very early. One quasar, J0313-1806, holds 1.6 billion times the Sun's mass, and we see it about 670 million years after the big bang. In 2026 a team using Webb published the direct weighing of another, from the motion of gas around it: 50 million Suns, inside a little red dot seen about 700 million years after the big bang. It outweighs any stars around it. In nearby galaxies the stars outweigh the black hole many times over.",
-      "unknown": "A black hole left by a dead star starts with perhaps a hundred times the Sun's mass. To reach a billion in time it would have to feed at close to the usual limit, almost without a pause, from the first stars onwards. Feeding black holes blow their food away, so that is hard to believe. Astronomers also argue over what the red dots are. If thick gas distorts their light, many of the quoted masses are too high and the problem shrinks.",
+      "scene": "When the James Webb Space Telescope began sending pictures home, small red specks turned up in one deep field after another. They came as a surprise. Most are seen as they were when the universe was young, and many seem to hold a black hole wrapped in dense gas. Astronomers call them little red dots.",
+      "known": "Enormous black holes were in place very early. One quasar, J0313-1806, holds 1.6 billion times the Sun's mass, and we see it as it was about 670 million years after the big bang. In 2026 a team using Webb published the direct weighing of another, from the motion of gas around it: 50 million Suns, inside a little red dot seen about 700 million years after the big bang. It outweighs any stars around it. In nearby galaxies the stars outweigh the black hole many times over.",
+      "unknown": "A black hole left by a dead star starts with perhaps a hundred times the Sun's mass. Even feeding at the usual limit without a pause from the first stars onwards, it would fall far short of J0313-1806. Feeding black holes also blow their food away, so real growth should be slower. Astronomers also argue over what the red dots are. If thick gas distorts their light, many of the quoted masses may be too high and the problem shrinks.",
       "ideas": [
         {
           "id": "born-big",
@@ -787,17 +782,17 @@
         {
           "id": "greedy-eaters",
           "name": "Greedy eaters",
-          "text": "Small seeds could grow in bursts faster than the usual limit. Webb and the Chandra X-ray telescope found one early black hole, LID-568, that seems to be feeding at about 40 times it. Such feasts look short, and nobody knows whether they add up."
+          "text": "Small seeds could grow in bursts faster than the usual limit. In 2024 one early black hole, LID-568, was reported feeding at about 40 times that limit. A second team, allowing for dust, found about twice. Such feasts look short, and nobody knows whether they add up."
         },
         {
           "id": "overweight-on-paper",
           "name": "Overweight on paper",
-          "text": "Red dots may be black holes swaddled in gas so thick that each shines like a giant star. That would explain their colour and missing X-rays, and lower many masses. Bright quasars such as J0313-1806 would still need explaining."
+          "text": "Red dots may be black holes swaddled in gas so thick that each shines like a giant star. That would explain their colour and missing X-rays, and lower many masses. The one weighed directly matched its quoted mass, though, and bright quasars still need explaining."
         },
         {
           "id": "older-than-stars",
           "name": "Older than the stars",
-          "text": "Black holes formed in the first moments of time would need no stars. The nearly pristine gas around the black hole weighed in 2026 fits. No independent sign of such relics exists, and the collapse of a gas cloud could explain the same object."
+          "text": "Black holes formed in the first moments of time would need no stars. The nearly pristine gas around the black hole weighed in 2026 fits. No confirmed sign of such relics exists, and the collapse of a gas cloud could explain the same object."
         }
       ],
       "settle": "Direct weighings of many red dots, using gas whose motion can be followed, would show whether the masses are real. Gravitational waves from early mergers would then reveal the starting sizes, since heavy seeds and light ones leave different crowds of collisions.",
@@ -827,7 +822,7 @@
           "url": "https://arxiv.org/pdf/2101.03179"
         },
         {
-          "title": "A direct black hole mass measurement in a Little Red Dot",
+          "title": "A direct black hole mass measurement in a Little Red Dot at the Epoch of Reionization",
           "by": "Ignas Juodžbalis and colleagues",
           "year": 2025,
           "url": "https://arxiv.org/pdf/2508.21748"
@@ -839,16 +834,16 @@
           "url": "https://science.nasa.gov/missions/webb/nasas-webb-reveals-black-hole-that-formed-before-its-galaxy/"
         },
         {
-          "title": "Black Holes or Black Hole Stars? Astronomers Spar Over Webb Telescope's Little Red Dots",
-          "by": "Quanta Magazine",
-          "year": 2026,
-          "url": "https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/"
+          "title": "The Assembly of the First Massive Black Holes",
+          "by": "Kohei Inayoshi, Eli Visbal and Zoltán Haiman",
+          "year": 2019,
+          "url": "https://arxiv.org/abs/1911.05791"
         },
         {
-          "title": "Astronomers Find Early Fast-Feeding Black Hole Using NASA Telescopes",
-          "by": "NASA",
-          "year": 2024,
-          "url": "https://www.nasa.gov/missions/chandra/astronomers-find-early-fast-feeding-black-hole-using-nasa-telescopes"
+          "title": "JWST Spectroscopic View of a Rapidly Growing Dust-obscured Quasar at z ~ 4: Effect of Dust Extinction Correction",
+          "by": "Dohyeong Kim and Myungshin Im",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2503.08687"
         }
       ],
       "doors": [
@@ -862,7 +857,7 @@
         },
         {
           "to": "cosmic-rays",
-          "why": "Jets from giant black holes are among the suspects for launching the most energetic cosmic rays. How early and how fast such black holes grew sets how many of these engines there have been, and how much of today's cosmic rays they could supply."
+          "why": "Jets from giant black holes are among the suspects for launching the most energetic cosmic rays. How early and how fast such black holes grew sets how many of these engines there have been, and what share of today's cosmic rays they could supply."
         }
       ],
       "checked": "2026-12-24"
@@ -874,12 +869,12 @@
       "question": "How big is the universe, and does it go on for ever?",
       "status": "open",
       "asked": {
-        "year": -400,
+        "year": -375,
         "approx": true,
         "who": "Archytas of Tarentum, asking about a hand held out at the edge"
       },
-      "scene": "Around 400 BCE Archytas, a mathematician and general in the Greek city of Tarentum, imagined standing at the edge of everything. Could he stretch out his hand, or a stick? If so, there was more space beyond. If not, something was in the way, and that was beyond too. The edge kept moving.",
-      "known": "We can see about 46 billion light years in every direction. Light has had only 13.8 billion years to travel, but space stretched behind it as it came. What we see is bounded by a horizon, like the one around a ship, and nothing marks the spot. Inside it, ESA's Planck satellite found space flat to within about 0.2 per cent. A triangle drawn across the visible universe would have angles that add up to 180 degrees, as nearly as anyone can tell.",
+      "scene": "Early in the fourth century BCE Archytas, a mathematician and general in the Greek city of Tarentum, imagined standing at the edge of everything. Could he stretch out his hand, or a stick? It would be absurd if he could not. But then the tip marked a new edge, and he could walk there and ask again.",
+      "known": "We can see about 46 billion light years in every direction. Light has had only 13.8 billion years to travel, but space stretched behind it as it came. What we see is bounded by a horizon, like the one around a ship, and nothing marks the spot. Inside it, ESA's Planck satellite, combined with maps of galaxies, found space flat to within about 0.2 per cent. A triangle drawn across the visible universe would have angles that add up to 180 degrees, as nearly as anyone can tell.",
       "unknown": "Flat is easily mistaken for endless. A flat universe could be infinite. It could also join up with itself, like the screen of an old arcade game where the ship that leaves on the right comes back on the left. Or space could curve so gently that our patch looks flat, as a field does on a round Earth. Everything we can ever see lies inside our own horizon, and no measurement made inside it can prove that space never ends.",
       "ideas": [
         {
@@ -895,21 +890,21 @@
         {
           "id": "closed-curve",
           "name": "A vast closed curve",
-          "text": "A slight curve would make space finite without an edge, like the surface of a ball. One statistical study put the whole at no less than 250 times the size of the part we see. That figure leans on the models it chose to compare."
+          "text": "A slight curve would make space finite without an edge, like the surface of a ball. One statistical study in 2011 put the whole at no less than about 250 times the volume we can see. That figure leans on the models it compared."
         }
       ],
-      "settle": "Matching patterns in the oldest light would prove that space joins up with itself. A firmly measured inward curve would give its full size. Endless space can never be confirmed, because it would look the same as a very large finite one.",
+      "settle": "Matching patterns in the oldest light would prove that space joins up with itself. A firmly measured inward curve would give its full size. Neither test, nor any other, could confirm that space is endless.",
       "next": null,
       "working": [
         {
           "who": "COMPACT Collaboration",
           "what": "Working out what each possible shape of space would print on the oldest light.",
-          "url": "https://arxiv.org/html/2210.11426v4"
+          "url": "https://arxiv.org/abs/2606.24886"
         },
         {
           "who": "DESI, Kitt Peak, Arizona",
           "what": "Measuring one natural ruler at many distances, which sharpens the test for curved space.",
-          "url": "https://www.desi.lbl.gov/"
+          "url": "https://arxiv.org/abs/2503.14738"
         }
       ],
       "help": [],
@@ -939,10 +934,10 @@
           "url": "https://www.pbs.org/wgbh/nova/article/how-large-is-the-observable-universe"
         },
         {
-          "title": "Cosmos At Least 250x Bigger Than Visible Universe, Say Cosmologists",
-          "by": "MIT Technology Review",
+          "title": "Applications of Bayesian model averaging to the curvature and size of the Universe",
+          "by": "Mihran Vardanyan, Roberto Trotta and Joseph Silk",
           "year": 2011,
-          "url": "https://www.technologyreview.com/2011/02/01/197279/cosmos-at-least-250x-bigger-than-visible-universe-say-cosmologists/"
+          "url": "https://arxiv.org/abs/1101.5476"
         }
       ],
       "doors": [
@@ -976,7 +971,7 @@
         "approx": false,
         "who": "Duncan Lorimer and colleagues, reporting a flash in old Parkes telescope data"
       },
-      "scene": "David Narkevic, a student in West Virginia, was combing old recordings from the Parkes telescope in Australia when he found a flash of radio waves from 2001. It lasted under five milliseconds. The smearing of the signal put its source far outside our galaxy. In 2007 his supervisor, Duncan Lorimer, published it as something new.",
+      "scene": "Ash Narkevic, a student in West Virginia, was combing old recordings from the Parkes telescope in Australia and found a flash of radio waves from 2001. It lasted under five milliseconds. The smearing of the signal put its source far outside our galaxy. In 2007 Narkevic's supervisor, Duncan Lorimer, and colleagues published it as something new.",
       "known": "Thousands have now been logged, most of them by CHIME, a Canadian telescope with no moving parts. Its second catalogue, released in January 2026, lists 4,539 bursts. Then there is the one close to home. In April 2020 a burst came from SGR 1935+2154, a magnetar inside our own galaxy. A magnetar is the collapsed core of a dead star, wrapped in a ferocious magnetic field. So magnetars can make bursts of this kind, and that much is settled.",
       "unknown": "The 2020 burst did not show that magnetars make them all. It was feebler than the distant ones we usually catch. Some sources repeat, while most have been seen only once, and nobody knows whether those are two kinds of thing or one. Magnetars should come from young, short-lived stars, yet one repeater sits on the outskirts of a galaxy that stopped forming stars long ago. How a magnetar turns magnetic energy into a radio flash is also disputed.",
       "ideas": [
@@ -997,12 +992,16 @@
         }
       ],
       "settle": "Hundreds of bursts, repeaters and single flashes alike, each traced to its exact birthplace in its galaxy. Catching a distant burst together with X-rays like those that came with the 2020 one would tie it directly to a magnetar.",
-      "next": null,
+      "next": {
+        "when": "2028",
+        "what": "CHORD, the more sensitive telescope built to follow CHIME, is due to have its full array of 512 dishes commissioned.",
+        "url": "https://arxiv.org/abs/2607.09374"
+      },
       "working": [
         {
           "who": "CHIME/FRB, Canada",
-          "what": "Watching the northern sky daily, with outrigger telescopes that pin each burst to a spot in its galaxy.",
-          "url": "https://arxiv.org/abs/2601.09399"
+          "what": "Watching the northern sky daily, with outrigger telescopes to pin most bursts to a spot in their galaxies.",
+          "url": "https://arxiv.org/abs/2504.05192"
         },
         {
           "who": "FAST, China",
@@ -1030,10 +1029,10 @@
           "url": "https://arxiv.org/abs/2601.09399"
         },
         {
-          "title": "A fast radio burst associated with a Galactic magnetar",
-          "by": "Christopher Bochenek and colleagues",
+          "title": "A Surprise Discovery Points to the Source of Fast Radio Bursts",
+          "by": "Quanta Magazine",
           "year": 2020,
-          "url": "https://dx.doi.org/10.1038/s41586-020-2872-x"
+          "url": "https://www.quantamagazine.org/a-surprise-discovery-shows-magnetars-create-fast-radio-bursts-20200611/"
         },
         {
           "title": "A repeating fast radio burst source in the outskirts of a quiescent galaxy",
@@ -1042,16 +1041,16 @@
           "url": "https://arxiv.org/pdf/2410.23374"
         },
         {
-          "title": "A Surprise Discovery Shows Magnetars Create Fast Radio Bursts",
-          "by": "Quanta Magazine",
-          "year": 2020,
-          "url": "https://www.quantamagazine.org/a-surprise-discovery-shows-magnetars-create-fast-radio-bursts-20200611/"
+          "title": "The discovery and significance of fast radio bursts",
+          "by": "Duncan Lorimer, Maura McLaughlin and Matthew Bailes",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2405.19106"
         }
       ],
       "doors": [
         {
           "to": "earthquakes",
-          "why": "Repeating radio bursts cluster in time much as aftershocks follow earthquakes. If the bursts come from a dead star's crust cracking, the same statistics govern both, and the bursts become a second place to learn how solid rock and stranger solids give way."
+          "why": "One 2023 study found that repeating radio bursts cluster in time much as aftershocks follow earthquakes. If the bursts come from a dead star's crust cracking, the same statistics govern both, and the bursts become a second place to learn how solid rock and stranger solids give way."
         },
         {
           "to": "hubble-tension",
@@ -1077,8 +1076,8 @@
       "question": "What keeps the Sun and the stars shining?",
       "asked": 1846,
       "answered": 1939,
-      "how": "Robert Mayer raised it in 1846 and thought falling meteors fed the fire. Helmholtz and Kelvin preferred slow shrinking, which gave the Sun tens of millions of years, too few for the rocks. In 1939 Hans Bethe worked out the nuclear reactions that turn hydrogen into helium. Neutrinos from the Sun's core later confirmed them.",
-      "url": "https://arxiv.org/pdf/astro-ph/0009259"
+      "how": "In 1846 Robert Mayer had an answer ready: falling meteors fed the fire. Helmholtz and Kelvin preferred slow shrinking, which gave the Sun tens of millions of years, too few for the age of the rocks. In 1939 Hans Bethe published the nuclear reactions that turn hydrogen into helium. Neutrinos from the Sun's core later confirmed them.",
+      "url": "https://arxiv.org/abs/1609.02834"
     }
   ]
 }

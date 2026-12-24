@@ -81,7 +81,7 @@ export function runIntro({ onFall, onSkip, photo }) {
     say.textContent = 'There is a square hiding in it. All four corners touch your line.';
     $('intro-keep').hidden = false;
     later(() => { next.hidden = false; $('intro-fall').focus({ preventScroll: true }); }, reduced() ? 0 : 1100);
-    later(() => { say.textContent = 'Every loop a hand can draw has one. For loops that crinkle for ever, nobody has known since 1911.'; }, 3400);
+    later(() => { say.textContent = 'Every loop a hand can draw has one. For the wildest loops, nobody has known since 1911.'; }, 3400);
     later(() => { say.textContent = 'You have reached the edge of what is known. It is closer than people think.'; }, 8200);
   }
   function auto() {

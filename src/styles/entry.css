@@ -36,3 +36,4 @@
 .who li span, .sources li span { display: block; color: var(--foam-2); }
 .fine { margin-top: 34px; font: 400 1.0625rem/1.4 var(--sans); color: var(--foam-2); }
 @media (max-width: 759px) { .measure { padding: 0 20px; } .entry { font-size: 1.1875rem; } .scene, .lead { font-size: 1.3125rem; } .entry-question { font-size: 1.875rem; } }
+.entry sup { font-size: .68em; line-height: 0; vertical-align: .42em; }

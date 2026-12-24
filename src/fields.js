@@ -12,4 +12,4 @@ export const SEAS = [
 ];
 
 /** False until every entry has been through the second fact-check. While false, pages say so instead of showing a "Checked" date. */
-export const FACT_CHECKED = false;
+export const FACT_CHECKED = true;

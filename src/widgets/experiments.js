@@ -408,7 +408,7 @@
         label: 'Drawing area for a closed loop. Without a pointer, use the button that draws one for you.',
         height: function (w) { return w * 0.8; },
         small: 'The loop is yours and the search is real. A square is only shown if every corner lies within a tenth of a pixel of your line and all four sides match. Your loop is stored as short straight pieces between the points your screen reported.',
-        edge: 'Every loop a hand can draw is covered by a proof, but for infinitely crinkled loops nobody has known whether there is always a square since Otto Toeplitz asked in 1911.'
+        edge: 'Every loop a hand can draw is covered by a proof. For the wildest loops, nobody has known whether there is always a square since Otto Toeplitz proposed it in 1911.'
       });
       var bDraw = kit.button('Draw one for me', function () {
         var s = Square.sample(level++, Math.random), pad = 0.1, k = Math.min(kit.w * (1 - 2 * pad) / s.w, kit.h * (1 - 2 * pad) / s.h);
@@ -796,7 +796,7 @@
         height: function (w) { return Math.max(344, w * 0.9); },
         resized: function (w) { tabulate(w); },
         small: 'Real mathematics, nothing fitted: the formula was stated by Riemann and proved by von Mangoldt in 1895. The staircase is the Chebyshev function, which climbs by the logarithm of each prime. The 100 zeros were computed for this page to nine decimals. The single wave at the bottom is stretched so that you can see it, and shown as a solid band where it is too fine to draw.',
-        edge: 'That every zero sits on one line is Riemann\u2019s hypothesis of 1859: a machine-checked proof was announced in November 2026, but why it is true has yet to be explained in terms people can follow.'
+        edge: 'That every zero sits on one line is Riemann\u2019s hypothesis of 1859: a proof that computers accept was announced in November 2026, and mathematicians have yet to understand it and generally accept it.'
       });
       var s = kit.slider({ label: 'Waves added', min: 0, max: 100, step: 1, value: 0, format: function (v) { return v + ' of 100'; }, input: function (v) { kit.stop(); n = v; tell(true); buttons(); kit.paint(); } });
       var bPlay = kit.button('Add them one by one', function () {

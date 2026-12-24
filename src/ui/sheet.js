@@ -1,5 +1,5 @@
 // The index: every mystery as a list, what is coming up, popular theories, what has been answered, and how the map works.
-import { esc, era, STATUS, ISSUE } from '../article.js';
+import { cap, esc, era, soon, STATUS, ISSUE } from '../article.js';
 import { FACT_CHECKED } from '../fields.js';
 
 const $ = (id) => document.getElementById(id);
@@ -29,11 +29,10 @@ export function makeSheet({ data, hands, open, replay, calm, isCalm, hasMap }) {
       if (matchMedia('(pointer: fine)').matches) inp.focus();
     },
     next() {
-      const when = (s) => { const y = /\d{4}/.exec(s); return y ? +y[0] : 9999; };
-      const items = data.questions.filter((q) => q.next).sort((a, b) => when(a.next.when) - when(b.next.when) || a.next.when.localeCompare(b.next.when));
+      const items = data.questions.filter((q) => q.next).sort((a, b) => soon(a.next.when) - soon(b.next.when) || a.next.when.localeCompare(b.next.when));
       const groups = new Map(); // one date can bear on several mysteries
       for (const q of items) { const k = `${q.next.when}|${q.next.url}`; if (groups.has(k)) groups.get(k).push(q); else groups.set(k, [q]); }
-      pane.innerHTML = `<h2>When might we know?</h2><p class="sub">Experiments, missions and results already on the calendar that bear on something nobody knows.</p><ol class="coming">${[...groups.values()].map((g) => `<li><strong>${esc(g[0].next.when)}</strong><div><p>${esc(g[0].next.what)} <a href="${esc(g[0].next.url)}" target="_blank" rel="noopener">Details</a></p>${g.map((q) => `<a class="bears" href="#${q.id}" data-id="${q.id}">${esc(q.question)}</a>`).join('')}</div></li>`).join('')}</ol>`;
+      pane.innerHTML = `<h2>When might we know?</h2><p class="sub">Experiments, missions and results already on the calendar that bear on something nobody knows.</p><ol class="coming">${[...groups.values()].map((g) => `<li><strong>${esc(cap(g[0].next.when))}</strong><div><p>${esc(g[0].next.what)} <a href="${esc(g[0].next.url)}" target="_blank" rel="noopener">Details</a></p>${g.map((q) => `<a class="bears" href="#${q.id}" data-id="${q.id}">${esc(q.question)}</a>`).join('')}</div></li>`).join('')}</ol>`;
     },
     theories() {
       pane.innerHTML = `<h2>What people think</h2><p class="sub">The theories visitors have backed most, across the whole map. Open any mystery to back one or leave your own.</p><div id="popular" data-tone="light"></div>`;

@@ -22,7 +22,7 @@ export async function keepLoop({ pts, square, sea, button }) {
   g.textBaseline = 'alphabetic'; g.fillStyle = css('--ink'); g.font = `600 56px ${css('--serif')}`;
   let y = write(g, 'I drew this loop. There is a square hiding in it.', 655, 172, 500, 60);
   g.fillStyle = css('--ink-2'); g.font = `400 29px ${css('--serif')}`;
-  write(g, 'Every loop a hand can draw has one. For loops that crinkle for ever, nobody has known since 1911.', 655, y + 8, 490, 39);
+  write(g, 'Every loop a hand can draw has one. For the wildest loops, nobody has known since 1911.', 655, y + 8, 490, 39);
   g.fillStyle = css('--ink'); g.font = `700 27px ${css('--serif')}`; g.fillText('The Map of the Unknown', 655, 545); g.font = `400 23px ${css('--sans')}`; g.fillText(location.host, 655, 577);
   const blob = await new Promise((done) => cv.toBlob(done, 'image/png')), file = new File([blob], 'my-loop.png', { type: 'image/png' });
   if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); } catch { /* closed the share sheet */ } return; }
