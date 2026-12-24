@@ -44,11 +44,11 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
     const el = mk('a', `mark ${q.status}`, [span('mark-name', q.name), span('mark-year', era(q)), span('mark-q', q.question)]);
     el.href = `/q/${q.id}`; el.dataset.id = q.id; el.draggable = false;
     el.setAttribute('aria-label', `${q.name} ${era(q)}. ${q.question}`);
-    el.addEventListener('click', (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); if (e.detail && moved >= 7) return; on.select(q.id); });
+    el.addEventListener('click', (e) => { aim = null; if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); if (e.detail && moved >= 7) return; on.select(q.id); });
     el.addEventListener('pointerenter', () => hover(q.i)); el.addEventListener('pointerleave', () => hover(-1));
     el.addEventListener('focus', () => { if (el.matches(':focus-visible')) { hover(q.i); if (!chosen && !flying) lookTo(q); } });
     el.addEventListener('blur', () => hover(-1));
-    return { q, el, p: new THREE.Vector3(...q.pos), shown: false, w: 0, h: 0 };
+    return { q, el, p: new THREE.Vector3(...q.pos), shown: false, gone: -1e9, x: 0, y: 0, w: 0, h: 0 };
   });
   const seaTags = data.seas.map((s) => {
     const el = mk('button', 'sea', [span('sea-name', s.name), span('sea-count', `${s.count} mysteries`)]);
@@ -202,11 +202,16 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
 
   /* ---------- hands ---------- */
   // Names float over the water, so both layers listen: a drag may start on a name, and a tap on one is the link's own click.
-  const fingers = new Map(); let pinch = 0, moved = 0, last = 0;
+  const fingers = new Map(); let pinch = 0, moved = 0, last = 0, aim = null;
+  /** The name under a finger, counting one that slipped away a moment ago: names move with the sea, and a tap is slower than a frame. */
+  const named = (x, y) => {
+    const now = performance.now(), on = (m) => x > m.x - 4 && x < m.x + m.w + 4 && y > m.y - 4 && y < m.y + m.h + 4;
+    return marks.find((m) => m.shown && on(m)) ?? marks.find((m) => !m.shown && now - m.gone < 400 && on(m)) ?? null;
+  };
   const touchFree = () => { free.idle = 0; if (flying && !flying.linear && !chosen) { flying = null; glide(); } };
   const down = (e) => {
     if (held) { if (flying?.linear && flying.t > 0.12) hurry(); return; }
-    if (e.button) return; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) moved = 0; free.vth = 0; last = e.timeStamp; touchFree(); on.touch?.();
+    if (e.button) return; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) { moved = 0; aim = e.target.closest?.('button') ? null : named(e.clientX, e.clientY); } free.vth = 0; last = e.timeStamp; touchFree(); on.touch?.();
     if (fingers.size === 2) { const [a, b] = [...fingers.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); }
   };
   const move = (e) => {
@@ -224,7 +229,10 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
   };
   const lift = (e) => {
     if (!fingers.delete(e.pointerId)) return;
-    if (e.type === 'pointerup' && moved < 7 && !held && e.currentTarget === canvas) { const i = nearest(e.clientX, e.clientY, e.pointerType === 'mouse' ? 26 : 34); if (i >= 0) on.select(qs[i].id); else if (chosen) on.dismiss(); }
+    if (e.type === 'pointerup' && moved < 7 && !held && aim) {
+      // A tap on a name is the link's own click. If the name has moved from under the finger no click comes, so open it here.
+      const { id } = aim.q; setTimeout(() => { if (aim?.q.id === id) { aim = null; on.select(id); } }, 60);
+    } else if (e.type === 'pointerup' && moved < 7 && !held && e.currentTarget === canvas) { const i = nearest(e.clientX, e.clientY, e.pointerType === 'mouse' ? 26 : 34); if (i >= 0) on.select(qs[i].id); else if (chosen) on.dismiss(); }
     if (e.timeStamp - last > 90) free.vth = 0;
   };
   for (const layer of [canvas, labels]) {
@@ -255,8 +263,8 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
     marks.forEach((m) => { m.w = 0; }); rungs.forEach((m) => { m.w = 0; }); seaTags.forEach((m) => { m.w = 0; }); shore.forEach((m) => { m.w = 0; });
   }
   const place = (m, x, y, show) => {
-    if (show !== m.shown) { m.shown = show; m.el.classList.toggle('on', show); }
-    if (show) m.el.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
+    if (show !== m.shown) { m.shown = show; m.el.classList.toggle('on', show); if (!show) m.gone = performance.now(); }
+    if (show) { m.x = x; m.y = y; m.el.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`; }
   };
   /** Is there ground between this light and the camera? A few lights are looked at per frame, by walking towards the camera. */
   function hidden(p) {
@@ -308,7 +316,11 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
         const asks = !chosen && (hovered === m.q.i || asking === m);
         if (ok || m.rank >= 1e5) taken.push([x - 4, y - 1, m.w + 8, m.h + 2], [m.sx - 9, m.sy - 9, 18, 18]);
         if (m.rank >= 1e5) ok = true;
-        if (asks) taken.push([side ? x - 4 : x + m.w - m.qw - 4, y + m.h, m.qw + 8, m.qh + 6]);
+        if (asks) {
+          // The question hangs under the name, pushed sideways where it would run off the picture.
+          const from = side ? x + 2 : x + m.w - 2 - m.qw, to = clamp(from, 10, Math.max(10, Math.min(W, keep) - 10 - m.qw));
+          m.el.style.setProperty('--slide', `${(to - from).toFixed(0)}px`); taken.push([to - 6, y + m.h, m.qw + 8, m.qh + 6]);
+        }
         m.el.classList.toggle('left', !side);
       }
       place(m, x, y, ok && !mute); m.el.classList.toggle('asking', ok && !mute && !chosen && (hovered === m.q.i || asking === m));

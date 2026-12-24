@@ -54,7 +54,7 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .mark-name { font: italic 500 1.1875rem/1.1 var(--serif); }
 .mark-year { font: 500 0.9375rem/1 var(--sans); color: #c9dfe4; }
 .mark:hover .mark-name, .mark:focus-visible .mark-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.mark-q { position: absolute; left: 2px; top: calc(100% - 3px); width: max-content; max-width: 270px; white-space: normal; font: 400 1.0625rem/1.25 var(--sans); color: var(--foam); opacity: 0; transition: opacity 0.35s; text-wrap: balance; pointer-events: none; }
+.mark-q { position: absolute; left: 2px; top: calc(100% - 3px); width: max-content; max-width: 270px; white-space: normal; font: 400 1.0625rem/1.25 var(--sans); color: var(--foam); opacity: 0; transition: opacity 0.35s; text-wrap: balance; pointer-events: none; transform: translateX(var(--slide, 0px)); }
 .mark.left .mark-q { left: auto; right: 2px; text-align: right; }
 .mark.asking .mark-q { opacity: 1; }
 .mark[aria-current] .mark-name { font-size: 1.5625rem; font-weight: 600; }
