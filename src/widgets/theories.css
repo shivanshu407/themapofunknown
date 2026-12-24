@@ -27,7 +27,7 @@
 
 .th section, .th .th-form { margin: 0 0 40px; }
 .th .th-form { margin-bottom: 0; }
-.th h3 { font-family: var(--serif); font-size: 25px; font-weight: 700; line-height: 1.2; text-wrap: balance; }
+.th h3 { font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.12; text-wrap: balance; }
 .th .th-lead, .th .th-state { color: var(--th-quiet); font-family: var(--sans); font-size: 17px; line-height: 1.35; }
 .th .th-lead { margin-top: 4px; }
 .th .th-state { margin-top: 16px; }
@@ -39,7 +39,7 @@
 .th button { font-family: var(--sans); font-size: 16px; line-height: 1.2; cursor: pointer; }
 .th .th-button {
   flex: none;
-  min-height: 40px;
+  min-height: 44px;
   padding: 8px 14px;
   color: var(--th-text);
   background: transparent;
@@ -49,7 +49,7 @@
 .th .th-button:hover { border-color: var(--th-text); }
 .th .th-button.is-on { color: var(--abyss); background: var(--th-accent); border-color: var(--th-accent); }
 .th .th-quiet {
-  min-height: 40px;
+  min-height: 44px;
   padding: 8px;
   color: var(--th-quiet);
   background: none;
@@ -76,7 +76,7 @@
 
 /* Visitors' theories: separate notes */
 .th .th-sort { display: flex; gap: 4px; margin: 12px 0 0 -8px; }
-.th .th-sort button { min-height: 40px; padding: 8px; color: var(--th-quiet); background: none; border: 0; border-radius: 2px; text-underline-offset: 6px; }
+.th .th-sort button { min-height: 44px; padding: 8px; color: var(--th-quiet); background: none; border: 0; border-radius: 2px; text-underline-offset: 6px; }
 .th .th-sort button[aria-pressed="true"] { color: var(--th-text); text-decoration: underline 2px var(--th-accent); }
 .th .th-state + .th-button:not([hidden]) { margin-top: 12px; }
 .th .th-list { margin-top: 16px; }
@@ -115,9 +115,11 @@
 .th .th-submit { margin-top: 18px; min-height: 44px; padding: 10px 20px; font-weight: 700; color: var(--deep); background: var(--foam); border-color: var(--foam); }
 .th .th-submit:hover { background: var(--sheet); }
 .th .th-submit ~ .th-small { margin-top: 14px; }
+.th .th-open { margin-top: -16px; }
 .th .is-bad { color: var(--th-accent); }
 
 /* The most backed theories on the map */
+.th .th-popular .th-text { max-width: 62ch; }
 .th .th-popular > li { padding: 14px 0 16px; border-top: 1px solid var(--th-line); }
 .th .th-state:not(:empty) ~ .th-popular { margin-top: 16px; }
 .th .th-state:empty ~ .th-popular > li:first-child { border-top: 0; padding-top: 0; }

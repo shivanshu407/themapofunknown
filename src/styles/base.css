@@ -2,6 +2,7 @@
   --sheet: #fbf6e6; --ink: #10212b; --ink-2: #4a5a62; --rule: #d9cda3; --land: #f2dfa7;
   --shallow: #bfe3e6; --mid: #3b86a4; --deep: #0c2c49; --abyss: #071b31; --foam: #eaf6f5; --foam-2: #a9c6cf;
   --magenta: #c2186b; --magenta-lit: #ff8abb;
+  --halo: 0 0 2px rgb(7 34 57), 0 0 3px rgb(7 34 57 / 0.95), 0 0 6px rgb(7 34 57 / 0.85), 0 1px 10px rgb(7 34 57 / 0.7);
   --serif: 'Alegreya', Georgia, serif; --sans: 'Alegreya Sans', system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }

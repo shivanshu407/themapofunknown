@@ -167,14 +167,16 @@ function addressOf(req) {
   return 'unknown';
 }
 
-// A household usually holds a whole IPv6 /64, so the first four groups stand for one visitor.
+// Home connections are given an IPv6 /64 and often a whole /56, so the first 56 bits stand for one visitor.
 function networkOf(address) {
   const [head, tail] = address.split('::');
   const left = head ? head.split(':') : [];
   const right = tail ? tail.split(':') : [];
   const size = right.length && right[right.length - 1].includes('.') ? right.length + 1 : right.length;
   while (address.includes('::') && left.length + size < 8) left.push('0');
-  return left.concat(right).slice(0, 4).map((g) => parseInt(g, 16).toString(16)).join(':') + '::/64';
+  const groups = left.concat(right).slice(0, 4).map((g) => parseInt(g, 16));
+  groups[3] &= 0xff00;
+  return groups.map((g) => g.toString(16)).join(':') + '::/56';
 }
 
 /* ---------- rate limits ---------- */
@@ -190,6 +192,8 @@ function tooMany(until) {
     { retryAfter: seconds });
 }
 
+const busy = () => new Refusal(429, 'busy', 'A lot of theories are arriving at once, so posting has paused. Try again in an hour.');
+
 async function limit(db, names, address) {
   const now = Date.now();
   const checks = names.map((name) => {
@@ -198,7 +202,7 @@ async function limit(db, names, address) {
     const who = name === 'postEveryone' ? 'everyone' : address;
     return { allowed, seconds, name, until: (slot + 1) * seconds * 1000, key: 'motu:r:' + digest(db, 'limit', name, slot, who) };
   });
-  for (const c of checks) if (refusedUntil.has(c.key)) throw tooMany(c.until);
+  for (const c of checks) if (refusedUntil.has(c.key)) throw c.name === 'postEveryone' ? busy() : tooMany(c.until);
 
   const commands = [];
   for (const c of checks) commands.push(['SET', c.key, '0', 'EX', c.seconds, 'NX'], ['INCR', c.key]);
@@ -208,10 +212,7 @@ async function limit(db, names, address) {
     if (Number(answers[i * 2 + 1]) <= c.allowed) continue;
     for (const [key, until] of refusedUntil) if (until <= now) refusedUntil.delete(key);
     if (refusedUntil.size < 5000) refusedUntil.set(c.key, c.until);
-    if (c.name === 'postEveryone') {
-      throw new Refusal(429, 'busy', 'A lot of theories are arriving at once, so posting has paused. Try again in an hour.');
-    }
-    throw tooMany(c.until);
+    throw c.name === 'postEveryone' ? busy() : tooMany(c.until);
   }
   return checks;
 }
@@ -257,8 +258,8 @@ const hasLink = (s) => {
 // Short on purpose. Reports and the owner deal with the rest. Matched against lower-case text with accents
 // removed and the usual digit-for-letter swaps undone.
 const UNWELCOME = [
-  /\b(?:viagra|cialis|onlyfans|whatsapp|porn\w*|xxx+|forex|payday loans?|online casino|casino bonus|crypto giveaway)\b/,
-  /\b(?:click here|buy now|buy followers|free money|work from home|dm me|earn \$?\d+)\b/,
+  /\b(?:viagra|cialis|onlyfans|whatsapp|porn\w*|forex|payday loans?|online casino|casino bonus|crypto giveaway)\b/,
+  /\b(?:click here|buy now|buy followers|free money|dm me|earn \$?\d+)\b/,
   /\b(?:\w*fuck\w*|cunts?|cock ?suckers?|kill yourself|kys)\b/,
   /\b(?:nigg(?:er|a)s?|faggots?|kikes?|trann(?:y|ies)|gas the \w+|heil hitler)\b/,
 ];

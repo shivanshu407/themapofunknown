@@ -20,8 +20,9 @@
 
   <div id="intro" hidden>
     <canvas id="sheet" aria-hidden="true"></canvas>
+    <p id="intro-brand">The Map of the Unknown</p>
     <div id="intro-words">
-      <h1>Draw a loop.</h1>
+      <h2>Draw a loop.</h2>
       <p>Any shape you like, as long as the ends meet.</p>
     </div>
     <p id="intro-say" role="status"></p>
@@ -32,12 +33,14 @@
     <div id="intro-next" hidden>
       <button type="button" id="intro-fall" class="go">Fall in</button>
       <button type="button" id="intro-again">Draw another</button>
+      <button type="button" id="intro-keep">Keep my loop</button>
     </div>
   </div>
 
+  <button type="button" id="skip" data-sheet="all">List of all mysteries</button>
   <header id="bar" class="hud">
-    <button type="button" id="brand">The Map of the Unknown</button>
-    <nav aria-label="Main">
+    <h1><button type="button" id="brand">The Map of the Unknown</button></h1>
+    <nav id="nav" aria-label="Main">
       <button type="button" data-sheet="all">All mysteries</button>
       <button type="button" data-sheet="next">Coming up</button>
       <button type="button" data-sheet="theories">Theories</button>
@@ -46,14 +49,16 @@
     <button type="button" id="menu" data-sheet="all">Index</button>
   </header>
 
-  <div id="gauge" class="hud" aria-hidden="true"><p>Years unanswered</p><div id="gauge-scale"></div><div id="gauge-mark"><span></span></div></div>
+  <div id="depth" class="hud" aria-hidden="true"></div>
+  <p id="deepest" aria-live="polite"></p>
 
   <main>
+    <div id="welcome" class="hud"><h2>Everything nobody knows, and how long nobody has known it.</h2><p>Each light is an open question about nature. The deeper it lies, the longer it has been open.</p></div>
     <nav id="labels" class="hud" aria-label="Mysteries on the map"></nav>
     <section id="panel" aria-label="Mystery" hidden>
+      <div id="panel-head"><p><span id="panel-sea"></span><span id="panel-title"></span></p><button type="button" id="panel-close" aria-label="Close and go back to the map"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button></div>
       <div id="panel-scroll" tabindex="-1"></div>
-      <div id="panel-foot"><button type="button" id="panel-share">Share</button><a id="panel-next" href="#"></a></div>
-      <button type="button" id="panel-close" aria-label="Close and go back to the map"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+      <div id="panel-foot"><button type="button" id="panel-share" aria-live="polite">Share</button><a id="panel-next" href="#"></a></div>
     </section>
   </main>
 
@@ -66,7 +71,7 @@
 
   <dialog id="sheet-index" aria-label="Index">
     <div class="sheet-bar"><div role="tablist" aria-label="Index sections">
-      <button type="button" role="tab" id="tab-all" aria-controls="pane">All mysteries</button>
+      <button type="button" role="tab" id="tab-all" aria-controls="pane">All<span> mysteries</span></button>
       <button type="button" role="tab" id="tab-next" aria-controls="pane">Coming up</button>
       <button type="button" role="tab" id="tab-theories" aria-controls="pane">Theories</button>
       <button type="button" role="tab" id="tab-answered" aria-controls="pane">Answered</button>
@@ -74,7 +79,7 @@
     </div><button type="button" id="sheet-close" aria-label="Close the index"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button></div>
     <div id="pane" role="tabpanel" tabindex="0" autofocus></div>
   </dialog>
-  <noscript><style>#intro,.hud{display:none!important}</style><p style="padding:2rem;font:1.2rem Georgia">This map is drawn by your browser and needs JavaScript. Every mystery also has its own page: <a href="/q/dark-matter">start with dark matter</a>, or see the <a href="/list">full list</a>.</p></noscript>
+  <noscript><link rel="stylesheet" href="/noscript.css"><p class="noscript">This map is drawn by your browser and needs JavaScript. Every mystery also has its own page: <a href="/q/dark-matter">start with dark matter</a>, or see the <a href="/list">full list</a>.</p></noscript>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

@@ -94,7 +94,7 @@
       return { state: 'failed', message: FAILED };
     }
     if (answer && answer.configured === false) return { state: 'none' };
-    if (!answer) return response.status < 500 || response.status === 501 ? { state: 'none' } : { state: 'failed', message: FAILED };
+    if (!answer) return [404, 405, 501].includes(response.status) ? { state: 'none' } : { state: 'failed', message: FAILED };
     if (response.ok) return { state: 'ok', body: answer };
     return { state: response.status < 500 ? 'refused' : 'failed', message: String(answer.message || FAILED), body: answer };
   }
@@ -505,13 +505,14 @@
     var said = h('p.th-said', { id: uid + '-said', role: 'status' });
     var submit = h('button.th-button.th-submit', { type: 'submit' });
     var rules = h('p.th-small');
-    var form = h('form.th-form', { novalidate: true, on: { submit: submitted } },
+    var form = h('form.th-form', { novalidate: true, hidden: !(draft.text || draft.name), on: { submit: submitted } },
       h('h3', { id: uid + '-form' }, 'Leave your own theory'),
       h('label', { for: uid + '-text' }, 'Your theory'), text, counter,
       h('label', { for: uid + '-name' }, 'Your name ', h('span', null, '(optional)')), name,
       h('div.th-hidden', { 'aria-hidden': 'true' }, h('label', { for: uid + '-website' }, 'Leave this empty'), trap),
-      submit, said, rules);
+      said, submit, rules);
     form.setAttribute('aria-labelledby', uid + '-form');
+    var opener = h('button.th-button.th-submit.th-open', { type: 'button', hidden: !form.hidden, on: { click: function () { form.hidden = false; opener.hidden = true; text.focus(); } } }, 'Leave your own theory');
     text.value = typeof draft.text === 'string' ? draft.text : '';
     name.value = typeof draft.name === 'string' ? draft.name : '';
     var sending = false;
@@ -544,6 +545,7 @@
       said.textContent = message;
       said.classList.add('is-bad');
       if (field) { field.setAttribute('aria-invalid', 'true'); field.focus(); }
+      said.scrollIntoView({ block: 'nearest' });
     }
 
     async function submitted(event) {
@@ -597,8 +599,8 @@
       h('section', { 'aria-labelledby': uid + '-people' },
         h('h3', { id: uid + '-people' }, 'What people think'),
         lead, sorter, state, retry, list, more, tail),
-      form);
-    el.append(root);
+      opener, form);
+    el.replaceChildren(root); // the plain list of ideas that was here is for readers without scripts
     draw();
     load();
 

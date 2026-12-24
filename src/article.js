@@ -15,7 +15,7 @@ const out = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener"
 export const ISSUE = 'https://github.com/shivanshu407/themapofunknown/issues/new';
 export const errorLink = (q) => `${ISSUE}?title=${encodeURIComponent(`Correction: ${q.name}`)}&body=${encodeURIComponent('What is wrong:\n\nWhat it should say:\n\nA published source for the correction:\n')}`;
 
-export function articleHTML(q, { seas, byId, experiment, level = 2, href = (id) => `/q/${id}` }) {
+export function articleHTML(q, { seas, byId, experiment, picture = '', level = 2, href = (id) => `/q/${id}` }) {
   const sea = seas.find((s) => s.id === q.field), H = `h${level}`, H2 = `h${level + 1}`;
   const count = q.years >= 1000 ? q.years.toLocaleString('en-GB') : q.years;
   return `<article class="entry" data-id="${esc(q.id)}">
@@ -24,25 +24,26 @@ export function articleHTML(q, { seas, byId, experiment, level = 2, href = (id) 
   <${H} class="entry-question" tabindex="-1">${esc(q.question)}</${H}>
   <p class="entry-years"><strong>${count}</strong> <span>${q.years === 1 ? 'year' : 'years'} since it was first asked, in ${era(q.asked)}. ${esc(q.asked.who)}.</span></p>
   ${q.status === 'open' ? '' : `<p class="entry-status ${q.status}">${STATUS[q.status].long}</p>`}
+  ${picture ? `</div>${picture}<div class="measure">` : ''}
   <p class="scene">${esc(q.scene)}</p>
-  <${H2}>What we know</${H2}>
+  <${H2} class="sub-h">What we know</${H2}>
   <p>${esc(q.known)}</p>
-  ${experiment ? `<div class="hands"><${H2}>Try it yourself</${H2}><div data-experiment="${esc(q.id)}"></div></div>` : ''}
+  ${experiment ? `<div class="hands"><${H2} class="sub-h">Try it yourself</${H2}><div data-experiment="${esc(q.id)}"></div></div>` : ''}
 </div></div>
 <div class="edge"><div class="measure"><p>Knowledge stops here</p><p>${q.checked ? `Checked ${day(q.checked)}` : 'Still being fact-checked'}</p></div></div>
 <div class="deep"><div class="measure">
-  <${H2}>What nobody knows</${H2}>
+  <${H2} class="turn">What nobody knows</${H2}>
   <p class="lead">${esc(q.unknown)}</p>
-  <${H2}>What would settle it</${H2}>
+  <${H2} class="sub-h">What would settle it</${H2}>
   <p>${esc(q.settle)}</p>
   ${q.next ? `<p class="next"><strong>${esc(q.next.when)}</strong> ${esc(q.next.what)} ${out(q.next.url, 'Details')}</p>` : ''}
-  <div class="wall" data-theories><${H2}>The leading ideas</${H2}><dl>${q.ideas.map((i) => `<dt>${esc(i.name)}</dt><dd>${esc(i.text)}</dd>`).join('')}</dl></div>
-  <${H2}>Where this leads</${H2}>
+  <div class="wall" data-theories><${H2} class="turn">The leading ideas</${H2}><dl>${q.ideas.map((i) => `<dt>${esc(i.name)}</dt><dd>${esc(i.text)}</dd>`).join('')}</dl></div>
+  <${H2} class="turn">Where this leads</${H2}>
   <ul class="doors">${q.exits.map((x) => { const t = byId.get(x.to); return `<li><a href="${esc(href(x.to))}" data-to="${esc(x.to)}"><span class="door-name">${esc(t.name)}</span><span class="door-why">${esc(x.why)}</span></a></li>`; }).join('')}</ul>
-  <${H2}>Who is working on it</${H2}>
+  <${H2} class="sub-h">Who is working on it</${H2}>
   <ul class="who">${q.working.map((w) => `<li>${out(w.url, esc(w.who))}<span>${esc(w.what)}</span></li>`).join('')}</ul>
-  ${q.help?.length ? `<${H2}>You can help</${H2}><ul class="who">${q.help.map((h) => `<li><span>${esc(h.what)}</span> ${out(h.url, 'Take part')}</li>`).join('')}</ul>` : ''}
-  <${H2}>Read further</${H2}>
+  ${q.help?.length ? `<${H2} class="sub-h">You can help</${H2}><ul class="who">${q.help.map((h) => `<li><span>${esc(h.what)}</span> ${out(h.url, 'Take part')}</li>`).join('')}</ul>` : ''}
+  <${H2} class="sub-h">Read further</${H2}>
   <ul class="sources">${q.sources.map((s) => `<li>${out(s.url, esc(s.title))}<span>${esc(s.by)}, ${s.year}</span></li>`).join('')}</ul>
   <p class="fine">${out(errorLink(q), 'Report an error on this page')}</p>
 </div></div>

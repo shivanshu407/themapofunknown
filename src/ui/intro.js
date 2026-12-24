@@ -1,11 +1,12 @@
 // The opening: draw a loop, see the square inside it, meet the edge of what is known, fall through.
 import '../widgets/experiments.js';
+import { keepLoop } from './keepsake.js';
 
 const find = window.MOTU.experiments['inscribed-square'].core.find;
 const $ = (id) => document.getElementById(id);
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-export function runIntro({ onFall, onReady, onSkip }) {
+export function runIntro({ onFall, onSkip, photo }) {
   const root = $('intro'), cv = $('sheet'), g = cv.getContext('2d'), words = $('intro-words'), say = $('intro-say'), foot = $('intro-foot'), next = $('intro-next');
   const css = getComputedStyle(document.documentElement), C = (n) => css.getPropertyValue(n).trim();
   const paper = C('--sheet'), ink = C('--ink'), pink = C('--magenta'), rule = C('--rule');
@@ -14,7 +15,13 @@ export function runIntro({ onFall, onReady, onSkip }) {
 
   const later = (f, ms) => timers.push(setTimeout(f, ms));
   const quiet = () => { timers.forEach(clearTimeout); timers = []; };
-  function fit() { W = innerWidth; H = innerHeight; D = Math.min(devicePixelRatio || 1, 2); cv.width = W * D; cv.height = H * D; paint(); }
+  function fit() {
+    const w = W, h = H; W = innerWidth; H = innerHeight;
+    if (pts.length && (w !== W || h !== H)) { // the phone was turned: bring the drawing along
+      const s = Math.min(W, H) / Math.min(w, h), to = ([x, y]) => [W / 2 + (x - w / 2) * s, H * 0.45 + (y - h * 0.45) * s]; pts = pts.map(to); square = square?.map(to) ?? null;
+    }
+    D = Math.min(devicePixelRatio || 1, 2); cv.width = W * D; cv.height = H * D; paint();
+  }
   const centre = () => pts.reduce((s, p) => [s[0] + p[0] / pts.length, s[1] + p[1] / pts.length], [0, 0]);
 
   function paint() {
@@ -69,12 +76,13 @@ export function runIntro({ onFall, onReady, onSkip }) {
     let found = [];
     try { found = find(pts); } catch { /* an odd loop: ask for another */ }
     loops++;
-    if (!found.length) { state = 'still'; paint(); say.textContent = 'That one was too sharp for the square-finder. Try a rounder loop.'; next.hidden = false; foot.hidden = true; return; }
+    if (!found.length) { state = 'still'; paint(); say.textContent = 'That one was too sharp for the square-finder. Try a rounder loop.'; next.hidden = false; $('intro-keep').hidden = true; foot.hidden = true; return; }
     square = found[0].corners ?? found[0].q ?? found[0].points; state = 'found'; snap = 0; foot.hidden = true;
     say.textContent = 'There is a square hiding in it. All four corners touch your line.';
+    $('intro-keep').hidden = false;
+    later(() => { next.hidden = false; $('intro-fall').focus({ preventScroll: true }); }, reduced() ? 0 : 1100);
     later(() => { say.textContent = 'Every loop a hand can draw has one. For loops that crinkle for ever, nobody has known since 1911.'; }, 3400);
-    later(() => { say.textContent = 'You have reached the edge of what is known. It is closer than people think.'; next.hidden = false; $('intro-fall').focus({ preventScroll: true }); }, 8200);
-    onReady?.();
+    later(() => { say.textContent = 'You have reached the edge of what is known. It is closer than people think.'; }, 8200);
   }
   function auto() {
     quiet(); const R = Math.min(W, H) * 0.32, a = Math.random() * 6, n = 170; words.classList.add('gone'); square = null; snap = 0; next.hidden = true; foot.hidden = false; say.textContent = '';
@@ -90,6 +98,7 @@ export function runIntro({ onFall, onReady, onSkip }) {
   listen(cv, 'pointerdown', begin); listen(cv, 'pointermove', move); listen(cv, 'pointerup', end); listen(cv, 'pointercancel', end); listen(window, 'resize', fit);
   listen($('intro-auto'), 'click', auto); listen($('intro-fall'), 'click', fall);
   listen($('intro-again'), 'click', () => { quiet(); pts = []; square = null; state = 'wait'; ghost = 0; say.textContent = loops < 2 ? 'Make it nastier this time. Spikes, squiggles, anything.' : 'Nastier still.'; next.hidden = true; foot.hidden = false; });
+  listen($('intro-keep'), 'click', () => keepLoop({ pts, square, sea: photo, button: $('intro-keep') }));
   listen($('intro-skip'), 'click', () => { finish(); onSkip(); });
   fit(); raf = requestAnimationFrame(tick);
   return { finish };

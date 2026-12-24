@@ -1,8 +1,6 @@
 // The shape of the sea mountain. Shared by the browser and by scripts/prepare-map.mjs, so a mystery always sits on the ground.
 // One rule matters: height below sea level is how long a question has been open. Everything else about the shape is decoration.
 
-export const NOW = 2026;
-
 /** Years open to depth (a negative y). Logarithmic: the same step down for every tenfold of years. */
 export const depthOf = (years) => -26 * Math.log10(1 + Math.max(0, years) / 9);
 export const yearsAt = (y) => (y >= 0 ? 0 : 9 * (10 ** (-y / 26) - 1));

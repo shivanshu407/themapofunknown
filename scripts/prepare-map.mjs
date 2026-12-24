@@ -2,9 +2,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { depthOf, heightAt, NOW } from '../src/world/height.js';
+import { depthOf, heightAt } from '../src/world/height.js';
 import { SEAS, FACT_CHECKED } from '../src/fields.js';
 
+const NOW = new Date().getFullYear();
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dir = path.join(root, 'content');
 const questions = [], answered = [];

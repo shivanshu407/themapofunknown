@@ -119,7 +119,7 @@ export function makeTrail(shared, curve, { color, dash, width = 1.5, opacity = 1
         gl_FragColor = vec4(uCol, a);
       }`
   });
-  const m = new THREE.Mesh(geo, mat); m.frustumCulled = false; m.renderOrder = 4;
+  const m = new THREE.Mesh(geo, mat); m.frustumCulled = false; m.renderOrder = 4; m.userData.path = curve.getPoints(40);
   return m;
 }
 

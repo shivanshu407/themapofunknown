@@ -1,0 +1,2 @@
+#intro, .hud, #skip, #deepest { display: none !important; }
+.noscript { margin: 0; padding: 2rem; max-width: 40rem; font: 1.25rem/1.5 Georgia, serif; color: #eaf6f5; }

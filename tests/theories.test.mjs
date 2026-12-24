@@ -203,7 +203,8 @@ test('an IPv6 household counts as one address', async (t) => {
   const back = (ip) => s.send({ ...person(), ip }, { action: 'back', q: Q, idea: IDEA });
   assert.equal((await back('2001:db8:1:2:aaaa::1')).status, 200);
   refused(await back('2001:DB8:1:2:bbbb:cccc:dddd:eeee'), 409, 'address_backed');
-  assert.equal((await back('2001:db8:1:3::1')).status, 200);
+  refused(await back('2001:db8:1:ff::1'), 409, 'address_backed');
+  assert.equal((await back('2001:db8:1:100::1')).status, 200);
   assert.equal((await back('::ffff:203.0.113.9')).status, 200);
   refused(await back('203.0.113.9, 10.0.0.1'), 409, 'address_backed');
 });

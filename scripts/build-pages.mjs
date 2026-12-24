@@ -28,9 +28,9 @@ const write = (file, h, body) => { const f = path.join(dist, file); fs.mkdirSync
 for (const q of data.questions) {
   const small = { id: q.id, name: q.name, question: q.question, ideas: q.ideas };
   write(`q/${q.id}/index.html`, head({ title: q.question, about: `${q.status === 'claimed' ? 'An answer has been announced and is being checked.' : 'Nobody knows.'} First asked in ${era(q.asked)}. ${q.unknown.split(/(?<=\.) /)[0]}`, url: `/q/${q.id}`, image: `/og/${q.id}.jpg` }),
-    `${bar(`/#${q.id}`, 'See it on the map')}
-  <main>${articleHTML(q, { seas: data.seas, byId, experiment: HANDS.has(q.id), level: 1 })}</main>
-  <div class="dive"><div class="measure"><a href="/#${q.id}">Dive in and see where it lies</a></div></div>
+    `${bar(`/#${q.id}`, 'On the map')}
+  <main>${articleHTML(q, { seas: data.seas, byId, experiment: HANDS.has(q.id), level: 1, picture: `<a class="where" href="/#${q.id}"><img src="/sea/${q.id}.jpg" alt="" width="1400" height="420"><span>Dive in and see where it lies</span></a>` })}
+  <div class="dive"><div class="measure"><a href="/#${q.id}">Dive in and see where it lies</a></div></div></main>
   <script type="application/json" id="entry-data">${JSON.stringify(small).replace(/</g, '\\u003c')}</script>`);
 }
 write('list/index.html', head({ title: 'Everything on the Map of the Unknown', about: `${data.questions.length} things nobody can explain, and ${data.answered.length} that used to be on the list.`, url: '/list', image: '/og/map.jpg' }),
