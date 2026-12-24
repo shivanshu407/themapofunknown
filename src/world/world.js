@@ -279,7 +279,8 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
       const show = chart && !chosen && z < 1 && !mute, sx = clamp(x - s.w / 2, 8, W - s.w - 8), sy = clamp(y - s.h / 2, 62, H - s.h - (portrait ? 130 : 96));
       place(s, sx, sy, show); if (show) taken.push([sx - 4, sy - 4, s.w + 8, s.h + 8]);
     }
-    updateRungs(chart, keep, low, !held || !!flying?.linear);
+    if (tagY > 0) taken.push([0, tagY - 18, portrait ? 92 : 112, 36]);
+    updateRungs(chart, keep, low, !held || (!!flying?.linear && !chart));
     for (const m of marks) {
       const [x, y, z] = project(m.p); m.sx = x; m.sy = y;
       const pr = Math.hypot(m.p.x, m.p.z), facing = (m.p.x * (cam.position.x - m.p.x * 0.6) + m.p.z * (cam.position.z - m.p.z * 0.6)) / (pr * Math.hypot(cam.position.x - m.p.x * 0.6, cam.position.z - m.p.z * 0.6));
@@ -290,7 +291,7 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
       if (m === asking && m.rank > 0) m.rank += 5e4;
       if (exits && !exits.has(m.q.id) && m.q !== chosen && hovered !== m.q.i) m.rank = -1;
     }
-    for (const m of marks) if (!m.w) { m.w = m.el.offsetWidth; m.h = m.el.offsetHeight; const e = m.el.lastElementChild; m.qw = e.offsetWidth; m.qh = e.offsetHeight; }
+    for (const m of marks) if (!m.w) { m.w = m.el.offsetWidth; m.h = m.el.offsetHeight; const e = m.el.lastElementChild; m.qw = e.offsetWidth; m.qh = e.offsetHeight; m.el.style.setProperty('--ask', `${m.qh}px`); }
     const ways = chosen ? new Map(doors.children.map((t) => [t.userData.to, t.userData.path])) : null;
     for (const m of [...marks].sort((a, b) => b.rank - a.rank)) {
       let ok = m.lit && m.rank > 0, x = 0, y = 0, side = true;
@@ -355,8 +356,8 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
         let lo = 0, hi = clamp(Math.acos(Math.min(1, radiusOf(k, c.th + 0.6) / cr)) - 0.16, 0, 1.4); s = spot(c.th + hi);
         if (s[2] >= 1 || s[0] < want) { for (let i = 0; i < 9; i++) { const mid = (lo + hi) / 2; s = spot(c.th + mid); if (s[2] >= 1 || s[0] < want) hi = mid; else lo = mid; } }
       }
-      g.sy = s[2] < 1 ? s[1] : NaN; const x = s[0] - g.w / 2, y = s[1] - g.h / 2, tag = tagY > 0 && y < tagY + 20 && y + g.h > tagY - 20 && x < (portrait ? 96 : 118);
-      const ok = show && s[2] < 1 && x > 2 && x + g.w < keep && y > (portrait ? 48 : 54) && y + g.h < low && !tag && fits(x, y, g.w, g.h);
+      g.sy = s[2] < 1 ? s[1] : NaN; const x = s[0] - g.w / 2, y = s[1] - g.h / 2;
+      const ok = show && s[2] < 1 && x > 2 && x + g.w < keep && y > (portrait ? 48 : 54) && y + g.h < low && fits(x, y, g.w, g.h);
       if (ok) taken.push([x - 3, y - 1, g.w + 6, g.h + 2]); place(g, x, y, ok);
     });
   }
@@ -404,7 +405,7 @@ export function createWorld({ canvas, labels, data, still, light, on }) {
     updateLabels();
     // The pink tag reads the depth of the ground beside it, or of the light being read about.
     const m = chosen && marks[chosen.i], side = !chosen && !flying && Math.abs(free.u - SIDE) < 0.12, chart = c.cut < 0.5;
-    tagY = side || chart ? 0 : m ? clamp(m.sy, 80, H - 60) : H * 0.5;
+    tagY = side || chart || bottom ? 0 : m ? clamp(m.sy, 80, H - 60) : H * 0.5;
     on.view?.({ tag: tagY, years: m ? chosen.years : yearsSeen(H * 0.5), u: free.u, y: c.ly, sky: project(v.set(0, 0, 0).clone())[1], th: c.th, chart, side, chosen, flying: !!flying });
     renderer.render(scene, cam);
   }

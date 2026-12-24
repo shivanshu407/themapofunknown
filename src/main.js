@@ -105,7 +105,7 @@ function show(id) {
 function hide() {
   const id = current, inside = $('panel').contains(document.activeElement) || document.activeElement === document.body;
   current = null; panel?.(); $('panel').hidden = true; document.body.classList.remove('is-reading'); $('panel-scroll').replaceChildren(); document.title = 'The Map of the Unknown'; world?.close(); layPanel(); guard();
-  if (!world) sheet.show('all'); else if (inside) requestAnimationFrame(() => (world.mark(id) ?? $('brand')).focus({ preventScroll: true }));
+  if (!world) setTimeout(() => { if (!current) sheet.show('all'); }); else if (inside) requestAnimationFrame(() => (world.mark(id) ?? $('brand')).focus({ preventScroll: true }));
 }
 const here = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
 function go(id) {
@@ -154,9 +154,12 @@ addEventListener('resize', () => { layPanel(); guard(); if ($('welcome').classLi
 let introRun = null;
 const arrive = () => { document.body.classList.remove('at-intro', 'is-falling'); deepest(null); memory.set('seen', 1); guard(); };
 /** The title in the sky. It says what this place is, and goes as soon as the visitor starts to move. */
-function welcome(on) {
-  const t = $('welcome'); t.classList.toggle('on', on); const b = on && t.getBoundingClientRect(); world?.title(b ? [b.x - 10, b.y - 6, b.width + 34, b.height + 12] : null);
-  if (on) hint(matchMedia('(pointer: coarse)').matches ? 'Swipe to go round, up to go deeper.' : 'Drag to go round and scroll to go deeper, or use the arrow keys.', 14000);
+function welcome(yes) {
+  let on = yes;
+  const t = $('welcome'); t.classList.toggle('on', on); t.classList.remove('short'); if (on && view.sky && t.getBoundingClientRect().bottom > view.sky - 8) t.classList.add('short');
+  if (on && view.sky && t.getBoundingClientRect().bottom > view.sky) t.classList.remove('on'), on = false;
+  const b = on && t.getBoundingClientRect(); world?.title(b ? [b.x - 10, b.y - 6, b.width + 34, b.height + 12] : null);
+  if (yes) hint(matchMedia('(pointer: coarse)').matches ? 'Swipe to go round, up to go deeper.' : 'Drag to go round and scroll to go deeper, or use the arrow keys.', 14000);
 }
 const land = () => { arrive(); welcome(true); $('brand').focus({ preventScroll: true }); };
 function intro() {

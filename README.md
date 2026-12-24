@@ -1,79 +1,69 @@
 # The Map of the Unknown
 
-This project organises open questions from physics, cosmology, particle physics,
-information theory, mathematics and consciousness into a **web of mysteries**.
-Each node in the network represents an unresolved question and edges
-indicate connections between them. By visualising and augmenting this map, you
-can begin to see how seemingly disparate problems often point to deeper
-structures in our understanding of reality.  Inspired by a reflection on how
-humanity’s greatest theories still contain cracks and how uncovering the
-**unknown** is itself a noble pursuit【fileciteturn0file0L33-L45】, the map is
-designed as a **network**, not a chronological tree.  Some nodes represent
-bridging questions—such as how entropy relates to the arrow of time or what
-determines the ultimate fate of the universe—that link multiple domains
-together.  These connections highlight that many mysteries in physics and
-mathematics do not stand alone but intertwine across disciplines.
+Sixty-six things nobody can explain, laid out as an ocean you can dive into. Every light is an open question about nature. The deeper it lies, the longer it has been open. The island in the middle is what people have worked out.
 
-## How it works
+Live at https://themapofunknown.vercel.app
 
-The front‑end is a simple static page built with HTML, CSS and
-[D3.js](https://d3js.org/) for rendering a force‑directed graph. The initial
-dataset consists of a handful of canonical open questions curated from
-trustworthy sources. Each question includes:
+## Run it
 
-* **Question** – the core mystery.
-* **Why it matters** – a brief explanation of its significance.
-* **Current leading ideas** – prevailing hypotheses or approaches.
-* **Assumptions** – key assumptions underpinning current thinking.
-* **Connections** – links to other questions that appear related.
+You need Node 22 or later.
 
-Users can add their own questions via the form on the right side of the
-interface. New entries require selecting a category, supplying descriptive
-fields and optionally connecting the question to existing nodes. Custom
-questions are persisted in the browser’s `localStorage` so they remain on
-subsequent visits.
+```
+npm install
+npm run dev        the site, reloading as you edit
+npm run build      the finished site in dist/
+npm run preview    dist/ plus the theories API, kept in memory (run the build first)
+npm test           tests for the theories API
+npm run pictures   redraw the pictures in public/og and public/sea (needs Playwright with Chromium)
+```
 
-## Initial data sources
+`npm run dev` has no API, so theories are kept in your own browser. Use `npm run preview` to try the shared wall.
 
-The initial list of open questions was assembled from widely cited sources,
-including:
+## Change what the map says
 
-* John Baez’s **Open Questions in Physics** list, which highlights foundational
-  puzzles such as the measurement problem and the search for a quantum
-  computer【551633113154856†L66-L80】.
-* The **Quantum gravity** section of the Wikipedia entry on unsolved problems in
-  physics, which emphasises the challenge of unifying quantum mechanics and
-  general relativity and the problem of time【909088187794837†L243-L277】.
-* Cosmology puzzles like cosmic inflation, dark matter and dark energy
-  documented in the same Wikipedia list【909088187794837†L294-L337】.
-* Particle physics mysteries including the hierarchy problem, magnetic
-  monopoles and neutrino masses【909088187794837†L344-L400】.
-* Mathematical Millennium Prize Problems such as the P vs NP problem【837152102850054†L74-L104】,
-  the Riemann hypothesis【128795637839510†L245-L279】 and the Navier–Stokes existence and
-  smoothness problem【551633113154856†L54-L64】.
-* The **hard problem of consciousness**, which asks why physical processes
-  generate subjective experience【79714064107532†L174-L196】.
+All the writing is in `content/*.json`, one entry per mystery. Edit an entry and rebuild. The build stops if two mysteries share an id or a link points nowhere.
 
-In addition to the concrete questions sourced above, the initial dataset
-contains a few **bridging questions** to illustrate how themes recur across
-fields.  For example, the map asks how entropy is linked to the arrow of time
-and what will ultimately happen to our universe.  These questions do not stem
-from a single source but synthesize ideas from thermodynamics, cosmology
-and quantum gravity to encourage users to draw connections between them.
+| Field | What it does |
+| --- | --- |
+| `asked.year` | When the question was first clearly asked. This alone sets how deep it lies. Negative years are BCE. |
+| `field` | Which sea it is in. The nine seas are in `src/fields.js`. |
+| `status` | `open`, `disputed` (the evidence is contested), `framing` (experts doubt the question itself) or `claimed` (an answer is being checked). |
+| `ideas` | The leading explanations. Visitors can back these, so keep an idea's `id` once it is live. |
+| `doors` | Links to other mysteries, with a sentence on how the two bear on each other. They show from both ends. |
+| `next` | A dated result to look forward to. It appears under "Coming up". |
+| `checked` | The day somebody last checked the facts. |
 
-These citations are provided both to credit the original authors and to serve
-as starting points for readers who wish to delve deeper. Whenever you add
-further questions, consider annotating them with similar references.
+When a mystery is solved, move it from `questions` to `answered` and say when and how. It then stands on the island.
 
-## Developing locally
+`FACT_CHECKED` in `src/fields.js` decides whether pages show the `checked` date or say "Still being fact-checked".
 
-To run the map locally, open `index.html` in a modern web browser. No build
-steps or servers are required. If you wish to reset the map (removing all
-custom questions), clear the `localStorage` for the site in your browser’s
-developer tools.
+After changing a question, its year or its status, run `npm run build && npm run pictures -- its-id`, then build again.
 
-## Deploying
+The number of years is worked out when the site is built and again in the visitor's browser. Rebuild each January so the plain pages keep up.
 
-This repository is intended to be deployed on Vercel as a static site. Simply
-connect your GitHub repo to Vercel and trigger a deployment. Vercel will
-detect the static content and serve `index.html` as the entry point.
+## Turn on shared theories
+
+Until a database is connected, theories are saved only in each visitor's own browser, and the page says so. To share them:
+
+1. In Vercel, install [Upstash for Redis](https://vercel.com/marketplace/upstash/upstash-kv) on the free plan and connect it to this project, leaving the prefix blank. That adds `KV_REST_API_URL` and `KV_REST_API_TOKEN`.
+2. In Project Settings, Environment Variables, add `ADMIN_KEY` with 16 or more characters. The page at `/admin.html` can make one for you.
+3. Redeploy.
+
+Nobody needs an account. Each address counts once per idea or theory, a scrambled form of it is kept for up to 30 days, and three reports from different addresses hide a theory. You can bring it back or delete it at `/admin.html`.
+
+## Where things are
+
+| Folder | Contents |
+| --- | --- |
+| `src/world/` | The sea: terrain, water, lights, whale, camera |
+| `src/ui/` | The opening, the index, the loop picture, the sound |
+| `src/widgets/` | The hands-on experiments and the theory wall |
+| `src/world/height.js` | The shape of the mountain, shared by the browser and the build so that every light sits on the ground |
+| `scripts/` | Places the mysteries, writes a plain page for each, serves the site locally |
+| `api/theories.js` | The one server function |
+
+Add `?map` to the address to skip the opening. Browsers that cannot draw 3D get the same mysteries as a list, and every mystery has its own page at `/q/its-id`.
+
+## Credits
+
+Built with [three.js](https://threejs.org) and [Vite](https://vite.dev). Type is Alegreya and Alegreya Sans by Juan Pablo del Peral, under the SIL Open Font Licence. The galaxy in the dark matter experiment is NGC 3198, from the [SPARC database](https://astroweb.case.edu/SPARC/) (Lelli, McGaugh and Schombert, 2016). Sources for each mystery are listed on its page.

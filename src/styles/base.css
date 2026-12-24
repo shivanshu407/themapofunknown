@@ -7,7 +7,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 400 19px/1.5 var(--serif); color: var(--ink); background: var(--sheet); font-variant-numeric: lining-nums; }
+body { margin: 0; font: 400 1.1875rem/1.5 var(--serif); color: var(--ink); background: var(--sheet); font-variant-numeric: lining-nums; }
 h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
