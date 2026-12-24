@@ -1,0 +1,132 @@
+/* Theories and backings. Everything sits under .th, on the dark half of a panel unless .th-light is added. */
+
+.th {
+  --th-text: var(--foam);
+  --th-quiet: var(--foam-2);
+  --th-accent: var(--magenta-lit);
+  --th-ground: var(--deep);
+  --th-note: var(--abyss);
+  --th-line: color-mix(in srgb, var(--foam-2) 38%, transparent);
+  color: var(--th-text);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.45;
+}
+.th.th-light {
+  --th-text: var(--ink);
+  --th-quiet: var(--ink-2);
+  --th-accent: var(--magenta);
+  --th-ground: var(--sheet);
+  --th-note: transparent;
+  --th-line: var(--rule);
+}
+.th *, .th *::before, .th *::after { box-sizing: border-box; }
+.th [hidden] { display: none !important; }
+.th p, .th h3, .th h4, .th ul, .th ol { margin: 0; padding: 0; }
+.th ul, .th ol { list-style: none; }
+
+.th section, .th .th-form { margin: 0 0 40px; }
+.th .th-form { margin-bottom: 0; }
+.th h3 { font-family: var(--serif); font-size: 25px; font-weight: 700; line-height: 1.2; text-wrap: balance; }
+.th .th-lead, .th .th-state { color: var(--th-quiet); font-family: var(--sans); font-size: 17px; line-height: 1.35; }
+.th .th-lead { margin-top: 4px; }
+.th .th-state { margin-top: 16px; }
+.th .th-state:empty, .th .th-note:empty, .th .th-said:empty { margin: 0; }
+.th .th-small { color: var(--th-quiet); font-family: var(--sans); font-size: 15px; line-height: 1.4; }
+.th .th-text { overflow-wrap: anywhere; }
+
+/* Buttons */
+.th button { font-family: var(--sans); font-size: 16px; line-height: 1.2; cursor: pointer; }
+.th .th-button {
+  flex: none;
+  min-height: 40px;
+  padding: 8px 14px;
+  color: var(--th-text);
+  background: transparent;
+  border: 1px solid var(--th-quiet);
+  border-radius: 2px;
+}
+.th .th-button:hover { border-color: var(--th-text); }
+.th .th-button.is-on { color: var(--abyss); background: var(--th-accent); border-color: var(--th-accent); }
+.th .th-quiet {
+  min-height: 40px;
+  padding: 8px;
+  color: var(--th-quiet);
+  background: none;
+  border: 0;
+  border-radius: 2px;
+}
+.th .th-quiet:hover { color: var(--th-text); text-decoration: underline; }
+.th button:disabled, .th button[aria-disabled="true"] { opacity: 0.6; cursor: default; }
+.th :focus-visible { outline: 2px solid var(--th-accent); outline-offset: 2px; }
+
+/* The scientific ideas: a ruled ledger */
+.th .th-ideas { margin-top: 16px; border-bottom: 1px solid var(--th-line); }
+.th .th-ideas > li { padding: 14px 0 16px; border-top: 1px solid var(--th-line); }
+.th .th-idea-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.th .th-idea-head .th-button { min-width: 92px; }
+.th h4 { font-family: var(--sans); font-size: 19px; font-weight: 700; line-height: 1.25; }
+.th .th-ideas .th-text { margin-top: 4px; font-size: 18px; }
+.th .th-tally { display: flex; align-items: center; gap: 12px; margin-top: 10px; color: var(--th-quiet); font-family: var(--sans); font-size: 15px; font-variant-numeric: tabular-nums; }
+.th .th-bar { flex: 1; height: 3px; background: color-mix(in srgb, var(--th-quiet) 20%, transparent); }
+.th .th-bar > span { display: block; height: 100%; background: var(--th-text); transition: width 0.3s; }
+.th .th-tally.is-on .th-bar > span { background: var(--th-accent); }
+.th .th-count { min-width: 92px; text-align: right; }
+.th .th-bar[hidden] + .th-count { text-align: left; }
+
+/* Visitors' theories: separate notes */
+.th .th-sort { display: flex; gap: 4px; margin: 12px 0 0 -8px; }
+.th .th-sort button { min-height: 40px; padding: 8px; color: var(--th-quiet); background: none; border: 0; border-radius: 2px; text-underline-offset: 6px; }
+.th .th-sort button[aria-pressed="true"] { color: var(--th-text); text-decoration: underline 2px var(--th-accent); }
+.th .th-state + .th-button:not([hidden]) { margin-top: 12px; }
+.th .th-list { margin-top: 16px; }
+.th .th-sort:not([hidden]) ~ .th-list { margin-top: 8px; }
+.th .th-list > li { margin-bottom: 8px; padding: 14px 16px 8px; background: var(--th-note); border-radius: 3px; }
+.th .th-list .th-text { white-space: pre-line; }
+.th .th-list > .th-gone { padding-bottom: 14px; color: var(--th-quiet); font-family: var(--sans); font-size: 16px; }
+.th .th-meta { display: flex; flex-wrap: wrap; margin-top: 8px; color: var(--th-quiet); font-family: var(--sans); font-size: 15px; line-height: 1.4; }
+.th .th-meta > :not(:last-child)::after { content: "·"; margin: 0 6px; }
+.th .th-by { overflow-wrap: anywhere; }
+.th .th-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; margin-top: 10px; padding-bottom: 6px; }
+.th .th-ask { flex: 1 1 100%; font-family: var(--sans); font-size: 16px; }
+.th .th-note, .th .th-said { margin-top: 8px; font-family: var(--sans); font-size: 16px; line-height: 1.35; }
+.th .th-list .th-note:not(:empty) { margin: 0 0 8px; }
+.th .th-more { margin-top: 4px; width: 100%; }
+
+/* The form */
+.th .th-form label { display: block; margin: 16px 0 6px; font-family: var(--sans); font-size: 17px; font-weight: 700; }
+.th .th-form label span { color: var(--th-quiet); font-weight: 400; }
+.th textarea, .th input {
+  display: block;
+  width: 100%;
+  color: var(--th-text);
+  background: var(--abyss);
+  border: 1px solid var(--th-quiet);
+  border-radius: 2px;
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.45;
+}
+.th textarea { min-height: 150px; padding: 10px 12px; resize: vertical; }
+.th input { height: 44px; padding: 0 12px; }
+.th textarea:focus-visible, .th input:focus-visible { outline-offset: 0; }
+.th [aria-invalid="true"] { border-color: var(--th-accent); }
+.th .th-form .th-small { margin-top: 6px; }
+.th .th-submit { margin-top: 18px; min-height: 44px; padding: 10px 20px; font-weight: 700; color: var(--deep); background: var(--foam); border-color: var(--foam); }
+.th .th-submit:hover { background: var(--sheet); }
+.th .th-submit ~ .th-small { margin-top: 14px; }
+.th .is-bad { color: var(--th-accent); }
+
+/* The most backed theories on the map */
+.th .th-popular > li { padding: 14px 0 16px; border-top: 1px solid var(--th-line); }
+.th .th-state:not(:empty) ~ .th-popular { margin-top: 16px; }
+.th .th-state:empty ~ .th-popular > li:first-child { border-top: 0; padding-top: 0; }
+.th .th-on { color: var(--th-quiet); font-family: var(--sans); font-size: 16px; }
+.th .th-on a { display: inline-block; padding: 8px 0; color: var(--th-text); font-weight: 700; text-decoration: underline 1px var(--th-accent); text-underline-offset: 4px; }
+
+/* For screen readers only, and for the box that only programs fill in */
+.th .th-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .th .th-bar > span { transition: none; }
+}

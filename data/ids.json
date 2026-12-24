@@ -1,0 +1,350 @@
+{
+ "inflation": [
+  "slow-rolling-field",
+  "bounce",
+  "mirror-universe"
+ ],
+ "dark-matter": [
+  "wimps",
+  "axions",
+  "primordial-black-holes",
+  "different-gravity"
+ ],
+ "dark-energy": [
+  "cosmological-constant",
+  "fading-field",
+  "faulty-yardstick",
+  "gravity-at-distance"
+ ],
+ "matter-antimatter": [
+  "leptogenesis",
+  "boiling-universe",
+  "hidden-antimatter"
+ ],
+ "fate-of-the-universe": [
+  "big-freeze",
+  "big-crunch",
+  "big-rip",
+  "vacuum-decay"
+ ],
+ "hubble-tension": [
+  "hidden-error",
+  "early-dark-energy",
+  "local-void"
+ ],
+ "beginning": [
+  "no-boundary",
+  "bounce",
+  "something-from-nothing"
+ ],
+ "early-black-holes": [
+  "born-big",
+  "greedy-eaters",
+  "overweight-on-paper",
+  "older-than-stars"
+ ],
+ "cosmic-size": [
+  "endless",
+  "wrapped",
+  "closed-curve"
+ ],
+ "fast-radio-bursts": [
+  "magnetar-flares",
+  "neutron-star-pairs",
+  "one-off-collisions"
+ ],
+ "earthquakes": [
+  "slow-start",
+  "cascade",
+  "hidden-patterns"
+ ],
+ "earths-water": [
+  "built-in",
+  "wet-asteroids",
+  "made-here",
+  "comets"
+ ],
+ "plate-tectonics": [
+  "early-gradual",
+  "late-arrival",
+  "plume"
+ ],
+ "inner-core": [
+  "slow-swing",
+  "restless-surface",
+  "late-birth"
+ ],
+ "ball-lightning": [
+  "burning-soil",
+  "microwave-bubble",
+  "made-in-the-brain"
+ ],
+ "moon-origin": [
+  "twin-neighbours",
+  "mixing-cloud",
+  "many-blows"
+ ],
+ "planet-nine": [
+  "distant-giant",
+  "smaller-world",
+  "no-planet",
+  "passing-star"
+ ],
+ "great-unconformity": [
+  "snowball-ice",
+  "tectonics",
+  "many-gaps"
+ ],
+ "deep-biosphere": [
+  "hot-floor",
+  "slow-living",
+  "rock-power"
+ ],
+ "milky-seas": [
+  "dying-algae",
+  "fish-lure",
+  "climate-trigger"
+ ],
+ "dark-oxygen": [
+  "nodule-battery",
+  "trapped-air",
+  "microbes-or-radiation"
+ ],
+ "origin-of-life": [
+  "rna-first",
+  "alkaline-vents",
+  "drying-ponds"
+ ],
+ "are-we-alone": [
+  "microbes-common",
+  "rare-life",
+  "quiet-neighbours"
+ ],
+ "complex-cells": [
+  "power-first",
+  "complexity-first",
+  "embrace"
+ ],
+ "cambrian-explosion": [
+  "oxygen",
+  "arms-race",
+  "long-fuse"
+ ],
+ "sex": [
+  "red-queen",
+  "clearing-mutations",
+  "faster-adaptation"
+ ],
+ "ageing": [
+  "selection-fades",
+  "damage-builds",
+  "lost-instructions"
+ ],
+ "animal-navigation": [
+  "quantum-eye",
+  "inner-ear",
+  "iron-cells"
+ ],
+ "body-shape": [
+  "chemical-maps",
+  "push-and-pull",
+  "electrical-pattern"
+ ],
+ "deep-sea-life": [
+  "millions-of-species",
+  "wide-ranging-few",
+  "chemical-oases"
+ ],
+ "eels": [
+  "temperature-fronts",
+  "undersea-ridge",
+  "scattered-spawning"
+ ],
+ "whale-song": [
+  "courtship-display",
+  "song-as-sonar",
+  "clan-badges",
+  "building-blocks"
+ ],
+ "riemann": [
+  "lattice-squeeze",
+  "boil-it-down",
+  "hidden-instrument"
+ ],
+ "navier-stokes": [
+  "broken-by-a-push",
+  "broken-unaided",
+  "a-fragile-accident"
+ ],
+ "p-vs-np": [
+  "p-is-smaller",
+  "p-equals-np",
+  "beyond-proof"
+ ],
+ "collatz": [
+  "all-fall",
+  "second-loop",
+  "runaway",
+  "undecidable"
+ ],
+ "goldbach": [
+  "true-by-crowding",
+  "riemann-first",
+  "a-lone-exception"
+ ],
+ "twin-primes": [
+  "never-ending",
+  "squeeze-the-gap",
+  "break-parity"
+ ],
+ "perfect-numbers": [
+  "none-exist",
+  "one-is-hiding",
+  "learn-from-spoofs"
+ ],
+ "inscribed-square": [
+  "always-a-square",
+  "keep-squares-large",
+  "a-wild-loop"
+ ],
+ "why-maths-works": [
+  "world-is-maths",
+  "we-count-the-hits",
+  "made-from-the-world",
+  "a-good-map"
+ ],
+ "weak-gravity": [
+  "supersymmetry",
+  "extra-dimensions",
+  "selection",
+  "no-puzzle"
+ ],
+ "magnetic-monopoles": [
+  "relics",
+  "light-poles",
+  "no-poles"
+ ],
+ "neutrino-mass": [
+  "seesaw",
+  "dirac",
+  "loops"
+ ],
+ "three-generations": [
+  "family-symmetry",
+  "hidden-shape",
+  "smaller-parts"
+ ],
+ "constants": [
+  "final-theory",
+  "many-universes",
+  "changing",
+  "brute"
+ ],
+ "cosmic-rays": [
+  "active-galaxies",
+  "star-mergers",
+  "starbursts"
+ ],
+ "hard-problem": [
+  "physicalism",
+  "dualism",
+  "panpsychism",
+  "illusionism"
+ ],
+ "sleep": [
+  "synapse-reset",
+  "cell-repair",
+  "energy-overflow",
+  "waste-clearance"
+ ],
+ "dreams": [
+  "by-product",
+  "rehearsal",
+  "memory-sorting",
+  "overfitting"
+ ],
+ "memory": [
+  "synapse-pattern",
+  "molecular-lock",
+  "inside-cells"
+ ],
+ "anaesthesia": [
+  "receptors",
+  "lost-stability",
+  "microtubules"
+ ],
+ "machine-consciousness": [
+  "right-computation",
+  "needs-life",
+  "right-hardware",
+  "cannot-know"
+ ],
+ "animal-minds": [
+  "widespread",
+  "needs-cortex",
+  "many-kinds"
+ ],
+ "measurement": [
+  "many-worlds",
+  "collapse",
+  "pilot-waves",
+  "nothing-to-explain"
+ ],
+ "entanglement": [
+  "distant-influence",
+  "branching",
+  "superdeterminism",
+  "information"
+ ],
+ "quantum-computers": [
+  "chips",
+  "atoms",
+  "noise-wins"
+ ],
+ "superconductors": [
+  "spin-ripples",
+  "ready-made-pairs",
+  "extra-pull"
+ ],
+ "glass": [
+  "ideal-glass",
+  "traffic-jam",
+  "thwarted-order"
+ ],
+ "quantum-gravity": [
+  "strings",
+  "loops",
+  "classical-gravity"
+ ],
+ "nature-of-time": [
+  "block",
+  "emergent",
+  "real-time"
+ ],
+ "arrow-of-time": [
+  "past-hypothesis",
+  "two-arrows",
+  "smooth-start"
+ ],
+ "black-hole-interiors": [
+  "true-end",
+  "bounce",
+  "fuzzball"
+ ],
+ "information-paradox": [
+  "gets-out",
+  "is-lost",
+  "remnant",
+  "firewall"
+ ],
+ "holography": [
+  "on-the-sky",
+  "on-the-horizon",
+  "special-case"
+ ],
+ "three-dimensions": [
+  "unwound-strings",
+  "only-three-livable",
+  "built-from-pieces"
+ ]
+}

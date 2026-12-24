@@ -1,0 +1,15 @@
+:root {
+  --sheet: #fbf6e6; --ink: #10212b; --ink-2: #4a5a62; --rule: #d9cda3; --land: #f2dfa7;
+  --shallow: #bfe3e6; --mid: #3b86a4; --deep: #0c2c49; --abyss: #071b31; --foam: #eaf6f5; --foam-2: #a9c6cf;
+  --magenta: #c2186b; --magenta-lit: #ff8abb;
+  --serif: 'Alegreya', Georgia, serif; --sans: 'Alegreya Sans', system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 19px/1.5 var(--serif); color: var(--ink); background: var(--sheet); font-variant-numeric: lining-nums; }
+h1, h2, h3, h4, p, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }
+[hidden] { display: none !important; }

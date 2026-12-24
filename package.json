@@ -1,0 +1,22 @@
+{
+  "name": "map-of-the-unknown",
+  "private": true,
+  "version": "2.0.0",
+  "description": "An ocean of everything unexplained in nature. The deeper a mystery lies, the longer it has been open.",
+  "scripts": {
+    "prepare-map": "node scripts/prepare-map.mjs",
+    "dev": "node scripts/prepare-map.mjs && vite",
+    "build": "node scripts/prepare-map.mjs && vite build && node scripts/build-pages.mjs",
+    "preview": "node scripts/dev-server.mjs dist",
+    "test": "node --test",
+    "pictures": "node scripts/pictures.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/alegreya": "^5.3.1",
+    "@fontsource/alegreya-sans": "^5.3.1",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  }
+}
