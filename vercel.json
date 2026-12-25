@@ -4,10 +4,16 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/theories.js": {
+    "api/*.js": {
       "includeFiles": "data/ids.json"
     }
   },
+  "crons": [
+    {
+      "path": "/api/tidy",
+      "schedule": "0 4 * * *"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

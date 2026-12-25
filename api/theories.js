@@ -2,7 +2,7 @@
 
 /*
  * Visitors' theories and backings for The Map of the Unknown.
- * One Vercel Node function, no dependencies, Upstash Redis over its REST pipeline.
+ * One Vercel Node function, no dependencies. It keeps them in Supabase, through the functions in supabase/setup.sql.
  *
  * GET  /api/theories?q=<id>             idea counts, the 50 most backed theories, total
  * GET  /api/theories?q=<id>&sort=new    the 50 newest theories for that question
@@ -10,19 +10,8 @@
  * POST /api/theories  {action, ...}     post, back, unback, report
  *                                       list, hide, restore, delete (need ADMIN_KEY)
  *
- * What is stored (every key starts with "motu:"):
- *   t:<id>        one theory as JSON {q, text, name, at}
- *   b:<question>  visible theories, scored by backings then age (see BACKING)
- *   n:<question>  visible theories, scored by time
- *   i:<question>  hash of idea id -> number of backings
- *   pop           every visible theory on the map, scored like b:
- *   new           every theory not deleted, hidden ones too, scored by time
- *   hidden        hidden theories, keeping the score they had
- *   rep           report counts. KEPT or a little above it: the owner decided to keep it
- *   total         number of backings on the whole map
- *   v:, a:        who backed or reported what: keyed hashes of a browser token or address
- *   r:, d:        rate limits and repeated texts, also hashes
- * Everything derived from an address expires. No address or token is stored, logged or returned.
+ * This file decides what a theory may say and who may do what. The database keeps the counts right.
+ * Addresses and browser tokens reach the database only as keyed hashes that expire. None is stored, logged or returned.
  */
 
 const crypto = require('crypto');
@@ -40,13 +29,8 @@ const REPORTS_TO_HIDE = 3;
 const ADDRESS_TTL = 30 * DAY;
 const TOKEN_TTL = 365 * DAY;
 const REPEAT_TTL = 30 * DAY;
-const KEPT = -1000000;
-const REDIS_TIMEOUT_MS = 4000;
+const STORE_TIMEOUT_MS = 5000;
 const MEMO_MS = 15000;
-
-// One number sorts by backings first and then by newest: backings * BACKING + seconds since 1970.
-// Exact in a double up to 900,000 backings.
-const BACKING = 1e10;
 
 // [allowed, seconds]. All are per address except postEveryone.
 const LIMITS = {
@@ -100,57 +84,48 @@ class Refusal extends Error {
 
 const badRequest = () => new Refusal(400, 'bad_request', 'That request did not make sense.');
 
-/* ---------- Redis ---------- */
+/* ---------- Supabase ---------- */
 
 class StorageError extends Error {}
+// The project is connected, but supabase/setup.sql has not been run in it yet.
+class NotSetUp extends StorageError {}
 
 function credentials() {
-  const e = process.env;
-  const pairs = [
-    [e.KV_REST_API_URL, e.KV_REST_API_TOKEN],
-    [e.UPSTASH_REDIS_REST_URL, e.UPSTASH_REDIS_REST_TOKEN],
-  ];
-  const pair = pairs.find((p) => p[0] && p[1]);
-  return pair ? { url: pair[0].trim().replace(/\/+$/, ''), token: pair[1].trim() } : null;
+  const url = (process.env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
+  const key = (process.env.SUPABASE_SECRET_KEY || '').trim();
+  return url && key ? { url, key } : null;
 }
 
-// Sends several commands in one request and returns their results in order.
-// The error it throws never carries the address, the token, a key or a visitor's text.
-async function redis(db, commands) {
-  let answers;
+// Calls one of the functions in supabase/setup.sql.
+// The error it throws never carries the address, the key, a hash or a visitor's text.
+async function ask(db, name, args) {
+  let response;
+  let answer;
   try {
-    const response = await fetch(db.url + '/pipeline', {
+    response = await fetch(db.url + '/rest/v1/rpc/' + name, {
       method: 'POST',
-      headers: { Authorization: 'Bearer ' + db.token, 'Content-Type': 'application/json' },
-      body: JSON.stringify(commands.map((c) => c.map(String))),
+      headers: { apikey: db.key, 'Content-Type': 'application/json' },
+      body: JSON.stringify(args || {}),
       redirect: 'error',
-      signal: AbortSignal.timeout(REDIS_TIMEOUT_MS),
+      signal: AbortSignal.timeout(STORE_TIMEOUT_MS),
     });
-    if (!response.ok) {
-      await response.arrayBuffer().catch(() => {});
-      throw new StorageError('http ' + response.status);
-    }
-    answers = await response.json();
+    if (response.status === 204) return null;
+    answer = await response.json().catch(() => null);
   } catch (e) {
-    if (e instanceof StorageError) throw e;
     throw new StorageError(e && e.name === 'TimeoutError' ? 'timeout' : 'no answer');
   }
-  if (!Array.isArray(answers) || answers.length !== commands.length) throw new StorageError('odd answer');
-  return answers.map((a, i) => {
-    if (!a || typeof a !== 'object' || a.error || !('result' in a)) {
-      const why = a && /limit exceeded|quota/i.test(String(a.error)) ? 'over its limit' : 'refused';
-      throw new StorageError(commands[i][0] + ' ' + why);
-    }
-    return a.result;
-  });
+  if (response.ok) return answer;
+  const code = answer && /^[A-Z0-9]{5,8}$/.test(answer.code) ? ' ' + answer.code : '';
+  if (code === ' PGRST202') throw new NotSetUp('has no ' + name + ', so run supabase/setup.sql');
+  throw new StorageError(name + ' http ' + response.status + code);
 }
 
 /* ---------- hashes ---------- */
 
-// Keyed with a secret derived from the database token, so the owner has nothing extra to set and a copy of
+// Keyed with a secret derived from the database key, so the owner has nothing extra to set and a copy of
 // the data alone cannot be matched to addresses. Each purpose and item gives a different hash of one visitor.
 function digest(db, ...parts) {
-  const salt = crypto.createHmac('sha256', db.token).update('motu theories salt 1').digest();
+  const salt = crypto.createHmac('sha256', db.key).update('motu theories salt 1').digest();
   return crypto.createHmac('sha256', salt).update(JSON.stringify(parts)).digest('base64url').slice(0, 24);
 }
 
@@ -181,7 +156,7 @@ function networkOf(address) {
 
 /* ---------- rate limits ---------- */
 
-// Remembers refusals on this instance, so a flood stops costing Redis commands.
+// Remembers refusals on this instance, so a flood stops reaching the database.
 const refusedUntil = new Map();
 
 function tooMany(until) {
@@ -200,16 +175,14 @@ async function limit(db, names, address) {
     const [allowed, seconds] = LIMITS[name];
     const slot = Math.floor(now / 1000 / seconds);
     const who = name === 'postEveryone' ? 'everyone' : address;
-    return { allowed, seconds, name, until: (slot + 1) * seconds * 1000, key: 'motu:r:' + digest(db, 'limit', name, slot, who) };
+    return { allowed, seconds, name, until: (slot + 1) * seconds * 1000, key: digest(db, 'limit', name, slot, who) };
   });
   for (const c of checks) if (refusedUntil.has(c.key)) throw c.name === 'postEveryone' ? busy() : tooMany(c.until);
 
-  const commands = [];
-  for (const c of checks) commands.push(['SET', c.key, '0', 'EX', c.seconds, 'NX'], ['INCR', c.key]);
-  const answers = await redis(db, commands);
+  const counts = await ask(db, 'motu_limit', { p_keys: checks.map((c) => c.key), p_seconds: checks.map((c) => c.seconds) });
   for (let i = 0; i < checks.length; i++) {
     const c = checks[i];
-    if (Number(answers[i * 2 + 1]) <= c.allowed) continue;
+    if (counts[i] <= c.allowed) continue;
     for (const [key, until] of refusedUntil) if (until <= now) refusedUntil.delete(key);
     if (refusedUntil.size < 5000) refusedUntil.set(c.key, c.until);
     throw c.name === 'postEveryone' ? busy() : tooMany(c.until);
@@ -310,83 +283,20 @@ function readTheory(body) {
 
 /* ---------- reading ---------- */
 
-const memberOf = (q, id) => q + '/' + id;
-const backsIn = (score) => Math.max(0, Math.floor(Number(score) / BACKING));
-
-function pairs(flat) {
-  const out = [];
-  for (let i = 0; Array.isArray(flat) && i + 1 < flat.length; i += 2) out.push([String(flat[i]), flat[i + 1]]);
-  return out;
-}
-
-function parseTheory(raw) {
-  if (raw == null) return null;
-  try {
-    const t = typeof raw === 'string' ? JSON.parse(raw) : raw;
-    return t && typeof t.text === 'string' ? t : null;
-  } catch (e) {
-    return null;
-  }
-}
-
-const publicTheory = (id, t, backs) => ({ id, text: t.text, name: t.name || '', at: t.at, backs });
-
 async function readQuestion(db, q) {
-  const [ranked, counts] = await redis(db, [
-    ['ZREVRANGE', 'motu:b:' + q, 0, PAGE - 1, 'WITHSCORES'],
-    ['HGETALL', 'motu:i:' + q],
-  ]);
-  const ideas = {};
-  for (const [id, n] of pairs(counts)) if (QUESTIONS.get(q).has(id) && Number(n) > 0) ideas[id] = Number(n);
-  const rows = pairs(ranked);
-  let total = rows.length;
-  let theories = [];
-  if (rows.length) {
-    const commands = [['MGET', ...rows.map((r) => 'motu:t:' + r[0])]];
-    if (rows.length === PAGE) commands.push(['ZCARD', 'motu:b:' + q]);
-    const [texts, card] = await redis(db, commands);
-    theories = rows.map(([id, score], i) => {
-      const t = parseTheory(texts[i]);
-      return t && publicTheory(id, t, backsIn(score));
-    }).filter(Boolean);
-    if (card != null) total = Number(card);
-  }
+  const { ideas, theories, total } = await ask(db, 'motu_read', { p_q: q, p_newest: false, p_page: PAGE });
+  for (const id of Object.keys(ideas)) if (!QUESTIONS.get(q).has(id)) delete ideas[id];
   return { q, ideas, theories, total };
 }
 
 async function readNewest(db, q) {
-  const [ids, card] = await redis(db, [
-    ['ZREVRANGE', 'motu:n:' + q, 0, PAGE - 1],
-    ['ZCARD', 'motu:n:' + q],
-  ]);
-  if (!ids.length) return { q, theories: [], total: 0 };
-  const [texts, scores] = await redis(db, [
-    ['MGET', ...ids.map((id) => 'motu:t:' + id)],
-    ['ZMSCORE', 'motu:b:' + q, ...ids],
-  ]);
-  const theories = ids.map((id, i) => {
-    const t = parseTheory(texts[i]);
-    return t && scores[i] != null ? publicTheory(id, t, backsIn(scores[i])) : null;
-  }).filter(Boolean);
-  return { q, theories, total: Number(card) };
+  const { theories, total } = await ask(db, 'motu_read', { p_q: q, p_newest: true, p_page: PAGE });
+  return { q, theories, total };
 }
 
 async function readPopular(db) {
-  const [ranked, card, backings] = await redis(db, [
-    ['ZREVRANGE', 'motu:pop', 0, POPULAR - 1, 'WITHSCORES'],
-    ['ZCARD', 'motu:pop'],
-    ['GET', 'motu:total'],
-  ]);
-  const rows = pairs(ranked).map(([member, score]) => [...member.split('/'), score]);
-  const theories = [];
-  if (rows.length) {
-    const [texts] = await redis(db, [['MGET', ...rows.map((r) => 'motu:t:' + r[1])]]);
-    rows.forEach(([q, id, score], i) => {
-      const t = parseTheory(texts[i]);
-      if (t && QUESTIONS.has(q)) theories.push(Object.assign({ q }, publicTheory(id, t, backsIn(score))));
-    });
-  }
-  return { theories, totals: { theories: Number(card), backings: Math.max(0, Number(backings) || 0) } };
+  const { theories, totals } = await ask(db, 'motu_popular', { p_page: POPULAR });
+  return { theories: theories.filter((t) => QUESTIONS.has(t.q)), totals };
 }
 
 // A few seconds of memory behind Vercel's own cache, so several regions asking at once cost one read.
@@ -457,91 +367,45 @@ async function post(db, body, address) {
   await limit(db, ['postHour', 'postDay'], address);
   await limit(db, ['postEveryone'], address);
 
-  const id = newTheoryId();
-  const at = Date.now();
   const bare = text.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
-  const repeatKey = 'motu:d:' + digest(db, 'text', bare);
-  const mark = id + ':' + digest(db, 'author', q, token);
-  // Claimed for a minute first, so a failed write does not lock the visitor's words out for a month.
-  const [claimed] = await redis(db, [['SET', repeatKey, mark, 'EX', 60, 'NX']]);
-  if (claimed == null) return repeated(db, q, repeatKey, mark);
-
-  const seconds = Math.floor(at / 1000);
-  await redis(db, [
-    ['SET', 'motu:t:' + id, JSON.stringify({ q, text, name, at })],
-    ['ZADD', 'motu:b:' + q, seconds, id],
-    ['ZADD', 'motu:n:' + q, at, id],
-    ['ZADD', 'motu:pop', seconds, memberOf(q, id)],
-    ['ZADD', 'motu:new', at, memberOf(q, id)],
-    ['SET', repeatKey, mark, 'EX', REPEAT_TTL],
-  ]);
+  const { theory, repeat } = await ask(db, 'motu_post', {
+    p_id: newTheoryId(),
+    p_q: q,
+    p_text: text,
+    p_name: name,
+    p_at: Date.now(),
+    p_words: digest(db, 'text', bare),
+    p_author: digest(db, 'author', q, token),
+    p_seconds: REPEAT_TTL,
+  });
+  // The same words again are a copy, unless this browser sent them and only the first answer was lost.
+  if (!theory) throw new Refusal(409, 'repeat', 'Those exact words have already been posted.');
   forget(q);
-  return [201, { ok: true, theory: publicTheory(id, { text, name, at }, 0) }];
+  return [repeat ? 200 : 201, { ok: true, theory }];
 }
 
-// The same words again. If this browser sent them and they are on the map, the first answer probably got lost
-// on the way back, so give it again. Otherwise it is a copy.
-async function repeated(db, q, repeatKey, mark) {
-  const [first] = await redis(db, [['GET', repeatKey]]);
-  const [id, author] = String(first || '').split(':');
-  if (THEORY_ID.test(id) && author === mark.split(':')[1]) {
-    const [raw, score] = await redis(db, [['GET', 'motu:t:' + id], ['ZSCORE', 'motu:b:' + q, id]]);
-    const t = parseTheory(raw);
-    if (t && score != null) return [200, { ok: true, theory: publicTheory(id, t, backsIn(score)) }];
-  }
-  throw new Refusal(409, 'repeat', 'Those exact words have already been posted.');
-}
-
-// One claim for the browser and one for the address. Both must be new, so clearing a browser's storage
-// or changing networks is not enough on its own to count twice.
-async function claim(db, purpose, q, item, token, address) {
-  const what = [purpose, q, item.kind, item.id];
-  const v = 'motu:v:' + digest(db, 'token', ...what, token);
-  const a = 'motu:a:' + digest(db, 'address', ...what, address);
-  const [byToken, byAddress] = await redis(db, [
-    ['SET', v, a, 'EX', TOKEN_TTL, 'NX'],
-    ['SET', a, '1', 'EX', ADDRESS_TTL, 'NX'],
-  ]);
-  const release = [];
-  if (byToken != null) release.push(v);
-  if (byAddress != null) release.push(a);
-  if (byToken != null && byAddress != null) return { ok: true, release };
-  if (release.length) await redis(db, [['DEL', ...release]]);
-  return { ok: false, mine: byToken == null };
-}
+const claimOf = (db, purpose, q, item, token, address) => ({
+  p_token: digest(db, 'token', purpose, q, item.kind, item.id, token),
+  p_address: digest(db, 'address', purpose, q, item.kind, item.id, address),
+  p_token_seconds: TOKEN_TTL,
+  p_address_seconds: ADDRESS_TTL,
+});
 
 async function back(db, body, address) {
   const q = readQuestionId(body);
   const token = readToken(body);
   const item = readItem(body, q);
   await limit(db, ['back'], address);
-  const claimed = await claim(db, 'back', q, item, token, address);
-  if (!claimed.ok) {
-    if (claimed.mine) return [200, { ok: true, backed: true, already: true }];
+  const { claim, backs } = await ask(db, 'motu_back', {
+    p_q: q, p_kind: item.kind, p_item: item.id, ...claimOf(db, 'back', q, item, token, address),
+  });
+  if (claim === 'browser') return [200, { ok: true, backed: true, already: true }];
+  if (claim === 'address') {
     throw new Refusal(409, 'address_backed', 'Someone on your connection has already backed this, and each connection counts once.');
   }
-  const backs = await count(db, q, item, 1);
-  if (backs == null) {
-    await redis(db, [['DEL', ...claimed.release], ['DECR', 'motu:total']]);
-    throw gone();
-  }
+  if (backs == null) throw gone();
   forget(q);
   return [200, { ok: true, backed: true, backs }];
-}
-
-// Adds or takes away one backing and returns the new number, or null if the theory is not on show.
-async function count(db, q, item, by) {
-  const total = [by > 0 ? 'INCR' : 'DECR', 'motu:total'];
-  if (item.kind === 'idea') {
-    const [n] = await redis(db, [['HINCRBY', 'motu:i:' + q, item.id, by], total]);
-    return Math.max(0, Number(n));
-  }
-  const [score] = await redis(db, [
-    ['ZADD', 'motu:b:' + q, 'XX', 'INCR', by * BACKING, item.id],
-    ['ZADD', 'motu:pop', 'XX', 'INCR', by * BACKING, memberOf(q, item.id)],
-    total,
-  ]);
-  return score == null ? null : backsIn(score);
 }
 
 async function unback(db, body, address) {
@@ -549,15 +413,11 @@ async function unback(db, body, address) {
   const token = readToken(body);
   const item = readItem(body, q);
   await limit(db, ['back'], address);
-  const [a] = await redis(db, [['GETDEL', 'motu:v:' + digest(db, 'token', 'back', q, item.kind, item.id, token)]]);
-  if (a == null) return [200, { ok: true, backed: false, already: true }];
-  if (/^motu:a:[\w-]{24}$/.test(a)) await redis(db, [['DEL', a]]);
-  const backs = await count(db, q, item, -1);
-  if (backs == null) {
-    // Hidden meanwhile: keep its tally right in case the owner restores it.
-    await redis(db, [['ZADD', 'motu:hidden', 'XX', 'INCR', -BACKING, memberOf(q, item.id)]]);
-    return [200, { ok: true, backed: false }];
-  }
+  const { already, backs } = await ask(db, 'motu_unback', {
+    p_q: q, p_kind: item.kind, p_item: item.id, p_token: digest(db, 'token', 'back', q, item.kind, item.id, token),
+  });
+  if (already) return [200, { ok: true, backed: false, already: true }];
+  if (backs == null) return [200, { ok: true, backed: false }];
   forget(q);
   return [200, { ok: true, backed: false, backs }];
 }
@@ -567,29 +427,16 @@ async function report(db, body, address) {
   const token = readToken(body);
   const id = readTheoryId(body);
   await limit(db, ['report'], address);
-  const [score] = await redis(db, [['ZSCORE', 'motu:b:' + q, id]]);
-  if (score == null) throw gone();
-  const claimed = await claim(db, 'report', q, { kind: 'theory', id }, token, address);
-  if (!claimed.ok) return [200, { ok: true, already: true, hidden: false }];
-  const member = memberOf(q, id);
-  const [reports] = await redis(db, [['ZINCRBY', 'motu:rep', 1, member]]);
-  const hidden = Number(reports) >= REPORTS_TO_HIDE;
-  if (hidden) await takeDown(db, q, id, score);
+  const { found, already, hidden } = await ask(db, 'motu_report', {
+    p_q: q, p_id: id, ...claimOf(db, 'report', q, { kind: 'theory', id }, token, address), p_enough: REPORTS_TO_HIDE,
+  });
+  if (found === false) throw gone();
+  if (already) return [200, { ok: true, already: true, hidden: false }];
+  if (hidden) forget(q);
   return [200, { ok: true, hidden }];
 }
 
 /* ---------- the owner's actions ---------- */
-
-async function takeDown(db, q, id, score, extra) {
-  const member = memberOf(q, id);
-  await redis(db, [
-    ['ZADD', 'motu:hidden', score, member],
-    ['ZREM', 'motu:b:' + q, id],
-    ['ZREM', 'motu:n:' + q, id],
-    ['ZREM', 'motu:pop', member],
-  ].concat(extra || []));
-  forget(q);
-}
 
 const compareKey = crypto.randomBytes(32);
 
@@ -612,91 +459,22 @@ async function requireOwner(db, req, address) {
   // Counted before it is compared, so guesses sent all at once are limited too. A right key clears the count.
   const [check] = await limit(db, ['admin'], address);
   if (!sameSecret(given[1].trim(), key)) throw new Refusal(401, 'wrong_key', 'That key is not right.');
-  await redis(db, [['DEL', check.key]]);
+  await ask(db, 'motu_forgive', { p_key: check.key });
 }
 
 async function list(db, body) {
   const from = body.from == null ? 0 : body.from;
   if (!Number.isInteger(from) || from < 0 || from > 100000) throw badRequest();
-  const [hiddenFlat, reportedFlat, newest, all, visible] = await redis(db, [
-    ['ZREVRANGE', 'motu:hidden', 0, 199, 'WITHSCORES'],
-    ['ZREVRANGEBYSCORE', 'motu:rep', '+inf', KEPT + 1, 'WITHSCORES', 'LIMIT', 0, 200],
-    ['ZREVRANGE', 'motu:new', from, from + PAGE - 1],
-    ['ZCARD', 'motu:new'],
-    ['ZCARD', 'motu:pop'],
-  ]);
-  const hidden = new Map(pairs(hiddenFlat));
-  const reported = new Map(pairs(reportedFlat));
-  const members = [...new Set([...hidden.keys(), ...reported.keys(), ...newest])];
-  const out = { ok: true, hidden: [], reported: [], newest: [], total: Number(all), visible: Number(visible) };
-  if (!members.length) return [200, out];
-  const [texts, scores, reports, hiddenScores] = await redis(db, [
-    ['MGET', ...members.map((m) => 'motu:t:' + m.split('/')[1])],
-    ['ZMSCORE', 'motu:pop', ...members],
-    ['ZMSCORE', 'motu:rep', ...members],
-    ['ZMSCORE', 'motu:hidden', ...members],
-  ]);
-  const items = new Map();
-  members.forEach((m, i) => {
-    const t = parseTheory(texts[i]);
-    if (!t) return;
-    const n = Number(reports[i]) || 0;
-    const isHidden = hiddenScores[i] != null;
-    items.set(m, Object.assign(publicTheory(m.split('/')[1], t, backsIn(isHidden ? hiddenScores[i] : scores[i])), {
-      q: m.split('/')[0], hidden: isHidden, kept: n < 0, reports: n < 0 ? n - KEPT : n,
-    }));
-  });
-  const newestFirst = (a, b) => b.at - a.at;
-  const pick = (keys) => keys.map((m) => items.get(m)).filter(Boolean);
-  // Hidden by reports comes before hidden by the owner, because only the first kind is waiting for a decision.
-  out.hidden = pick([...hidden.keys()]).sort((a, b) => (b.reports > 0) - (a.reports > 0) || newestFirst(a, b));
-  out.reported = pick([...reported.keys()]).filter((t) => !t.hidden).sort((a, b) => b.reports - a.reports || newestFirst(a, b));
-  out.newest = pick(newest);
-  return [200, out];
+  return [200, { ok: true, ...await ask(db, 'motu_list', { p_from: from, p_page: PAGE }) }];
 }
 
 async function decide(db, action, body) {
   // The question may have left the map since, and the owner must still be able to clear its theories.
   if (typeof body.q !== 'string' || !ID.test(body.q)) throw badRequest();
   const q = body.q;
-  const id = readTheoryId(body);
-  const member = memberOf(q, id);
-  const [raw, score, hiddenScore] = await redis(db, [
-    ['GET', 'motu:t:' + id],
-    ['ZSCORE', 'motu:b:' + q, id],
-    ['ZSCORE', 'motu:hidden', member],
-  ]);
-  const t = parseTheory(raw);
-  if (t ? t.q !== q : action !== 'delete') throw new Refusal(404, 'gone', 'That theory has been deleted.');
-  if (action === 'delete') {
-    await redis(db, [
-      ['DEL', 'motu:t:' + id],
-      ['ZREM', 'motu:b:' + q, id],
-      ['ZREM', 'motu:n:' + q, id],
-      ['ZREM', 'motu:pop', member],
-      ['ZREM', 'motu:new', member],
-      ['ZREM', 'motu:hidden', member],
-      ['ZREM', 'motu:rep', member],
-    ]);
-    forget(q);
-    return [200, { ok: true }];
-  }
-  if (action === 'hide') {
-    // The reports are dealt with, so they are cleared.
-    const from = score != null ? score : hiddenScore != null ? hiddenScore : Math.floor(t.at / 1000);
-    await takeDown(db, q, id, from, [['ZREM', 'motu:rep', member]]);
-  } else {
-    // Restoring also marks it as kept, so later reports are listed but cannot hide it again.
-    const back = hiddenScore != null ? hiddenScore : score != null ? score : Math.floor(t.at / 1000);
-    await redis(db, [
-      ['ZADD', 'motu:b:' + q, back, id],
-      ['ZADD', 'motu:n:' + q, t.at, id],
-      ['ZADD', 'motu:pop', back, member],
-      ['ZREM', 'motu:hidden', member],
-      ['ZADD', 'motu:rep', KEPT, member],
-    ]);
-    forget(q);
-  }
+  const done = await ask(db, 'motu_decide', { p_action: action, p_q: q, p_id: readTheoryId(body) });
+  if (!done) throw new Refusal(404, 'gone', 'That theory has been deleted.');
+  forget(q);
   return [200, { ok: true }];
 }
 
@@ -774,7 +552,13 @@ function send(res, status, body, cache) {
   res.end(JSON.stringify(body));
 }
 
-module.exports = async (req, res) => {
+// Clears out expired hashes. api/tidy.js calls this once a day.
+async function tidy() {
+  const db = credentials();
+  if (db) await ask(db, 'motu_tidy');
+}
+
+async function handler(req, res) {
   try {
     if (req.method !== 'GET' && req.method !== 'POST') {
       res.setHeader('Allow', 'GET, POST');
@@ -794,6 +578,10 @@ module.exports = async (req, res) => {
     }
     // Only our own wording or the error's type is logged, never the request.
     console.error('theories: ' + (e instanceof StorageError ? 'storage ' + e.message : 'failed, ' + (e && e.name)));
+    if (e instanceof NotSetUp) return send(res, 503, { configured: false });
     return send(res, 503, { error: 'unavailable', message: 'The theories cannot be reached right now.' });
   }
-};
+}
+
+module.exports = handler;
+module.exports.tidy = tidy;
