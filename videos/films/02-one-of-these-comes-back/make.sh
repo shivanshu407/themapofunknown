@@ -34,6 +34,6 @@ node -e "const { join } = require('./videos/kit/canvas.cjs'); join(process.argv.
 
 $RUN "$PY" $F/sound.py
 python3 videos/kit/finish.py "$SCRATCH/picture.mp4" "$SCRATCH/mix.wav" "videos/final/$NAME.mp4" --sheets "$SCRATCH/sheets"
-# The cover comes straight from the page. Taken from the film by finish.py its yellow would be duller, because JPEG and the film mix colours by different rules.
+# The cover comes straight from the page, before any film compression.
 $RUN node videos/kit/canvas.cjs $F/film.html "$SCRATCH/cover/" --assets "$SCRATCH" --fps 60 --still 2.7
 cp "$SCRATCH/cover/002.70.jpg" "videos/final/$NAME.jpg"

@@ -24,6 +24,4 @@ node -e "const { join } = require('./videos/kit/canvas.cjs'), s = process.env.SC
 # the sound, from the same cues
 node $HERE/cues.mjs > "$SCRATCH/cues.json"
 $SLOT "$PYTHON" $HERE/sound.py "$SCRATCH/cues.json" "$SCRATCH/voice" "$SCRATCH/mix.wav"
-python3 videos/kit/finish.py "$SCRATCH/picture.mp4" "$SCRATCH/mix.wav" videos/final/$NAME.mp4 --sheets "$SCRATCH/sheets"
-# the cover, with its colours turned back from bt709 to what a JPEG means
-ffmpeg -v error -y -i videos/final/$NAME.mp4 -frames:v 1 -vf "scale=in_color_matrix=bt709:in_range=tv:out_color_matrix=bt601:out_range=pc,format=yuvj444p" -q:v 2 videos/final/$NAME.jpg
+python3 videos/kit/finish.py "$SCRATCH/picture.mp4" "$SCRATCH/mix.wav" videos/final/$NAME.mp4 --cover 0 --sheets "$SCRATCH/sheets"

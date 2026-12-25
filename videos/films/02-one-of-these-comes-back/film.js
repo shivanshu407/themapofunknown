@@ -1,6 +1,6 @@
 // Draws One of These Comes Back, one frame at a time. Filmed by videos/kit/canvas.cjs, with the scratch folder served as /assets/.
 // Grains are never moved here: every position comes from simulate.mjs. What moves by hand is boxes, strips and the camera.
-import { clamp, lerp, ramp, rng, frames, said } from '/videos/kit/kit.js';
+import { clamp, lerp, ramp, smooth, rng, frames, said } from '/videos/kit/kit.js';
 import { T, CAPTIONS, frame } from './cues.js';
 
 const YOLK = '#f5b417', BLACK = '#1a140a', MAGENTA = '#c2186b', W = 1080, H = 1920;
@@ -217,8 +217,9 @@ async function website(t, f) {
   const press = (on, [x, y]) => { if (t < on + 0.14) ring(t, on, x, y, t < on ? 84 : 72, { from: 220, took: 0.45, line: t < on ? 7 : 13 }); };
   if (t < T.result) {
     press(T.letGo, [165, 1260]); press(T.nudge, [505, 1416]);
-    if (t >= T.letGo + 0.05) type('3 × speed', 735, 925, 54, { a: 'left', plate: YOLK });
-    return caption(t, 1018, 540, 1068);  // 1068 is between two rows of buttons once the page has moved
+    const moved = 270 * smooth((f - nudge + 1) / 30);                                                          // site.cjs moves the page by this much in 30 frames, and the words go with it
+    if (t >= T.letGo + 0.05) type('3 × speed', 735, 925 - moved, 54, { a: 'left', plate: YOLK });
+    return t < T.nudge - 0.25 - 1e-6 ? caption(t, 1018, 540, 1068) : caption(t, 1018, 845, 1078 - moved);      // the last one stands right of the word the site writes on its graph
   }
   ring(t, T.result + 0.45, 83, 1283, 32, { from: 200, took: 0.4, line: 6 });
   g.fillStyle = YOLK; g.fillRect(-W * (1 - ramp(t, T.result, T.result + 0.35, out)), 888, W, 334);

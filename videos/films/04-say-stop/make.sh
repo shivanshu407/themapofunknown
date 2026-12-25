@@ -24,5 +24,3 @@ fi
 node -e "require('./videos/kit/canvas.cjs').join([0,1,2,3,4,5,6,7].map((i) => process.env.FILM_TMP + '/pieces/' + i + '.mp4'), process.env.FILM_TMP + '/picture.mp4')"
 if [ "$step" = all ] || [ "$step" = sound ]; then $SLOT $PY $FILM/sound.py "$FILM_TMP"; fi
 $SLOT python3 videos/kit/finish.py "$FILM_TMP/picture.mp4" "$FILM_TMP/mix.wav" videos/final/$NAME.mp4 --cover 0 --sheets "$FILM_TMP/sheets"
-# finish.py writes its cover without changing bt709 into the colours a JPEG means, which turns the bricks crimson. So the cover is taken again.
-ffmpeg -v error -y -i videos/final/$NAME.mp4 -frames:v 1 -vf 'scale=in_color_matrix=bt709:in_range=tv:out_color_matrix=bt601:out_range=pc,format=yuvj420p' -q:v 2 videos/final/$NAME.jpg

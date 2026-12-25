@@ -34,9 +34,10 @@ i, p = loud(a.out)
 s = json.loads(run('ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', a.out).stdout)
 v = next(x for x in s['streams'] if x['codec_type'] == 'video'); w = next(x for x in s['streams'] if x['codec_type'] == 'audio')
 print(f"{a.out}\n  {v['width']} x {v['height']}, {v['avg_frame_rate']} fps, {v['nb_frames']} frames, {v['pix_fmt']}, {v.get('color_space')}\n  picture {float(v['duration']):.3f} s, sound {float(w['duration']):.3f} s, {int(s['format']['size']) / 1e6:.1f} MB\n  {i} LUFS, true peak {p} dBTP, gain used {gain:+.1f} dB")
-if a.cover is not None: run('ffmpeg', '-v', 'error', '-y', '-ss', a.cover, '-i', a.out, '-frames:v', 1, '-q:v', 2, str(pathlib.Path(a.out).with_suffix('.jpg')))
+JPEG = 'scale=in_color_matrix=bt709:out_color_matrix=bt601:out_range=pc,format=yuvj420p'                    # a film and a JPEG mix colours by different rules: without this, reds go crimson
+if a.cover is not None: run('ffmpeg', '-v', 'error', '-y', '-ss', a.cover, '-i', a.out, '-frames:v', 1, '-vf', JPEG, '-q:v', 2, str(pathlib.Path(a.out).with_suffix('.jpg')))
 if a.sheets:
     d = pathlib.Path(a.sheets); d.mkdir(parents=True, exist_ok=True); stem = pathlib.Path(a.out).stem
     stamp = "drawtext=text='%{pts\\:hms}':x=6:y=6:fontsize=20:fontcolor=white:box=1:boxcolor=black@0.6"
-    run('ffmpeg', '-v', 'error', '-y', '-i', a.out, '-vf', f'fps=1:round=up,scale=270:480,{stamp},tile=8x3:padding=6', '-q:v', 3, d / f'{stem}-%d.jpg')
-    run('ffmpeg', '-v', 'error', '-y', '-t', 2, '-i', a.out, '-vf', f'fps=8,scale=270:480,{stamp},tile=8x2:padding=6', '-frames:v', 1, '-q:v', 3, d / f'{stem}-start.jpg')
+    run('ffmpeg', '-v', 'error', '-y', '-i', a.out, '-vf', f'fps=1:round=up,scale=270:480,{stamp},tile=8x3:padding=6,{JPEG}', '-q:v', 3, d / f'{stem}-%d.jpg')
+    run('ffmpeg', '-v', 'error', '-y', '-t', 2, '-i', a.out, '-vf', f'fps=8,scale=270:480,{stamp},tile=8x2:padding=6,{JPEG}', '-frames:v', 1, '-q:v', 3, d / f'{stem}-start.jpg')
