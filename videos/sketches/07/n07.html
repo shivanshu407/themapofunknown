@@ -1,0 +1,42 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:AS;src:url(/home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-500-normal.woff2)}@font-face{font-family:AB;src:url(/home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-700-normal.woff2)}@font-face{font-family:AR;src:url(/home/user/themapofunknown/node_modules/@fontsource-variable/alegreya/files/alegreya-latin-wght-normal.woff2)}body{margin:0}canvas{display:block}</style><span style="font-family:AS;position:absolute;opacity:0">a</span><span style="font-family:AB;position:absolute;opacity:0">a</span><span style="font-family:AR;position:absolute;opacity:0">a</span><canvas id=c width=1080 height=1920></canvas><script>
+const x=document.getElementById('c').getContext('2d');
+const PXY=200, PEN=1000, Y0=1982.122, STOP=44.857;                 // px per year, pen height in frame, year at t=0, 24 Dec 2026
+const yearAt=(t)=>Y0+t;                                             // one second is one year
+const Yof=(year,now)=>PEN+(year-now)*PXY;                           // paper moves up: the past is above the pen
+const rnd=(s)=>()=>((s=Math.imul(s^s>>>15,s|1),s^=s+Math.imul(s^s>>>7,s|61),(s^s>>>14)>>>0)/4294967296);
+function paper(now){
+  x.fillStyle='#f3c9c4';x.fillRect(0,0,1080,1920);
+  const y1=Math.ceil(now+(1920-PEN)/PXY)+1,y0=Math.floor(now-PEN/PXY)-1;
+  x.lineWidth=2;x.strokeStyle='rgba(196,92,96,.28)';for(let X=20;X<1080;X+=40){x.beginPath();x.moveTo(X,0);x.lineTo(X,1920);x.stroke()}
+  for(let k=y0*5;k<y1*5;k++){const Y=Yof(k/5,now);x.beginPath();x.moveTo(0,Y);x.lineTo(1080,Y);x.stroke()}
+  x.lineWidth=4;x.strokeStyle='rgba(180,60,70,.6)';x.fillStyle='#a8323e';x.font='700 60px AB';x.textAlign='left';
+  for(let y=y0;y<=y1;y++){const Y=Yof(y,now);x.beginPath();x.moveTo(0,Y);x.lineTo(1080,Y);x.stroke();x.fillText(String(y),62,Y+66)}
+}
+const penX=(y)=>{const s=y-Y0+.05;return 215+(s<=0?0:200*(1-Math.exp(-s/.035)*Math.cos(2*Math.PI*s/.11)))+hum(y)};
+const hum=(y)=>Math.sin(y*61)*1.1+Math.sin(y*147+2)*.8;             // the pen is never perfectly still
+function line1(now,from=1970){x.strokeStyle='#1d2b6b';x.lineWidth=13;x.lineJoin='round';x.lineCap='round';x.beginPath();let first=true;
+  for(let Y=-20;Y<=PEN;Y+=1){const y=now+(Y-PEN)/PXY;if(y>Y0+STOP)break;const X=penX(y);first?x.moveTo(X,Y):x.lineTo(X,Y);first=false}x.stroke()}
+function london(now){const a=1985,b=1986,j=1985.6;x.strokeStyle='#1f6b4a';x.lineWidth=8;x.beginPath();let f=true;for(let y=a;y<=Math.min(b,now);y+=.01){const X=800+(y>j?110:0)+hum(y+9),Y=Yof(y,now);f?x.moveTo(X,Y):x.lineTo(X,Y);f=false}x.stroke()}
+function arm(X,Y,col){x.save();x.shadowColor='rgba(60,20,20,.35)';x.shadowBlur=18;x.shadowOffsetX=10;x.shadowOffsetY=16;x.strokeStyle='#3b3f45';x.lineWidth=20;x.lineCap='round';x.beginPath();x.moveTo(X+30,Y-4);x.lineTo(1130,Y+34);x.stroke();x.restore();x.strokeStyle='#8d949c';x.lineWidth=5;x.beginPath();x.moveTo(X+14,Y-14);x.lineTo(1130,Y+26);x.stroke();
+  x.fillStyle='#22262b';x.beginPath();x.moveTo(X,Y);x.lineTo(X+46,Y-22);x.lineTo(X+46,Y+20);x.closePath();x.fill();x.fillStyle=col;x.beginPath();x.arc(X,Y,8,0,7);x.fill()}
+function stamp(t,X,Y,col,rot=-.03,s=60){x.save();x.translate(X,Y);x.rotate(rot);x.font=`700 ${s}px AB`;x.fillStyle=col;x.globalAlpha=.88;x.textAlign='left';t.split('\n').forEach((q,i)=>x.fillText(q,0,i*s*1.05));x.restore()}
+function cap(a,b){const Y=1290;x.fillStyle='rgba(243,201,196,.94)';x.fillRect(225,Y-20,735,b?178:100);x.fillStyle='#2a1518';x.font='500 60px AS';x.textAlign='left';x.fillText(a,245,Y+48);if(b)x.fillText(b,245,Y+120)}
+function F(t){const now=Math.min(yearAt(t),Y0+STOP);paper(now);london(now);line1(now);
+  stamp('Stanford\n14 February 1982',455,Yof(Y0,now)-94,'#1d2b6b',-.02,56); if(now>1985.6)stamp('London, 1985',455,Yof(1985.6,now)-20,'#1f6b4a',-.02,56);
+  for(const [y,s] of D)stamp(s,250,Yof(y,now)+62,'#7d1f2b',0,54);
+  if(now>1985&&now<1986)arm(800+(now>1985.6?110:0),PEN,'#1f6b4a'); arm(penX(now),PEN,'#1d2b6b');return now}
+const D=[[2027,'Euclid tests dark energy'],[2028,'A drill leaves for Mars'],[2029,''],[2030,'The whole sea floor, mapped'],[2035,'LISA, to hear black holes'],[2036,'LiteBIRD, to test inflation']];
+function star(){F(44.857);const X=700,Y=1000;x.strokeStyle='rgba(60,50,60,.55)';x.lineWidth=3;for(let i=0;i<40;i++){const a=i/40*Math.PI+.03;x.beginPath();x.moveTo(X-Math.cos(a)*1300,Y-Math.sin(a)*1300);x.lineTo(X+Math.cos(a)*1300,Y+Math.sin(a)*1300);x.stroke()}x.fillStyle='#1d2b6b';x.beginPath();x.arc(X,Y,17,0,7);x.fill();cap('And through one point you can','rule any line you like.')}
+function future(n){paper(n);for(const [y,s] of D)stamp(s,230,Yof(y,n)+66,'#7d1f2b',0,56);arm(985,PEN-200,'#1d2b6b')}
+
+async function strip(){const now=2041.2;paper(now);const i=new Image();i.src='cu.jpg';await i.decode();x.save();x.shadowColor='rgba(60,20,20,.4)';x.shadowBlur=24;x.shadowOffsetY=10;x.drawImage(i,0,230);x.restore();x.save();x.translate(540,232);x.rotate(-.012);x.fillStyle='rgba(236,222,170,.72)';x.fillRect(-600,-46,1200,92);x.restore();cap('On this map, twenty-three','questions have one.')}
+
+function pencil(p,w=5,d){x.strokeStyle='#3c323c';x.lineWidth=w;x.lineCap='round';x.lineJoin='round';x.setLineDash(d||[]);x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.stroke();x.setLineDash([])}
+function wait(t,c){const now=Y0+t;F(t);const y0=Yof(Y0+36.95,now),y1=Yof(2026.9,now);pencil([[615,y0],[615,y1]],5,[26,20]);pencil([[432,y0],[600,y0]],5);pencil([[578,y0-14],[602,y0],[578,y0+14]],5);x.fillStyle='#3c323c';x.font='500 56px AS';x.fillText('one pole',640,y0+18);
+ // staircase, drawn 30.2 to 36.2
+ const s0=Yof(Y0+34.6,now);const st=[[560,s0]];for(let i=0;i<6;i++){st.push([560+i*50,s0-50*(i+1)]);st.push([610+i*50,s0-50*(i+1)])}pencil(st,6);
+ arm(415,1000,'#1d2b6b');if(c)cap(...c)}
+function stop(){F(44.857);const now=Y0+44.857;pencil([[615,-10],[615,Yof(2026.9,now)]],5,[26,20]);arm(415,1000,'#1d2b6b');stamp('24 December 2026\n16,384 days\none step',455,812,'#1d2b6b',-.015,56)}
+function last(){const now=Y0-1/60;paper(now);x.strokeStyle='#1d2b6b';x.lineWidth=13;x.lineCap='round';x.beginPath();for(let Y=-20;Y<=1000;Y++){const y=now+(Y-PEN)/PXY;Y==-20?x.moveTo(215+hum(y),Y):x.lineTo(215+hum(y),Y)}x.stroke();arm(215,1000,'#1d2b6b');cap('themapofunknown.vercel.app');x.font='500 60px AS';document.title=x.measureText('themapofunknown.vercel.app').width}
+async function work(){const i=new Image();i.src='p-magnetic-monopoles-work.jpg';await i.decode();x.drawImage(i,0,0);x.fillStyle='rgba(243,201,196,.97)';x.fillRect(62,290,900,100);x.fillStyle='#2a1518';x.font='500 58px AS';x.fillText('But somebody is working on it now.',84,358);document.title=x.measureText('But somebody is working on it now.').width}
+</script>

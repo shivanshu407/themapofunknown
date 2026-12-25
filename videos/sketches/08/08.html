@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:'Alegreya Sans';font-weight:500;src:url(file:///home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-500-normal.woff2)}@font-face{font-family:'Alegreya';src:url(file:///home/user/themapofunknown/node_modules/@fontsource-variable/alegreya/files/alegreya-latin-wght-normal.woff2)}body{margin:0;background:#000}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script>
+const C=c.getContext('2d'),PI=Math.PI,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},lerp=(a,b,t)=>a+(b-a)*t;
+const N=30,noise=(i,a)=>0.5*Math.sin(3*a+i*0.35)+0.3*Math.sin(5*a-i*0.5+1.3)+0.2*Math.sin(9*a+i*0.8+4);
+const X38=60+890*38/60; // 623.7
+// time for a rider, from rest to the end: r = (1+cos e)/2, tau = (e+sin e)/pi
+function ride(tau){let lo=0,hi=PI;for(let i=0;i<40;i++){const m=(lo+hi)/2;((m+Math.sin(m))/PI<tau)?lo=m:hi=m;}return (1+Math.cos(lo))/2;}
+function rings(cx,cy,R,al,lw,opt={}){const {m=0,xs=0,y0=470,y1=1330}=opt,H=y1-y0,A=PI*(1-m)+1e-4;const at=(f,i,k)=>{const r=R*f,ph=(k*2-1)*A,L=lerp(2*PI*r,H,m),rho=L/(2*A),xl=lerp(cx-r,X38-(X38-xs)*f,m),yc=lerp(cy,(y0+y1)/2,m),n=noise(i,(k*2-1)*PI);const w=1+0.045*n*Math.min(1,r/rho);return m<.97?[xl+rho-rho*Math.cos(ph)*w,yc+rho*Math.sin(ph)*w]:[xl+6*n*Math.min(1,(X38-xl)/60),y0+k*H];};
+ for(let i=1;i<=N;i++){const f=i/N;C.beginPath();for(let k=0;k<=240;k++){const [x,y]=at(f,i,k/240);k?C.lineTo(x,y):C.moveTo(x,y);}
+ const major=i%5===0;C.strokeStyle=`rgba(255,255,255,${al*(i===N?1:major?.85:.5)})`;C.lineWidth=lw*(i===N?2.2:major?1.7:1);C.stroke();}return at;}
+const F=(s,w=500,f='Alegreya Sans')=>{C.font=`${w} ${s}px "${f}", Alegreya, sans-serif`;};
+function cap(l1,l2){F(66,600);C.fillStyle='#fff';C.textAlign='center';C.strokeStyle='#000';C.lineWidth=14;C.lineJoin='round';[l1,l2].forEach((s,i)=>{if(s){C.strokeText(s,505,1215+i*76);C.fillText(s,505,1215+i*76);}});}
+function scrub(t){const T=Math.min(t,38),y=1400;C.fillStyle='#000';C.fillRect(0,1335,1080,150);C.fillStyle='rgba(255,255,255,.28)';C.fillRect(60,y-6,X38-60,12);C.save();C.beginPath();C.rect(X38,y-22,950-X38,44);C.clip();C.strokeStyle='rgba(255,255,255,.55)';C.lineWidth=3;for(let x=X38-60;x<1000;x+=18){C.beginPath();C.moveTo(x,y+22);C.lineTo(x+44,y-22);C.stroke();}C.restore();C.strokeStyle='#fff';C.lineWidth=3;C.strokeRect(X38,y-22,950-X38,44);
+ const px=60+890*T/60;C.fillStyle='#fff';C.fillRect(60,y-6,px-60,12);C.beginPath();C.arc(px,y,17,0,7);C.fill();F(54,500);C.textAlign='left';C.fillText(`0:${String(Math.floor(T+1e-6)).padStart(2,'0')} / 1:00`,60,y+82);}
+const R0=640,CX=505,CY=690;
+function far(t){const k=Math.exp(-Math.max(0,t-8)/3.2);return {R:lerp(150,R0*(1-0.012*Math.min(t,8)),k)*1,al:lerp(.16,1,Math.exp(-Math.max(0,t-10)/3.4))};}
+window.draw=(ms)=>{const t=ms/1000;C.globalAlpha=1;C.fillStyle='#000';C.fillRect(0,0,1080,1920);
+ if(t<38){
+  if(t<18.6){const f=far(t);rings(CX,CY,f.R,f.al,2.4);}
+  else{const g=ss(18.6,20.0,t),f=far(t),m=ss(25.2,28.3,t),r=ride(.35+.65*cl((t-20)/18));
+   const Rr=lerp(f.R,455*r,g),cy=lerp(CY,895,g),xs=lerp(110,X38,cl((t-28.3)/(38-28.3)));
+   const at=rings(CX,cy,Rr,1,2.6,{m,xs});
+   if(m>0){C.fillStyle=`rgba(0,0,0,${ss(.35,.8,m)})`;C.fillRect(X38,440,1080,900);C.globalAlpha=m;C.strokeStyle='#fff';C.lineWidth=5;C.beginPath();C.moveTo(X38,470);C.lineTo(X38,1378);C.stroke();C.globalAlpha=1;}
+   const steer=ss(28.6,29.4,t)*Math.sin((t-28.6)*2.4)*.3;const [px,py]=at(1,N,.32+steer);C.fillStyle='#000';C.beginPath();C.arc(px,py,24,0,7);C.fill();C.fillStyle='#fff';C.beginPath();C.arc(px,py,17,0,7);C.fill();
+   if(g>.9){C.fillStyle='#000';C.fillRect(0,0,1080,450);rings(150,345,84*f.R/R0*2.2,.35+f.al*.4,1);F(54,500);C.fillStyle='rgba(255,255,255,.85)';C.textAlign='left';C.fillText('from far away',250,330);C.fillText('in the simplest case',250,398);}
+  }
+  if(t<4)cap('This one-minute film','stops at thirty-eight seconds.');if(t>24.6&&t<28.3)cap('That end is less like a place','and more like a moment.');if(t>28.5&&t<31)cap("You can't steer round",'a moment.');if(t>35.5)cap('So at the very end, there is');
+ }
+ if(t<40.0)scrub(t);
+};
+</script>

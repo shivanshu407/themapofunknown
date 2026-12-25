@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:'AS';font-weight:500;src:url(file:///home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-500-normal.woff2)}@font-face{font-family:'AS';font-weight:700;src:url(file:///home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-700-normal.woff2)}@font-face{font-family:'Alegreya Sans';font-weight:500;src:url(file:///home/user/themapofunknown/node_modules/@fontsource/alegreya-sans/files/alegreya-sans-latin-500-normal.woff2)}@font-face{font-family:'Alegreya';src:url(file:///home/user/themapofunknown/node_modules/@fontsource-variable/alegreya/files/alegreya-latin-wght-normal.woff2)}body{margin:0;background:#000}canvas{display:block}@font-face{font-family:AS;src:url(http://localhost:3100/x)}</style><canvas id=c width=1080 height=1920></canvas><script>
+const C=c.getContext('2d');document.fonts.load('700 60px AS');document.fonts.load('500 60px AS');
+// skua paths, 400 wide by 500 tall box, feet at y=500
+const SKUA={
+ // side on, facing left, neck up
+ A:'M22 118 C30 106 44 98 58 92 C70 62 100 44 132 50 C166 56 184 84 186 118 C190 150 206 168 236 184 C290 212 340 262 392 330 L352 326 L372 352 L318 340 C290 372 250 392 210 396 L212 470 L236 482 L180 482 L196 468 L192 396 C180 396 168 394 158 390 L160 474 L182 488 L122 488 L144 472 L140 380 C100 350 82 300 86 244 C88 206 92 176 84 152 C76 140 62 134 48 134 C42 144 34 150 24 148 C28 138 28 128 22 118 Z',
+ // stalking, neck out, facing right
+ C:'M6 330 L96 300 C150 262 220 240 290 244 C340 246 372 232 400 206 C424 184 458 172 486 184 C508 193 520 210 524 226 C546 232 566 244 580 262 C584 274 580 288 572 300 C566 288 560 280 548 276 C528 280 508 278 494 270 C470 288 450 316 420 344 C396 366 372 380 346 388 L352 470 L384 490 L306 490 L330 472 L322 396 L262 394 L250 470 L278 490 L202 490 L228 472 L236 388 C190 376 150 356 112 338 L40 352 L62 336 Z',
+ // facing us
+ B:'M200 60 C240 60 262 88 262 122 C262 146 268 160 288 184 C326 226 338 290 322 346 C310 388 280 412 246 418 L250 474 L284 492 L214 492 L232 474 L228 420 L172 420 L168 474 L186 492 L116 492 L150 474 L154 418 C120 412 90 388 78 346 C62 290 74 226 112 184 C132 160 138 146 138 122 C138 88 160 60 200 60 Z',
+};
+const glint={A:[118,84,7],C:[478,214,8],B:[222,112,7]};
+function lid(yu,yl,bu,bl){C.fillStyle='#0d0817';C.beginPath();C.moveTo(-10,-10);C.lineTo(1090,-10);C.lineTo(1090,yu+bu);C.quadraticCurveTo(540,yu-bu,-10,yu+bu);C.closePath();C.fill();
+ C.beginPath();C.moveTo(-10,1930);C.lineTo(1090,1930);C.lineTo(1090,yl-bl);C.quadraticCurveTo(540,yl+bl,-10,yl-bl);C.closePath();C.fill();}
+function snow(){let g=C.createLinearGradient(0,0,0,560);g.addColorStop(0,'#2a1f45');g.addColorStop(1,'#7d6ba6');C.fillStyle=g;C.fillRect(0,0,1080,1920);
+ g=C.createLinearGradient(0,540,0,1920);g.addColorStop(0,'#ffffff');g.addColorStop(.6,'#f6f4fb');g.addColorStop(1,'#d9d2ea');C.fillStyle=g;C.beginPath();C.moveTo(0,560);C.quadraticCurveTo(400,520,1080,585);C.lineTo(1080,1920);C.lineTo(0,1920);C.fill();}
+function nest(){ // pebbles, egg, feet
+ let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;C.fillStyle='#9c90b8';for(let i=0;i<70;i++){const a=r()*6.28,d=.75+r()*.35;C.fillStyle=['#8d80ad','#a99ec4','#74678f'][i%3];C.beginPath();C.ellipse(540+Math.cos(a)*330*d,1560+Math.sin(a)*120*d,34+r()*22,24+r()*12,r(),0,7);C.fill();}
+ C.fillStyle='#fffdf6';C.beginPath();C.ellipse(540,1450,96,122,0,0,7);C.fill();C.fillStyle='rgba(110,90,150,.22)';C.beginPath();C.ellipse(566,1480,70,92,0,0,7);C.fill();C.fillStyle='#fffdf6';C.beginPath();C.ellipse(528,1440,80,104,0,0,7);C.fill();
+ for(const m of [-1,1]){C.save();C.translate(540+m*230,1600);C.scale(m,1);C.fillStyle='#1b1129';C.beginPath();C.moveTo(-70,60);C.quadraticCurveTo(-90,-60,-60,-110);C.quadraticCurveTo(-35,-70,-22,-90);C.quadraticCurveTo(0,-150,18,-90);C.quadraticCurveTo(35,-70,58,-100);C.quadraticCurveTo(90,-40,80,60);C.closePath();C.fill();C.restore();}}
+function bird(k,x,y,h,flip){const s=h/500;C.save();C.translate(x,y-h);C.scale(flip?-s:s,s);if(flip)C.translate(-400,0);C.fillStyle='#07040d';C.fill(new Path2D(SKUA[k]));const g=glint[k];C.fillStyle='#fff';C.beginPath();C.arc(g[0],g[1],g[2]*.8,0,7);C.fill();C.restore();
+}
+function near(){C.save();C.translate(512,1140);C.rotate(-.62);C.scale(4.6,4.6);C.translate(-26,-148);C.fillStyle='#07040d';C.fill(new Path2D(SKUA.A));C.fillRect(150,150,400,400);C.fillStyle='#fff';C.beginPath();C.arc(116,86,3.4,0,7);C.fill();C.restore();}
+const T=(t,y,s=96)=>{C.fillStyle='#0d0817';C.font=`600 ${s}px Alegreya`;C.textAlign='center';C.fillText(t,540,y);};
+const CAP=(...l)=>{C.font='700 66px AS';C.textAlign='center';C.lineJoin='round';l.forEach((t,i)=>{C.strokeStyle='#0d0817';C.lineWidth=14;C.strokeText(t,505,412+i*76);C.fillStyle='#fff';C.fillText(t,505,412+i*76);});};
+function nearL(){C.save();C.translate(1080,0);C.scale(-1,1);near();C.restore();}
+window.draw=(n)=>{snow();
+ if(n==1){bird('A',70,1200,660,true);nest();lid(300,1720,150,150);C.font='700 104px AS';C.textAlign='center';C.fillStyle='#fff';C.fillText('Stay awake.',505,430);}
+ if(n==2){bird('A',330,1290,820);nest();lid(270,1740,140,140);CAP('That bird wants your egg.');}
+ if(n==3){bird('C',-60,1330,860);nest();lid(270,1740,140,140);CAP("You're a chinstrap penguin.");}
+ if(n==4){near();nest();lid(230,1780,120,120);CAP('Four seconds.');}
+ if(n==5){nearL();nest();lid(230,1780,120,120);CAP('You do it more than','ten thousand times a day.');C.fillStyle='#0d0817';C.font='500 58px AS';C.fillText('over 11 hours',505,1290);}
+ if(n==6){near();nest();lid(1010,1180,30,30);for(let i=0;i<10;i++){const x=127+i*84,on=i>6;if(on){const g=C.createRadialGradient(x,760,4,x,760,64);g.addColorStop(0,'rgba(255,205,130,.5)');g.addColorStop(1,'rgba(255,205,130,0)');C.fillStyle=g;C.fillRect(x-64,696,128,128);}C.fillStyle=on?'#ffe2b0':'#2a2038';C.beginPath();C.arc(x,760,on?17:13,0,7);C.fill();}CAP('Ten rats kept awake were','all gone by day thirty-two.');C.fillStyle='#b9a9dd';C.font='500 56px AS';C.fillText('day 24',505,900);}
+ if(n==7){C.fillStyle='#0d0817';C.fillRect(0,0,1080,1920);C.fillStyle='#7f6cb0';C.font='500 240px AS';C.textAlign='center';C.fillText('3',505,960);C.font='500 60px AS';C.fillStyle='#b9a9dd';C.fillText("you're peeking",505,1130);}
+};
+</script>

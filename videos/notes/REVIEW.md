@@ -1,0 +1,11 @@
+# How to review, and what to do about it
+
+You are reviewing somebody else's finished script. Read it three times, as three people.
+1. **The stranger.** On a phone, sound off for the first pass. Second by second: where do you leave, what do you misread, which sentence needs a second hearing, which line only sounds good? Is the first frame the most striking one? Does the site arrive as something you now want, and is it plain what it is and where it is? Would you send it to somebody, and which moment?
+2. **The maker.** You have only this file plus the general production notes in the end of every script. Where would you have to guess? Do times, frames, positions and captions agree with each other in every table? Do captions stay inside x 60 to 950 and y 250 to 1500 and last long enough? Do voice lines overlap or run past their pictures? Does the timeline reach the stated length with no gaps?
+3. **The hostile expert.** Check every factual line, on screen and spoken, against the entry in content/*.json, including hedges. Check the arithmetic. Check that anything simulated or drawn is not passed off as footage or data: a simulation says so on screen once, a drawing is not captioned as a measurement.
+
+Then FIX it, in place, in videos/scripts/. You have the authority to change words, times, shots and order, as long as the film keeps its idea, its length within about 5 seconds and its ruling in videos/notes/SLATE.md. If you change a spoken line, re-time it with the real voice (command in videos/notes/TEMPLATE.md) and carry the change through EVERY table in the file: shot table, clean voice-over, sound, truth table, checks. If you doubt a site shot, take a still of http://localhost:3100. Do not rewrite what already works, do not add length, and do not pad. Where a script is over 4,500 words, cut explanation that the maker does not need, never the numbers.
+
+Write videos/notes/reviews/<your name>.md: for each script, the three biggest problems you found, what you changed, and what you left alone on purpose. Then give each script marks out of ten for hook, truth, feeling, buildability and wanting to visit the site, with one line on the lowest mark.
+Do not touch the repository, do not stop any process you did not start, do not start other agents. Work steadily: this is an edit and not a new draft.
