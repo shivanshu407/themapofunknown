@@ -1,6 +1,6 @@
 # Ten short films about The Map of the Unknown
 
-**Where this stands, 25 December 2026: all ten films are made.** They have been checked by eye on one frame a second and round every cut, and their sound has been measured. Nobody has listened to them yet, and none has been posted.
+**Where this stands, 25 December 2026: all ten films are made.** They have been looked at one frame a second and more closely round the hardest cuts, and their sound has been measured. Nobody has listened to them yet, and none has been posted.
 
 Rules for every film: portrait only, 1080 x 1920. Made from start to finish with code. Hook a stranger, give them a real piece of the unknown, then show the site. Every claim must be supported by `content/*.json`.
 
