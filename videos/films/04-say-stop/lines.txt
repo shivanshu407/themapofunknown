@@ -1,0 +1,21 @@
+# id | what the voice says. Captions keep the real spelling (v13 shows "2100").
+v1 | Say stop when nobody's home.
+v2 | You.
+v3 | A dog.
+v4 | A crow.
+v5 | A fish. Show it a mirror, and it will scrape at a mark on its own throat.
+v6 | A bee.
+v7 | In one lab, a bee rolled small wooden balls a hundred and seventeen times.
+v8 | No food in them. The researchers reported it as play.
+v9 | Last floor.
+v10 | The voice reading you this.
+v11 | A program wrote these words, and another is reading them out.
+v12 | Is anybody home in a machine? AI researchers' middle estimate was one per cent.
+v13 | By twenty-one hundred, seventy.
+v14 | Wherever you said stop, nobody can check.
+v15 | Even the order of the floors was a guess.
+v16 | Working out whether a bee feels is practice for working out whether a machine does.
+v17 | The bee has nerves and a body but cannot speak.
+v18 | The machine may speak and have neither.
+v19 | What would settle it? Nothing available today could.
+v20 | And nobody can check the first floor either.

@@ -1,0 +1,16 @@
+# Film 06, Weigh It. Voice: am_fenrir, speed 0.80
+v1 | This galaxy turns too fast for its weight.
+v2 | Here it is, held only by what we can see.
+v3 | The middle stays. The rest leaves, and never comes back.
+v4 | The real one is still in one piece.
+v5 | So what is holding it?
+v6 | The dots are how fast it turns. The line is all its stars and gas can hold.
+v7 | Make the stars five times heavier.
+v8 | The middle goes too fast. The outside still falls short.
+v9 | Put them back. Now add something unseen.
+v10 | It fits.
+v11 | About ten times the weight of the stars, giving off no light.
+v12 | The slider tells you how much is missing, and nothing about what it is.
+v13 | Heavy particles, perhaps. Or very light ones. Or black holes older than the stars.
+v14 | Or nothing is missing, and gravity is what we have misread.
+v15 | Weigh it yourself.

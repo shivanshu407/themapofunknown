@@ -1,0 +1,35 @@
+{
+  "about": "The one list of times. film.js (pictures, captions), footage.cjs (page) and sound.py (mix) all read it. Seconds.",
+  "length": 60, "cut": 38, "black_to": 40, "band_still": 41,
+  "voice": {
+    "v1": 0.30, "v2": 4.17, "v3": 6.50, "v4": 12.73, "v5": 18.57, "v6": 21.20, "v7": 24.50, "v8": 28.83,
+    "v9": 31.73, "v10": 35.53, "v11": 43.10, "v12": 46.90, "v13": 49.95, "v14": 52.95, "v15": 56.45
+  },
+  "captions": [
+    [0.00, 4.05, "This one-minute film", "stops at thirty-eight seconds."],
+    [4.17, 6.30, "So do the equations."],
+    [6.50, 12.45, "In 1939, two physicists followed", "a star as it fell in on itself."],
+    [12.73, 16.14, "From far away, the fall", "slows, and fades."],
+    [16.27, 18.35, "It never finishes."],
+    [18.57, 20.75, "Now ride it down."],
+    [21.20, 24.25, "This time, the fall", "has an end."],
+    [24.50, 28.55, "That end is less like a place,", "and more like a moment."],
+    [28.83, 31.45, "You can’t steer round", "a moment."],
+    [31.73, 35.25, "Nobody inside", "can send word back."],
+    [35.53, 38.00, "So at the very end, there is"]
+  ],
+  "plates": [
+    [43.10, 46.80, "Maybe space and time", "really do stop."],
+    [46.90, 49.85, "Or the fall halts,", "and bounces."],
+    [49.95, 52.70, "Or there is no inside", "at all."],
+    [52.95, 56.10, "Detectors are listening.", "You can help."]
+  ],
+  "last_caption": [56.45, 59.0, "So at the very end, there is"],
+  "names": [6.6, 12.4], "labels": [20.0, 38.0],
+  "thirty_eight": 2.5,
+  "ride_from": 18.57, "ride_full": 20.0,
+  "turn": [25.2, 28.3],
+  "signals": [31.9, 32.8, 33.7],
+  "scrolls": [[42.7, 43.4], [46.4, 46.9], [49.45, 49.95]],
+  "help": 52.7, "underline": 54.83, "box": 56.1, "lift": 56.3, "land": 56.9, "cursor": 57.0
+}

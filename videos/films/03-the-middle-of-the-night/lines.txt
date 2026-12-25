@@ -1,0 +1,16 @@
+# What the voice says. Captions with their commas and digits are in cues.json.
+v1 | This is the middle of the night.
+v2 | There is no moon. The light is coming from the sea.
+v3 | A merchant ship called the Lima sailed into this off the Horn of Africa.
+v4 | The crew reported it and sailed on.
+v5 | Ten years later the same glow turned up in old satellite pictures.
+v6 | It covered about fifteen thousand square kilometres for three nights.
+v7 | The likely source is bacteria.
+v8 | In the laboratory they usually glow only when they are crowded.
+v9 | Nobody knows why they would crowd a patch the size of a country and switch on together.
+v10 | Nearly all the direct evidence is one water sample from nineteen eighty-five.
+v11 | What would settle it? A research ship sent by a satellite alert.
+v12 | None has yet arrived on purpose while the sea was alight.
+v13 | NOAA's night sensors can spot the glow from orbit.
+v14 | Say the alert comes in tonight.
+v15 | What goes over the side first?

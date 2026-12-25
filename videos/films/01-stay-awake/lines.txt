@@ -1,0 +1,12 @@
+v1 | Stay awake.
+v2 | That bird wants your egg.
+v3 | You're a chinstrap penguin. You can't afford to sleep, so you do this.
+v4 | About four seconds.
+v5 | You do it over ten thousand times a day.
+v6 | And if you don't? Ten rats kept awake were all gone by day thirty-two. Their bodies didn't show why.
+v7 | So what is sleep for?
+v8 | One idea says it's the price of burning oxygen.
+v9 | If so, it goes back to when one cell swallowed another, and kept it for power.
+v10 | And if that was a fluke, most living planets may hold nothing bigger than slime.
+v11 | Ten thousand plays, and you'll have slept like a penguin for a day.
+v12 | It will take you six.
