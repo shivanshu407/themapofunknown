@@ -1,0 +1,17 @@
+# One line per caption. Spoken by videos/kit/say.py with am_michael at speed 0.8.
+v1  | Nobody was in the room.
+v2  | It was Valentine's Day at Stanford.
+v3  | Cut a magnet in half and you get two magnets.
+v4  | But a single pole, passing through a superconducting loop, would leave a step this size.
+v5  | This paper is a scale model. One second is one year.
+v6  | You have been waiting since nineteen eighty-two.
+v7  | Bigger loops were built. One in London jumped, once.
+v8  | Just one anywhere would explain why electric charge comes in equal steps.
+v9  | Watch the pen.
+v10 | Nothing has followed. One point. You can rule any line you like through it.
+v11 | It may have been a pole.
+v12 | It may have been a knock on the bench.
+v13 | These are real dates, if nothing slips.
+v14 | On this map, twenty-three questions have one.
+v15 | This one has none.
+v16 | But somebody is working on it now.

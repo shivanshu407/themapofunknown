@@ -1,0 +1,8 @@
+import fs from 'fs';
+const m=JSON.parse(fs.readFileSync('/home/user/themapofunknown/src/generated/map.json'));
+const TAN=Math.tan(20*Math.PI/180), a=1080/1920, H=1920;
+const lerp=(a,b,t)=>a+(b-a)*t, cl=(v,a,b)=>Math.min(b,Math.max(a,v)), sm=(a,b,v)=>{const t=cl((v-a)/(b-a),0,1);return t*t*(3-2*t)};
+export function pose(u){ const side={r:Math.max(121,40/(TAN*a)),y:-15,lr:0,ly:-24}; const v=cl((u-.36)/.64,0,1),yt=lerp(-8,-62,v),rf=17-yt*1.1; const dive={r:rf+56,y:yt+8,lr:rf-9,ly:yt-1.5}; const k=sm(.21,.4,u); const o={}; for(const q of ['r','y','lr','ly']) o[q]=lerp(side[q],dive[q],k); return o; }
+// projection for a point at angle offset d from the camera's angle, radius R, height y -> px in a 1080x1920 frame, picture moved up by `up` px
+export function proj(u,d,R,y,up=0){ const c=pose(u); const px=R*Math.cos(d), pz=R*Math.sin(d); const f=[c.lr-c.r,c.ly-c.y]; const n=Math.hypot(...f); const fx=f[0]/n, fy=f[1]/n; const dx=px-c.r, dy=y-c.y; const depth=dx*fx+dy*fy, upc=dy*(-fx)+dx*fy; const k=(H/2)/TAN/depth; return [540+(-pz)*-1*k*-1*-1, 960-upc*k-up, depth]; }
+if(process.argv[2]) for(const u of [.19,.22,.24,.26,.28]){ const c=pose(u); console.log(u,JSON.stringify(c),'waterline at centre',Math.round(proj(u,0,17,0)[1]), ['dark-oxygen','hubble-tension','constants','earthquakes','animal-minds','are-we-alone','beginning','cosmic-size'].map(id=>{const q=m.questions.find(q=>q.id==id);return id+' '+Math.round(proj(u,0,Math.hypot(q.pos[0],q.pos[2]),q.pos[1])[1])}).join(', '), 'atoms', (()=>{const q=m.answered.find(q=>q.id=='atoms');return Math.round(proj(u,0,Math.hypot(q.pos[0],q.pos[2]),q.pos[1])[1])})()); }

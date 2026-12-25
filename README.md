@@ -69,6 +69,8 @@ Supabase pauses free projects that are hardly used for a week and emails you fir
 | `scripts/` | Places the mysteries, writes a plain page for each, serves the site locally |
 | `api/` | The theories (`theories.js`) and the daily clear-out (`tidy.js`) |
 | `supabase/setup.sql` | The database: tables, and the only functions that may touch them |
+| `videos/` | Ten portrait films about the site: scripts, tools and sketches. Start with `videos/README.md` |
+| `research/` | How the writing was fact-checked, change by change. The site is never built from it |
 
 Add `?map` to the address to skip the opening. Browsers that cannot draw 3D get the same mysteries as a list, and every mystery has its own page at `/q/its-id`.
 

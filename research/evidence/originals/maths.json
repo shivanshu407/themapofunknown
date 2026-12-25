@@ -1,0 +1,894 @@
+{
+  "questions": [
+    {
+      "id": "riemann",
+      "field": "maths",
+      "name": "Riemann Hypothesis",
+      "question": "Are the primes as orderly as Riemann guessed, and why?",
+      "status": "claimed",
+      "asked": {
+        "year": 1859,
+        "approx": false,
+        "who": "Bernhard Riemann, in a paper counting the primes below a given size"
+      },
+      "scene": "On Friday 20 November 2026 Levent Alpöge, a mathematician at Anthropic, posted a four-page paper and about 17 million lines of computer code. The code set out a proof, found with an AI model, of a guess Bernhard Riemann made in 1859. Within a day dozens of people had run it on their own machines and reported that it passed.",
+      "known": "Riemann's zeta function encodes every prime number. His hypothesis puts all its meaningful zeros on a single line, which would keep the primes scattered as evenly as they can be. The claimed proof has passed one test and not the others. Checked by machine: several independent programs accept it, and the teams behind the Lean proof language say they have full confidence in it. Refereed and generally accepted: not yet. Rewarded: no, since the $1 million prize also demands publication and a two-year wait.",
+      "unknown": "A proof checker confirms that each line follows from the ones before. It does not say which lines matter. William Banks, who has written a guide to the argument, says its ideas are \"buried under a mass of detail\". Other written accounts run to several hundred pages each, and none had been reported as refereed by late December. What nobody can yet give is a reason short enough to hold in the head: why the zeros line up at all.",
+      "ideas": [
+        {
+          "id": "lattice-squeeze",
+          "name": "The lattice squeeze",
+          "text": "Banks's outline finds a shape in the code. The size of one lattice is trapped between an upper and a lower bound, the main terms cancel, and zeros cannot stray. For now his three central theorems are only outlined, with details left to the code."
+        },
+        {
+          "id": "boil-it-down",
+          "name": "Boil it down",
+          "text": "A much shorter rewriting appeared within days, so perhaps repeated compression will leave something a person can read. But shorter code is still code, and the argument draws on large parts of modern number theory that few people command together."
+        },
+        {
+          "id": "hidden-instrument",
+          "name": "A hidden instrument",
+          "text": "Many have hoped the zeros are the notes of some undiscovered physical or geometric system, because their spacing resembles energy levels in heavy nuclei. No such system has been found, though, and the new argument, as outlined so far, does not supply one."
+        }
+      ],
+      "settle": "The machine checks have been passed. What is left is human: an account that specialists can read, referee, teach and simplify, followed by the broad acceptance the prize rules ask for. Clay expects that road to be arduous.",
+      "next": {
+        "when": "1 to 5 February 2027",
+        "what": "A small workshop in Los Angeles studies an earlier AI proof of a weaker cousin, the quasi-Riemann hypothesis.",
+        "url": "https://www.ipam.ucla.edu/programs/special-events-and-conferences/sim-the-quasi-riemann-hypothesis-from-proof-to-understanding/"
+      },
+      "working": [
+        {
+          "who": "G.R.H. Polymath, proposed by Sahay, Sawin and Silberman",
+          "what": "Turning the code into a proof people can read, in public and together",
+          "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+        },
+        {
+          "who": "William Banks, University of Missouri",
+          "what": "Explaining how the argument is organised, with its three main theorems",
+          "url": "https://arxiv.org/html/2612.09198v1"
+        },
+        {
+          "who": "Michael Rubinstein, University of Waterloo",
+          "what": "Rewriting the argument for Riemann's original zeta function alone",
+          "url": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/"
+        }
+      ],
+      "help": [
+        {
+          "what": "Read or join the open G.R.H. Polymath discussion. Its forum can be read without an account, and the organisers welcome people who can help untangle the proof.",
+          "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Millennium Prize Problems update",
+          "by": "Clay Mathematics Institute",
+          "year": 2026,
+          "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+        },
+        {
+          "title": "The Riemann hypothesis: statement on the formal proof",
+          "by": "Lean FRO and the Mathlib Initiative",
+          "year": 2026,
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "The Alpöge-Claude proof of the Riemann hypothesis",
+          "by": "William D. Banks, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/html/2612.09198v1"
+        },
+        {
+          "title": "Rules for the Millennium Prizes",
+          "by": "Clay Mathematics Institute",
+          "year": 2018,
+          "url": "https://www.claymath.org/millennium-problems/rules/"
+        },
+        {
+          "title": "A claimed proof of the Riemann hypothesis",
+          "by": "Konstantin Kakaes, Quanta Magazine",
+          "year": 2026,
+          "url": "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "goldbach",
+          "why": "Riemann's hypothesis limits how badly Goldbach's conjecture could fail. If the general form of the 2026 proof stands, even numbers that are not a sum of two primes must be extremely rare. It does not show that there are none."
+        },
+        {
+          "to": "twin-primes",
+          "why": "The Riemann hypothesis governs primes in bulk, how many fall below a million or a trillion. Twin primes are about close neighbours. A proof of the first leaves the second open, because an orderly crowd can still avoid standing in pairs."
+        },
+        {
+          "to": "p-vs-np",
+          "why": "Computers checked the 17 million line Riemann proof soon after it was posted, while finding a proof had taken since 1859. P versus NP asks whether that gap between checking and finding is real, or only a sign that nobody has found the quick way."
+        },
+        {
+          "to": "information-paradox",
+          "why": "The zeros of Riemann's function appear to space themselves like the energy levels of a chaotic quantum system. Simple models of black holes show the same statistics. If one law lies behind both, primes and the memory of black holes share a source."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "navier-stokes",
+      "field": "maths",
+      "name": "Navier-Stokes",
+      "question": "Can the equations of flowing water break down?",
+      "status": "claimed",
+      "asked": {
+        "year": 1934,
+        "approx": false,
+        "who": "Jean Leray, in a paper on viscous liquid filling all of space"
+      },
+      "scene": "Stir a cup of tea and lift out the spoon. The swirls thin, slow and die. The equations that describe this are used every day for weather and for aircraft. In 1934 Jean Leray tried to prove that their solutions always stay smooth, and could not rule out a point where the speed runs to infinity.",
+      "known": "In three dimensions such a breakdown now seems possible, at least with a push. On 8 September 2026 OpenAI announced that about 10,000 AI agents had taken 88 hours to construct one, using a smooth outside force. The official problem allows a force, and the Clay Institute said it has apparently been settled, with an evaluation that would be \"deliberately unhurried\". On 20 November Tristan Buckmaster and Levent Alpöge claimed a breakdown with no outside force. No prize has been awarded.",
+      "unknown": "The forced proof was also written in the checking language Lean, but Alexander Bastounis and two colleagues argue that the code and the written argument do not match. If so, checking one says little about the other. In the unforced claim, the code shows that a breakdown follows if a certain starting shape exists. The numerical certificate for that shape was not in the public release and was still reported missing in early December. Whether ordinary flows ever come near such a point is a further question.",
+      "ideas": [
+        {
+          "id": "broken-by-a-push",
+          "name": "Broken by a push",
+          "text": "A carefully shaped force drives the flow to infinite speed. Charles Fefferman, who wrote the official problem, was thrilled that it had fallen. Against that, it is disputed whether the checked code matches the written proof, and nature need not supply such a force."
+        },
+        {
+          "id": "broken-unaided",
+          "name": "Broken unaided",
+          "text": "A computer finds a flow that nearly repeats itself at ever smaller scales, and a proof shows an exact one lies close by. Terence Tao calls the strategy broadly clear. He also says the write-up needs more work, and outsiders have not seen the numerical certificate."
+        },
+        {
+          "id": "a-fragile-accident",
+          "name": "A fragile accident",
+          "text": "Peter Constantin, Mihaela Ignatova and Vlad Vicol proved that OpenAI's type of breakdown fails if the force vanishes nearby. Perhaps real flows always escape. But that covers one construction only, and the unforced claim, if right, needs no help at all."
+        }
+      ],
+      "settle": "For the forced claim, independent specialists confirming both the written proof and a faithful formal version. For the unforced one, release of the missing certificate and a fresh computation by someone else, then ordinary refereeing.",
+      "next": null,
+      "working": [
+        {
+          "who": "Tristan Buckmaster, New York University, and Levent Alpöge",
+          "what": "Posted the paper and code for a breakdown with no outside force; certificate promised",
+          "url": "https://github.com/tristanbuckmaster/navier-stokes"
+        },
+        {
+          "who": "Peter Constantin, Mihaela Ignatova and Vlad Vicol",
+          "what": "Proving which kinds of breakdown are impossible, and for which kinds of force",
+          "url": "https://arxiv.org/abs/2609.20803"
+        },
+        {
+          "who": "Diego Córdoba, Madrid, and Luis Martínez-Zoroa, CUNEF",
+          "what": "Developed the strategy that both 2026 groups relied on",
+          "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Navier-Stokes announcement",
+          "by": "Clay Mathematics Institute",
+          "year": 2026,
+          "url": "https://www.claymath.org/news/navier-stokes-announcement/"
+        },
+        {
+          "title": "AI has solved one of math's $1 million Millennium Prize Problems",
+          "by": "Quanta Magazine",
+          "year": 2026,
+          "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/"
+        },
+        {
+          "title": "Navier-Stokes lost in translation",
+          "by": "Bastounis, Circelli and Hansen, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2610.08144"
+        },
+        {
+          "title": "Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis",
+          "by": "Terence Tao",
+          "year": 2026,
+          "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+        },
+        {
+          "title": "Alpöge and Buckmaster claim unforced Navier-Stokes blowup, but the key certificate is still unreleased",
+          "by": "RuntimeWire",
+          "year": 2026,
+          "url": "https://runtimewire.com/article/alpoge-and-buckmaster-claim-unforced-navier-stokes-blowup-but-the-key"
+        }
+      ],
+      "doors": [
+        {
+          "to": "black-hole-interiors",
+          "why": "Einstein's equations produce infinities inside black holes, as the fluid equations may do in a swirl. With water, we know what takes over: molecules. With gravity, nobody does. In both, an infinity marks where a theory has stopped describing nature."
+        },
+        {
+          "to": "riemann",
+          "why": "The 2026 claims about the Riemann hypothesis and about unforced Navier-Stokes were posted on the same day and stand on different ground. One passed every machine check. The other rests on a numerical certificate that outsiders have not been able to examine."
+        },
+        {
+          "to": "why-maths-works",
+          "why": "If the fluid equations do reach infinite speed, they describe something no liquid can do. That would show mathematics fitting the world superbly up to a point and then running on without it, which any account of why mathematics works has to explain."
+        },
+        {
+          "to": "holography",
+          "why": "In holography, slow ripples on certain black hole horizons obey the equations of a flowing fluid. If those fluid equations can break down, the matching horizon should leave the regime where the translation works, and studying one failure could shed light on the other."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "p-vs-np",
+      "field": "maths",
+      "name": "P versus NP",
+      "question": "Is finding an answer truly harder than checking one?",
+      "status": "open",
+      "asked": {
+        "year": 1956,
+        "approx": false,
+        "who": "Kurt Gödel, in a letter to John von Neumann; Stephen Cook made it precise in 1971"
+      },
+      "scene": "In March 1956 Kurt Gödel wrote to John von Neumann, who was gravely ill. After wishing him well he set out a problem. How many steps would a machine need to decide whether a statement has a proof of a given length? If the number grew slowly, he saw, machines could take over much of a mathematician's thinking.",
+      "known": "A finished sudoku takes moments to check and far longer to fill in. P is the class of problems computers can solve quickly. NP is the class whose answers they can check quickly. In 1971 Stephen Cook showed that some NP problems are hardest of all: a fast method for one gives a fast method for every one. In October 2026 AI-generated algorithms broke the exponential time hypothesis, a trusted guess about how hard those problems are. Leading experts accept the result and are still working through it. It does not settle P versus NP.",
+      "unknown": "Nobody has proved that a single problem in NP lies outside P. Worse, three theorems show that whole families of familiar arguments cannot do it. In November 2026 two AI-written proofs, checked by machine and still being read by people, separated VP from VNP, an algebraic cousin posed by Leslie Valiant in 1979. That does not carry across, because an ordinary computer can do things that circuits limited to adding and multiplying cannot. Lance Fortnow wrote that settling the original question \"remains far out of reach\".",
+      "ideas": [
+        {
+          "id": "p-is-smaller",
+          "name": "P is not NP",
+          "text": "The view of most specialists. Thousands of important problems are linked, and decades of effort have found no fast method for any of the hardest. Still, the absence of a method is not a proof, and October 2026 showed that shared instincts can be wrong."
+        },
+        {
+          "id": "p-equals-np",
+          "name": "P equals NP",
+          "text": "Some clever method solves them all. The new algorithms for 3SAT beat a limit many thought firm, and Daniel Lokshtanov now gives this at least a 1% chance. Those algorithms are still nowhere near fast enough, and nothing known suggests they can be made so."
+        },
+        {
+          "id": "beyond-proof",
+          "name": "Beyond proof",
+          "text": "The usual axioms of mathematics may be too weak to decide it, as they are for some questions about infinite sets. But nobody has evidence that this is so, and the known ways of showing it do not seem to reach such concrete statements."
+        }
+      ],
+      "settle": "A proof that some problem in NP can never be solved quickly, or a fast, correct method for any one of the hardest. A method would be easy to test and hard to dispute. Proof of impossibility must first get round three known barriers.",
+      "next": null,
+      "working": [
+        {
+          "who": "Russell Impagliazzo, Ramamohan Paturi and colleagues",
+          "what": "Verifying and studying the 2026 algorithms aimed at the exponential time hypothesis",
+          "url": "https://blog.computationalcomplexity.org/2026/10/the-exponential-time-refutation.html"
+        },
+        {
+          "who": "Ryan O'Donnell, Carnegie Mellon",
+          "what": "Explaining the new 3SAT method in terms people can follow",
+          "url": "https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Letter to John von Neumann, 20 March 1956",
+          "by": "Kurt Gödel, translated copy at Princeton",
+          "year": 1956,
+          "url": "https://www.cs.princeton.edu/~chazelle/courses/BIB/goedel-letter.pdf"
+        },
+        {
+          "title": "Disproof of a flagship hypothesis leaves computer scientists reeling",
+          "by": "Quanta Magazine",
+          "year": 2026,
+          "url": "https://quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
+        },
+        {
+          "title": "VP ≠ VNP",
+          "by": "Lance Fortnow, Computational Complexity",
+          "year": 2026,
+          "url": "https://blog.computationalcomplexity.org/2026/11/vp-vnp.html"
+        },
+        {
+          "title": "Dual proofs of the longstanding VP versus VNP conjecture",
+          "by": "Konstantin Kakaes, Quanta Magazine",
+          "year": 2026,
+          "url": "https://www.quantamagazine.org/updates/transformation/dual-proofs-of-the-longstanding-vp-versus-vnp-conjecture/"
+        },
+        {
+          "title": "The history and status of the P versus NP question",
+          "by": "Michael Sipser",
+          "year": 1992,
+          "url": "https://www.cs.columbia.edu/~tal/3261/sipserpnp.pdf"
+        }
+      ],
+      "doors": [
+        {
+          "to": "quantum-computers",
+          "why": "Quantum computers owe much of their fame to factoring large numbers. If P equalled NP, ordinary computers could factor quickly as well, and that advantage would vanish. The case for building quantum machines quietly assumes that some problems are hard."
+        },
+        {
+          "to": "information-paradox",
+          "why": "One proposed way out of the black hole information paradox says that decoding the radiation would take a computer longer than the hole survives. That defence needs some problems to be truly hard. If P equalled NP in a strong enough form, it could collapse."
+        },
+        {
+          "to": "riemann",
+          "why": "If P equalled NP by a practical method, a computer could find any proof of reasonable length about as easily as it checks one. The proof of the Riemann hypothesis announced in 2026, found with a machine and barely understood by people, gives a taste of that world."
+        },
+        {
+          "to": "goldbach",
+          "why": "Goldbach's conjecture might have a short proof that nobody has thought of. If P equalled NP with a fast method, a machine could search for every proof up to a chosen length, and either find one or show that any proof must be longer."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "collatz",
+      "field": "maths",
+      "name": "Collatz Conjecture",
+      "question": "Does halving evens and tripling odds plus one always reach 1?",
+      "status": "open",
+      "asked": {
+        "year": 1937,
+        "approx": true,
+        "who": "Lothar Collatz, usually dated to 1937 and passed on by word of mouth"
+      },
+      "scene": "Pick 27. If a number is even, halve it. If it is odd, triple it and add one. Repeat. From 27 the numbers lurch upwards to 9,232, and only after 111 steps do they fall to 1. Try 26 instead and it takes ten. Every number anyone has tried comes down in the end.",
+      "known": "David Barina's project in Brno has checked every starting number below 2 to the power 71, more than two billion trillion of them. In 2019 Terence Tao proved that almost every starting number, in a precise sense, eventually drops to a value tiny beside the one it began with. In July 2026 an AI-assisted disproof appeared to pass a computer check. Its author, Ramana Kumar, found that it exploited a bug in the checker, which was repaired within days. The conjecture stands where it was.",
+      "unknown": "A rough argument says everything should fall. Each odd step triples the number, but halvings follow, and on average each odd step leaves about three quarters of what was there. The weak point is the word average. The rule contains no chance at all, and nobody can show that some starting number does not conspire to dodge the halvings for ever. A theorem about almost every number still leaves room for infinitely many exceptions, and checking bigger numbers never closes that gap.",
+      "ideas": [
+        {
+          "id": "all-fall",
+          "name": "Everything falls",
+          "text": "The averages point down, and more than two billion trillion cases agree. Most mathematicians expect this. What is missing is rigour: the averages treat a fixed rule as if it were a coin toss, and no one has turned that comparison into a proof for every number."
+        },
+        {
+          "id": "second-loop",
+          "name": "A second loop",
+          "text": "Some vast number could circle back to itself and never reach 1. Negative starting numbers do have extra loops, so the rule itself does not forbid them. Any such loop, however, must lie entirely beyond every number yet checked."
+        },
+        {
+          "id": "runaway",
+          "name": "A runaway",
+          "text": "One starting number might climb for ever. Tao's theorem allows for rare exceptions. The snag is that you could never confirm a runaway by following it. It would need a proof of its own."
+        },
+        {
+          "id": "undecidable",
+          "name": "No proof exists",
+          "text": "John Conway showed that some generalised versions of the game cannot be decided by any method. This one might be the same. His result covers a whole family of rules, however, and says nothing about this simplest member."
+        }
+      ],
+      "settle": "A proof covering every whole number, or one counterexample. A second loop would be easy to confirm on a laptop. A number that climbs without end would need a proof of its own.",
+      "next": null,
+      "working": [
+        {
+          "who": "David Barina, Brno University of Technology",
+          "what": "Pushing the checked range upwards from 2 to the power 71 on graphics processors",
+          "url": "https://pcbarina.fit.vut.cz/"
+        },
+        {
+          "who": "Vigleik Angeltveit",
+          "what": "Designing algorithms that make each doubling of the checked range cheaper",
+          "url": "https://arxiv.org/abs/2602.10466"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Improved verification limit for the convergence of the Collatz conjecture",
+          "by": "David Barina, The Journal of Supercomputing",
+          "year": 2025,
+          "url": "https://link.springer.com/article/10.1007/s11227-025-07337-0"
+        },
+        {
+          "title": "Almost all orbits of the Collatz map attain almost bounded values",
+          "by": "Terence Tao, arXiv",
+          "year": 2019,
+          "url": "https://arxiv.org/pdf/1909.03562"
+        },
+        {
+          "title": "Convergence verification of the Collatz problem",
+          "by": "David Barina, project page",
+          "year": 2026,
+          "url": "https://pcbarina.fit.vut.cz/"
+        },
+        {
+          "title": "The Collatz disproof and the Lean kernel bug",
+          "by": "GIGAZINE",
+          "year": 2026,
+          "url": "https://gigazine.net/gsc_news/en/20260803-collatz-lean-kernel-bug"
+        }
+      ],
+      "doors": [
+        {
+          "to": "earthquakes",
+          "why": "Earthquakes resist forecasting because tiny hidden differences underground grow. The Collatz rule hides nothing, and the only known way to learn where a number goes is still to follow it. Side by side, they show that knowing the rules need not give a forecast."
+        },
+        {
+          "to": "perfect-numbers",
+          "why": "Collatz and the hunt for an odd perfect number could each be ended by a single number. Computers have searched both without success. A silent search shows only that any exception is large, and in arithmetic large numbers never run out."
+        },
+        {
+          "to": "riemann",
+          "why": "A false disproof of Collatz passed a Lean check in July 2026 because of a bug, since repaired. When the Lean proof of the Riemann hypothesis arrived in November, it was run through several independent checkers, the kind of care that July had shown to be necessary."
+        },
+        {
+          "to": "why-maths-works",
+          "why": "Mathematics can predict an eclipse centuries ahead, yet it cannot say whether the Collatz game always ends. If simple rules are often this intractable, the well-behaved laws of physics look like a lucky corner, and the success of mathematics needs explaining even more."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "goldbach",
+      "field": "maths",
+      "name": "Goldbach Conjecture",
+      "question": "Is every even number above 2 a sum of two primes?",
+      "status": "open",
+      "asked": {
+        "year": 1742,
+        "approx": false,
+        "who": "Christian Goldbach, in a letter to Leonhard Euler on 7 June"
+      },
+      "scene": "On 7 June 1742 Christian Goldbach wrote to Leonhard Euler and scribbled a guess in the margin about sums of primes. Euler replied on 30 June that he was completely certain and could not prove it. Try 100. It splits into two primes in six ways: 3 and 97, 11 and 89, 17 and 83, and three more.",
+      "known": "Computers have checked every even number up to 4 quintillion, a 4 followed by 18 zeros, without an exception. In 2013 Harald Helfgott proved the weaker claim that every odd number above 5 is a sum of three primes. Chen Jingrun showed that every large enough even number is a prime plus a number with at most two prime factors. In October 2026 Huixi Li and Zhixin Liu announced that two primes and six powers of 2 always suffice for large even numbers.",
+      "unknown": "Larger even numbers have more ways to split, so a failure looks less likely the further you go. Turning that into a proof for every single number is where things stop. Primes are defined by multiplying, and Goldbach asks about adding. The main tool, the sieve, struggles to tell numbers with one prime factor from numbers with two. The best theorems say that exceptions, if any, are rare. None says there are none.",
+      "ideas": [
+        {
+          "id": "true-by-crowding",
+          "name": "True by sheer numbers",
+          "text": "Large even numbers have so many possible pairs that missing every time would be a freak. Computed counts follow the predicted pattern closely. The flaw is that the argument treats primes as if they were random, and they are not."
+        },
+        {
+          "id": "riemann-first",
+          "name": "Through Riemann",
+          "text": "The more firmly we control the zeros of functions like Riemann's, the fewer exceptions can exist. János Pintz and Ingo Althöfer tightened that link in October 2026. Even full control would leave some exceptions possible, so another idea is needed."
+        },
+        {
+          "id": "a-lone-exception",
+          "name": "A lone exception",
+          "text": "Some enormous even number might fail, and one would be enough. Nothing proved so far forbids it. But failures should be likeliest among small numbers, and everything up to 4 quintillion has been searched."
+        }
+      ],
+      "settle": "A proof for every even number, or a single one that no pair of primes can make. A counterexample of modest size could be confirmed by computer. A proof for all sufficiently large numbers would leave a finite, perhaps unreachable, list to check.",
+      "next": null,
+      "working": [
+        {
+          "who": "Huixi Li and Zhixin Liu",
+          "what": "Cutting the number of powers of 2 needed alongside two primes, now six",
+          "url": "https://arxiv.org/abs/2610.15784"
+        },
+        {
+          "who": "János Pintz and Ingo Althöfer",
+          "what": "Shrinking the possible set of exceptions using new results on zeros",
+          "url": "https://arxiv.org/pdf/2610.15559"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4·10^18",
+          "by": "Oliveira e Silva, Herzog and Pardi, Mathematics of Computation",
+          "year": 2014,
+          "url": "https://www.ams.org/journals/mcom/2014-83-288/S0025-5718-2013-02787-1"
+        },
+        {
+          "title": "The ternary Goldbach conjecture is true",
+          "by": "Harald Helfgott, arXiv",
+          "year": 2013,
+          "url": "https://arxiv.org/pdf/1312.7748"
+        },
+        {
+          "title": "6 powers of 2 in the Linnik-Goldbach problem",
+          "by": "Huixi Li and Zhixin Liu, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2610.15784"
+        },
+        {
+          "title": "Goldbach's conjecture",
+          "by": "Wikipedia, with the 1742 letters and later results",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture"
+        }
+      ],
+      "doors": [
+        {
+          "to": "riemann",
+          "why": "In 1924 Hardy and Littlewood showed that if the general form of Riemann's hypothesis holds, exceptions to Goldbach are extremely rare. The 2026 proof, if accepted, makes that unconditional. Rare is still not never, so the two problems part company there."
+        },
+        {
+          "to": "twin-primes",
+          "why": "Goldbach and twin primes hit the same wall, and they may be tied together. A 2014 result shows that, under a strong assumption about how primes spread, either twin primes never end or Goldbach is very nearly true for large numbers, or both."
+        },
+        {
+          "to": "constants",
+          "why": "Physicists trust that a constant is constant after far fewer tests than Goldbach's conjecture has passed. Mathematicians, with 4 quintillion cases checked, still call it a guess. Set together, they show how differently two sciences decide that something always holds."
+        },
+        {
+          "to": "collatz",
+          "why": "Goldbach and Collatz have each survived checks beyond a quintillion. In both, a chance argument says the statement ought to be true, and in both nobody can replace the word ought. Turning such heuristics into proofs would probably help with each."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "twin-primes",
+      "field": "maths",
+      "name": "Twin Primes",
+      "question": "Do pairs of primes two apart go on for ever?",
+      "status": "open",
+      "asked": {
+        "year": 1849,
+        "approx": false,
+        "who": "Alphonse de Polignac, who proposed it for every even gap"
+      },
+      "scene": "On the last day of August 2026 Julia Stadlmann posted a proof that infinitely many pairs of primes lie within 240 of each other. Nobody had improved the old figure of 246 for more than a decade. Her record lasted three days. One company's AI system reached 212, and within two hours another's announced 186.",
+      "known": "Primes such as 11 and 13, or 17 and 19, sit two apart. They thin out among large numbers and keep turning up. The first real grip came in 2013, when Yitang Zhang proved that infinitely many pairs lie within 70 million of each other. Within a year others had squeezed that to 246. The September 2026 figure is 186, and a December preprint by Zhao Song and Song Yue claims 176. The target is 2.",
+      "unknown": "The current method cannot finish the job, however hard it is pushed. Even granting a strong unproved assumption about how evenly primes are spread, it stops at a gap of 6. The obstacle is called parity: sieves cannot reliably tell a number with an even count of prime factors from one with an odd count. So nobody can exclude, by these means, a last pair of twins somewhere far along the number line.",
+      "ideas": [
+        {
+          "id": "never-ending",
+          "name": "They never end",
+          "text": "If primes behave roughly like random draws, twins should keep appearing at a rate Hardy and Littlewood predicted, and counts agree very well. That is only evidence about the numbers we can reach, though, and primes are not random."
+        },
+        {
+          "id": "squeeze-the-gap",
+          "name": "Squeeze the gap",
+          "text": "Keep improving the bound: 70 million, 246, 240, 186. Better information about how primes spread makes each step possible. But the approach is known to stall at 6, so the last stretch needs something else."
+        },
+        {
+          "id": "break-parity",
+          "name": "Break the parity wall",
+          "text": "In a few related problems, extra structure has let mathematicians get past the parity obstacle. A similar trick might exist here. So far nobody has found the added ingredient that would work for pairs of primes."
+        }
+      ],
+      "settle": "A proof that the pairs never stop, almost certainly by a method that gets past the parity obstacle. A largest pair could never be shown by searching. It too would need a proof.",
+      "next": null,
+      "working": [
+        {
+          "who": "Julia Stadlmann, University of Illinois Urbana-Champaign",
+          "what": "Used newer results on how evenly primes spread to reach a gap of 240",
+          "url": "https://arxiv.org/pdf/2608.31126"
+        },
+        {
+          "who": "Zhao Song and Song Yue",
+          "what": "Claim a gap of 176 in a December preprint that relies on heavy computation",
+          "url": "https://arxiv.org/pdf/2612.03693"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Bounded gaps between primes",
+          "by": "Julia Stadlmann, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/pdf/2608.31126"
+        },
+        {
+          "title": "A human set a new mathematical record. Then AI came for it",
+          "by": "Science News",
+          "year": 2026,
+          "url": "https://www.sciencenews.org/article/human-math-record-twin-primes-openai"
+        },
+        {
+          "title": "Variants of the Selberg sieve, and bounded intervals containing many primes",
+          "by": "D. H. J. Polymath, arXiv",
+          "year": 2014,
+          "url": "https://arxiv.org/pdf/1407.4897"
+        },
+        {
+          "title": "Bounded gaps between primes: an upper bound of 176",
+          "by": "Zhao Song and Song Yue, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/pdf/2612.03693"
+        }
+      ],
+      "doors": [
+        {
+          "to": "cosmic-size",
+          "why": "Nobody can count to the end of the twin primes or travel to the edge of the universe. Both ask whether something goes on for ever, judged from a finite patch. For primes a proof could answer. For space, perhaps nothing can."
+        },
+        {
+          "to": "goldbach",
+          "why": "The parity obstacle blocks both twin primes and Goldbach. If someone found a way to tell numbers with one prime factor from numbers with two, inside a sieve, both problems would lose the barrier that has held them for decades."
+        },
+        {
+          "to": "riemann",
+          "why": "Even a fully accepted proof of the Riemann hypothesis would not show that twin primes go on for ever. It fixes how primes are spread over long stretches. Twins depend on what happens between two neighbours, which is finer detail than that."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "perfect-numbers",
+      "field": "maths",
+      "name": "Odd Perfect Numbers",
+      "question": "Can any odd number equal the sum of its smaller divisors?",
+      "status": "open",
+      "asked": {
+        "year": 1638,
+        "approx": true,
+        "who": "René Descartes, writing to Marin Mersenne; the topic goes back to antiquity"
+      },
+      "scene": "In 1638 René Descartes offered Marin Mersenne a near miss: 198,585,576,189. Its smaller divisors would add up to the number itself, making it an odd perfect number, if only 22,021 were prime. But 22,021 is 19 times 19 times 61. Descartes saw no reason why a real one should not exist.",
+      "known": "Six is perfect, because 1, 2 and 3 add up to 6. So is 28. Euclid found a recipe for even ones, and Euler proved that it gives them all. Each needs a special prime called a Mersenne prime, and 52 of those are known, the latest found in October 2024. No odd example has ever turned up. If one exists it is larger than a 1 followed by 1,500 zeros, and it has at least 101 prime factors, counting repeats.",
+      "unknown": "For centuries mathematicians have piled conditions on this imaginary number: how big, how many prime factors, how large the biggest must be. So far nobody has drawn a contradiction from them. Near misses like Descartes's explain part of the difficulty. They satisfy many of the same rules, so any proof that rests on those rules alone would also forbid numbers that plainly exist. Whether the even ones go on for ever is just as open.",
+      "ideas": [
+        {
+          "id": "none-exist",
+          "name": "None exist",
+          "text": "The conditions are so many and so tight that a number meeting all of them would be an extraordinary coincidence. Most mathematicians lean this way. Yet nobody has shown that any of them clash, so the net has never closed."
+        },
+        {
+          "id": "one-is-hiding",
+          "name": "One is hiding",
+          "text": "There are infinitely many odd numbers beyond the reach of any computer, and no theorem forbids one from being perfect. Against it, rough estimates of the odds suggest that probably none should be expected at such sizes."
+        },
+        {
+          "id": "learn-from-spoofs",
+          "name": "Learn from the fakes",
+          "text": "Pace Nielsen's group studied near misses to find what separates them from the real thing. A proof must use some property the fakes lack. That narrows where to look, but the property has yet to be named."
+        }
+      ],
+      "settle": "One example, which any computer could confirm in moments once its factors were known, or a proof that the conditions contradict one another. More searching can only raise the lower limit.",
+      "next": null,
+      "working": [
+        {
+          "who": "Great Internet Mersenne Prime Search (GIMPS)",
+          "what": "Volunteers testing for Mersenne primes, each of which yields a new even perfect number",
+          "url": "https://mersenne.org"
+        },
+        {
+          "who": "Pace Nielsen and colleagues, Brigham Young University",
+          "what": "Cataloguing near misses to learn what any proof must make use of",
+          "url": "https://arxiv.org/abs/2006.10697"
+        }
+      ],
+      "help": [
+        {
+          "what": "Join GIMPS. Install its free software and your computer will test candidates for the next Mersenne prime, and so the next even perfect number.",
+          "url": "https://mersenne.org"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Odd perfect numbers are greater than 10^1500",
+          "by": "Pascal Ochem and Michaël Rao, Mathematics of Computation",
+          "year": 2012,
+          "url": "https://www.ams.org/mcom/2012-81-279/S0025-5718-2012-02563-4/"
+        },
+        {
+          "title": "Mathematicians open a new front on an ancient number problem",
+          "by": "Steve Nadis, Quanta Magazine",
+          "year": 2020,
+          "url": "https://www.quantamagazine.org/mathematicians-open-a-new-front-on-an-ancient-number-problem-20200910/"
+        },
+        {
+          "title": "GIMPS discovers largest known prime number",
+          "by": "Great Internet Mersenne Prime Search",
+          "year": 2024,
+          "url": "https://mersenne.org/primes/press/M136279841.html"
+        },
+        {
+          "title": "Descartes number",
+          "by": "Wikipedia",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Descartes_number"
+        }
+      ],
+      "doors": [
+        {
+          "to": "magnetic-monopoles",
+          "why": "No known law forbids a magnetic monopole, and no known theorem forbids an odd perfect number. Neither has been confirmed. Searches for each only push the limits outwards. The difference is that monopoles would explain something, while an odd perfect number would simply be."
+        },
+        {
+          "to": "collatz",
+          "why": "A single number could end the hunt for odd perfect numbers, and a single number could sink the Collatz conjecture. After huge searches both are still open, a reminder that in arithmetic the first exception may lie beyond anything a computer can write down."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "One odd perfect number, or one signal from another civilisation, would answer its question for good. Silence never can. In both cases the choice is between searching further and finding a reason why there should be nothing to find."
+        },
+        {
+          "to": "riemann",
+          "why": "Even perfect numbers come from Mersenne primes, and nobody can prove that those go on for ever. Riemann's hypothesis describes primes in bulk. It says too little about such rare ones to decide whether the list of perfect numbers ends."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "inscribed-square",
+      "field": "maths",
+      "name": "Inscribed Square",
+      "question": "Does every closed loop pass through the corners of some square?",
+      "status": "open",
+      "asked": {
+        "year": 1911,
+        "approx": false,
+        "who": "Otto Toeplitz, in a report to a meeting of Swiss naturalists"
+      },
+      "scene": "Put a pen on paper, draw a loop as wobbly as you like, and come back to the start without crossing the line. Somewhere on that loop there should be four points that make a perfect square. Otto Toeplitz said so in 1911. Every loop you can actually draw obeys him.",
+      "known": "For well-behaved loops it is true. In 1916 Arnold Emch settled polygons and other curves built from smooth pieces. In 2020 Joshua Greene and Andrew Lobb went further: every smooth loop contains the corners of a rectangle of any shape you name, a square included. Tomohiro Asano and Yuichi Ike have since extended that to every loop of finite length. These methods borrow the geometry that physicists use to describe position and momentum.",
+      "unknown": "What is left are the wild loops, crinkled at every scale so that their length is infinite, like an ideal coastline. The obvious plan is to approximate a wild loop by smoother ones, find a square on each, and pass to the limit. It fails because the squares may shrink as the loops get rougher, and in the limit all four corners can fall onto one point. Nobody has a guarantee that they stay large.",
+      "ideas": [
+        {
+          "id": "always-a-square",
+          "name": "Always a square",
+          "text": "Every tame loop obeys, and the tame class keeps growing, now covering all loops of finite length. But each extension leans on some leftover regularity, and the wildest loops have none to offer."
+        },
+        {
+          "id": "keep-squares-large",
+          "name": "Stop the shrinking",
+          "text": "If the squares on ever rougher loops could be shown to stay above some minimum size, one would survive to the end. The newer geometric methods attach sizes to the shapes they find. As yet those sizes are not controlled for every loop."
+        },
+        {
+          "id": "a-wild-loop",
+          "name": "A loop without one",
+          "text": "Some fractal loop might be built to dodge every square. Nobody has constructed one, however, and it would have to avoid the smooth, the finite in length and several rougher families already proved safe."
+        }
+      ],
+      "settle": "A proof that the squares cannot all shrink away, or one explicit loop with no square on it, together with a proof that it has none. No drawing could show it, since every loop a pen can draw is already covered.",
+      "next": null,
+      "working": [
+        {
+          "who": "Tomohiro Asano and Yuichi Ike",
+          "what": "Extending the rectangle theorem to rougher loops, with a revised paper in December 2026",
+          "url": "https://arxiv.org/abs/2412.21057"
+        },
+        {
+          "who": "Joshua Greene, Boston College, and Andrew Lobb, Durham",
+          "what": "Developing the geometric tools behind the theorem for smooth loops",
+          "url": "https://arxiv.org/pdf/2404.05179"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "The rectangular peg problem",
+          "by": "Joshua Greene and Andrew Lobb, Annals of Mathematics",
+          "year": 2021,
+          "url": "https://annals.math.princeton.edu/2021/194-2/p04"
+        },
+        {
+          "title": "The rectifiable rectangular peg problem",
+          "by": "Tomohiro Asano and Yuichi Ike, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2412.21057"
+        },
+        {
+          "title": "New geometric perspective cracks old problem about rectangles",
+          "by": "Kevin Hartnett, Quanta Magazine",
+          "year": 2020,
+          "url": "https://www.quantamagazine.org/new-geometric-perspective-cracks-old-problem-about-rectangles-20200625/"
+        },
+        {
+          "title": "Inscribed square problem",
+          "by": "Wikipedia",
+          "year": 2026,
+          "url": "https://en.wikipedia.org/wiki/Inscribed_square_problem"
+        }
+      ],
+      "doors": [
+        {
+          "to": "arrow-of-time",
+          "why": "The proof for smooth loops used the geometry of phase space, in which physicists plot position against momentum. Laws of motion written in that geometry run equally well backwards, which is why the arrow of time is a puzzle. A tool for motion ended up finding rectangles."
+        },
+        {
+          "to": "why-maths-works",
+          "why": "Physicists usually borrow from mathematicians. With inscribed squares the loan went the other way: geometry shaped by the study of motion cracked a riddle about drawn loops. If mathematics fits the world so well, some of the traffic may be explained by its origins."
+        },
+        {
+          "to": "navier-stokes",
+          "why": "Both problems live at the smallest scales. A square on a rough loop may shrink to a point, and a swirl in a fluid may tighten to one. Proving that something cannot collapse to zero size is the central difficulty in each."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "why-maths-works",
+      "field": "maths",
+      "name": "Why Maths Works",
+      "question": "Why does mathematics describe the physical world so well?",
+      "status": "framing",
+      "asked": {
+        "year": 1921,
+        "approx": true,
+        "who": "Albert Einstein, lecturing in Berlin; Eugene Wigner sharpened it in 1960"
+      },
+      "scene": "Two old school friends meet, and one, now a statistician, shows the other a paper on population. The friend asks about a symbol. That is pi, he is told, the circumference of a circle divided by its diameter. He takes it for a joke: what have populations to do with circles? Eugene Wigner opened a 1960 essay with that story.",
+      "known": "The fit can be very close. Newton could check his law of gravity to about 4 per cent, Wigner noted, and it later proved accurate to better than one part in a million. Often the mathematics came first. Curved geometry was worked out in the nineteenth century and Einstein needed it for gravity in 1915. Imaginary numbers were invented to solve equations and now sit in the basic law of quantum mechanics. Wigner called this fit a gift \"which we neither understand nor deserve\".",
+      "unknown": "The first difficulty is saying what would count as an answer. If mathematics is something people invented, its reach into atoms and galaxies is surprising. If it was there to be discovered, we need to know how a physical world comes to obey it, and how brains came to find it. Some philosophers doubt there is one puzzle here at all. We remember the successes, and much of biology and economics has no law as neat as Newton's.",
+      "ideas": [
+        {
+          "id": "world-is-maths",
+          "name": "The world is maths",
+          "text": "Max Tegmark argues that the universe is itself a mathematical structure, so the fit is no surprise. Critics reply that it is hard to say what observation could prove him wrong, or why we live in this structure and not another."
+        },
+        {
+          "id": "we-count-the-hits",
+          "name": "We count the hits",
+          "text": "We use mathematics where it works and choose problems it can handle. The failures are forgotten. This does not explain, though, why a law tested on a few planets should go on working to so many decimal places elsewhere."
+        },
+        {
+          "id": "made-from-the-world",
+          "name": "Made from the world",
+          "text": "Counting, measuring and geometry grew out of handling real things, so of course they fit. But some of the most useful mathematics was developed far from any practical purpose, decades before physics called for it."
+        },
+        {
+          "id": "a-good-map",
+          "name": "A good map",
+          "text": "Mathematics is a stock of structures. We match one to part of the world, reason inside it, and translate back, as Otávio Bueno and Steven French describe. Their account says how applying works and leaves open why such good matches exist."
+        }
+      ],
+      "settle": "No experiment is likely to. Meeting another intelligence with working physics and quite different mathematics would be strong evidence that ours is partly habit. Meeting one with the same mathematics would point the other way.",
+      "next": null,
+      "working": [
+        {
+          "who": "Daniele Molinini, Bologna, and Bruno Jacinto, Lisbon",
+          "what": "Asking the reverse question: why physics so often helps with mathematics",
+          "url": "https://cfcul.ciencias.ulisboa.pt/projectos/investigacao-filosofica-de-aplicacoes-da-ciencia-em-matematica-phi-asm/"
+        },
+        {
+          "who": "Otávio Bueno and Steven French",
+          "what": "Developing the account of applied mathematics as mapping between structures",
+          "url": "https://academic.oup.com/book/1405"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "The unreasonable effectiveness of mathematics in the natural sciences",
+          "by": "Eugene Wigner, Communications in Pure and Applied Mathematics",
+          "year": 1960,
+          "url": "https://math.dartmouth.edu/~matc/MathDrama/reading/Wigner.html"
+        },
+        {
+          "title": "Geometry and experience",
+          "by": "Albert Einstein, text at MacTutor",
+          "year": 1921,
+          "url": "https://mathshistory.st-andrews.ac.uk/Extras/Einstein_geometry/"
+        },
+        {
+          "title": "The mathematical universe",
+          "by": "Max Tegmark, arXiv",
+          "year": 2007,
+          "url": "https://arxiv.org/abs/0704.0646"
+        },
+        {
+          "title": "Reasonably effective: I. Deconstructing a miracle",
+          "by": "Frank Wilczek, Physics Today",
+          "year": 2006,
+          "url": "https://physicstoday.aip.org/opinion/reasonably-effective-i-deconstructing-a-miracle"
+        },
+        {
+          "title": "Does natural law need elegant mathematics?",
+          "by": "Quanta Magazine",
+          "year": 2019,
+          "url": "https://www.quantamagazine.org/does-natural-law-need-elegant-mathematics-20191205/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "constants",
+          "why": "Mathematics gives the form of physical laws and leaves blanks for a couple of dozen measured numbers. If the constants of nature could one day be calculated, the world would look more mathematical still. If they are accidents, mathematics explains only part of it."
+        },
+        {
+          "to": "hard-problem",
+          "why": "Physics describes the world by structure and number, and does it superbly. Conscious experience is the one thing that seems to be left out of such a description. If that is so, the reach of mathematics has an edge, and it runs through our own heads."
+        },
+        {
+          "to": "three-dimensions",
+          "why": "Mathematics is as comfortable in nine dimensions as in three. Physical space, as far as anyone can tell, has three. If the world were nothing but mathematics, something would still have to pick that number out from all the others."
+        },
+        {
+          "to": "riemann",
+          "why": "The zeros of Riemann's zeta function are spaced much like the energy levels of heavy atomic nuclei. Nobody put physics into the primes. If a proof ever explains that match, it may also show why mathematics and matter keep meeting."
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ],
+  "answered": [
+    {
+      "id": "fermats-last-theorem",
+      "field": "maths",
+      "name": "Fermat's Last Theorem",
+      "question": "Can two whole-number cubes, or any two higher powers, add up to another?",
+      "asked": 1637,
+      "answered": 1995,
+      "how": "Around 1637 Pierre de Fermat wrote in the margin of a book that no such whole numbers exist and that he had a proof too long to fit. Andrew Wiles announced one in 1993. A gap was found. He repaired it with Richard Taylor, and the papers appeared in 1995, linking the claim to the theory of elliptic curves.",
+      "url": "https://ox.ac.uk/node/213777"
+    }
+  ]
+}

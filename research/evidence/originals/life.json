@@ -1,0 +1,1187 @@
+{
+ "questions": [
+  {
+   "id": "origin-of-life",
+   "field": "life",
+   "name": "Origin of Life",
+   "question": "How did chemistry first turn into something alive?",
+   "status": "open",
+   "asked": {
+    "year": 1871,
+    "approx": false,
+    "who": "Charles Darwin, in a letter to Joseph Hooker imagining a \"warm little pond\""
+   },
+   "scene": "In February 1871 Charles Darwin wrote to his friend Joseph Hooker and pictured life beginning in a \"warm little pond\", stocked with ammonia, phosphoric salts, light, heat and electricity. He saw the catch at once. A promising molecule that formed today would be eaten or absorbed by something already alive before it could get anywhere.",
+   "known": "The ingredients are easy to come by. Grains brought home from the asteroid Bennu held amino acids, all five of the letters used in DNA and RNA, and, announced in December 2025, the sugars ribose and glucose. Life also seems to have started fast. One genetic reconstruction puts the last shared ancestor of everything alive at about 4.2 billion years ago, only a few hundred million years after the planet formed. That ancestor was already a working cell with some 2,600 proteins.",
+   "unknown": "Nobody has gone from a flask of such molecules to something that copies itself, makes its own parts and evolves, without a chemist stepping in to purify, concentrate and change the conditions. In 2026 a team announced a cell built from parts that grows and divides, but it must be fed ready-made ribosomes and enzymes. The steps also seem to want different settings, some dry, some wet. Earth has kept almost no rock from the period that could show which came first.",
+   "ideas": [
+    {
+     "id": "rna-first",
+     "name": "RNA first",
+     "text": "RNA can store information and speed up reactions, so one molecule might have done both jobs. In 2026 a Cambridge team reported a 45-letter RNA able to copy itself and its complementary strand. It needs prepared building blocks and yields about 0.2 per cent in 72 days."
+    },
+    {
+     "id": "alkaline-vents",
+     "name": "Vents on the sea floor",
+     "text": "Alkaline vents push hydrogen-rich water through porous rock, giving ready-made compartments and a natural voltage like the one every living cell runs on. Critics answer that a flooded vent dilutes and breaks up long molecules faster than it can build them."
+    },
+    {
+     "id": "drying-ponds",
+     "name": "Pools that dry and refill",
+     "text": "Shallow pools on land concentrate molecules as they dry, which helps link them into chains, with sunlight for power. The recipes so far need many steps in a careful order, and how much dry land the early Earth offered is uncertain."
+    }
+   ],
+   "settle": "A sealed experiment, stocked with plausible early ingredients and left alone, that ends with something copying itself and evolving would prove one route possible. Proving Earth took that route would need a record in very old rocks or on another world.",
+   "next": {
+    "when": "2028",
+    "what": "NASA's Dragonfly is due to launch for Titan, to sample the carbon chemistry that comes before life.",
+    "url": "https://www.jhuapl.edu/destinations/missions/dragonfly"
+   },
+   "working": [
+    {
+     "who": "Philipp Holliger's group, MRC Laboratory of Molecular Biology, Cambridge",
+     "what": "Evolving RNA molecules that can copy RNA, including themselves.",
+     "url": "https://mrclmb.ac.uk/?p=14716"
+    },
+    {
+     "who": "Matthew Powner's group, University College London",
+     "what": "Joining amino acids to RNA in plain water, a first step towards proteins.",
+     "url": "https://www.ucl.ac.uk/news/2025/aug/new-step-towards-solving-how-proteins-formed-lifes-origin"
+    },
+    {
+     "who": "Szostak Lab, University of Chicago",
+     "what": "Building simple protocells whose membranes grow, divide and carry RNA.",
+     "url": "https://voices.uchicago.edu/szostaklab/publications/"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "A small polymerase ribozyme that can synthesize itself and its complementary strand",
+     "by": "Gianni and colleagues, Science",
+     "year": 2026,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618777/"
+    },
+    {
+     "title": "The nature of the last universal common ancestor and its impact on the early Earth system",
+     "by": "Moody and colleagues, Nature Ecology & Evolution",
+     "year": 2024,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383801/"
+    },
+    {
+     "title": "Sugars, 'Gum,' Stardust Found in NASA's Asteroid Bennu Samples",
+     "by": "NASA",
+     "year": 2025,
+     "url": "https://www.nasa.gov/missions/osiris-rex/sugars-gum-stardust-found-in-nasas-asteroid-bennu-samples/"
+    },
+    {
+     "title": "For the First Time, a Cell Built From Scratch Grows and Divides",
+     "by": "Quanta Magazine",
+     "year": 2026,
+     "url": "https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/"
+    },
+    {
+     "title": "Charles Darwin and the Origin of Life",
+     "by": "Peretó, Bada and Lazcano, Origins of Life and Evolution of Biospheres",
+     "year": 2009,
+     "url": "https://link.springer.com/article/10.1007/s11084-009-9172-7"
+    }
+   ],
+   "doors": [
+    {
+     "to": "are-we-alone",
+     "why": "If life got going on Earth almost as soon as the planet cooled, it may start easily, and other worlds should have it too. If the start was a freak, we could be the only ones, however many planets the telescopes count."
+    },
+    {
+     "to": "deep-biosphere",
+     "why": "Some microbes far beneath the seabed live on hydrogen made where water meets rock, with no help from sunlight. If life began in vents on the same fuel, those buried cells are still running something close to the first engine."
+    },
+    {
+     "to": "earths-water",
+     "why": "Every recipe for a first cell needs water, and the pond recipes need dry land as well. When Earth's oceans arrived, and how much they covered, decides which of those birthplaces was on offer."
+    },
+    {
+     "to": "moon-origin",
+     "why": "The collision thought to have made the Moon would have melted Earth's surface and wiped out any chemistry already under way. Fixing the Moon's age therefore fixes the earliest moment at which life could have started for good."
+    },
+    {
+     "to": "complex-cells",
+     "why": "Simple cells turned up early; complex ones seem to have arisen once, much later. If the first cell was the easy step and the complex cell the hard one, the universe could be full of microbes and short of everything else."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "are-we-alone",
+   "field": "life",
+   "name": "The Great Silence",
+   "question": "Is there life anywhere other than Earth?",
+   "status": "open",
+   "asked": {
+    "year": -300,
+    "approx": true,
+    "who": "Epicurus, arguing in a letter that other worlds must hold animals and plants"
+   },
+   "scene": "In July 2024 a rover the size of a car was driving up a dry river channel on Mars when its cameras picked out a reddish rock covered in pale spots with dark rims. The team called them leopard spots and named the rock Cheyava Falls. On Earth, marks like these are often linked to microbes.",
+   "known": "The rims of the spots hold two minerals, vivianite and greigite, that microbes on Earth can leave behind as they feed on organic matter. Writing in Nature in September 2025, the rover team called the rock a potential biosignature and no more, because chemistry without life might also do it. Further out, astronomers have confirmed more than 6,000 planets around other stars, and Saturn's moon Enceladus sprays grains of its hidden ocean, organic molecules included, into space. None of these places has yet shown us anything alive.",
+   "unknown": "We have one example of life, so nobody can say whether it is common or a fluke. The candidate signs keep proving slippery. In April 2025 a Cambridge team reported signs of dimethyl sulphide, a gas made by sea plankton on Earth, on the planet K2-18b. Groups who reworked the same telescope data found the evidence insufficient. The Martian sample that a laboratory could test is sealed in a tube on Mars, and in January 2026 the US Congress dropped the mission meant to fetch it.",
+   "ideas": [
+    {
+     "id": "microbes-common",
+     "name": "Microbes are common",
+     "text": "Planets are plentiful, and the ingredients of life turn up on asteroids and icy moons, so simple life may start readily wherever there is water. The trouble is that not one example has been confirmed beyond Earth."
+    },
+    {
+     "id": "rare-life",
+     "name": "Life or minds are rare",
+     "text": "Animals took most of Earth's history to appear and depended on steps, such as the complex cell, that seem to have happened once. A single planet cannot tell us whether that means long odds or just a slow start here."
+    },
+    {
+     "id": "quiet-neighbours",
+     "name": "Out there, and quiet",
+     "text": "Others may be far away, short-lived, or signalling in ways we do not check, and searches have sampled only a sliver of the sky. The idea is hard to test, because silence fits it perfectly."
+    }
+   ],
+   "settle": "One organism, or a cluster of chemical and fossil signs that no lifeless process can copy, from Mars, an ocean moon or another star's planet, would settle it as yes. No number of empty searches can settle it as no.",
+   "next": {
+    "when": "2028",
+    "what": "Europe's Rosalind Franklin rover is due to launch, with a drill that reaches two metres under the Martian surface.",
+    "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/ExoMars_Rosalind_Franklin_rover_will_have_a_European_landing_platform"
+   },
+   "working": [
+    {
+     "who": "Perseverance rover team, NASA Jet Propulsion Laboratory",
+     "what": "Studying and coring rocks in and around Jezero Crater on Mars.",
+     "url": "https://www.jpl.nasa.gov/news/nasa-says-mars-rover-discovered-potential-biosignature-last-year/"
+    },
+    {
+     "who": "Berkeley SETI Research Center",
+     "what": "Searching radio and optical data for signals that nature does not make.",
+     "url": "https://seti.berkeley.edu/"
+    }
+   ],
+   "help": [
+    {
+     "what": "Planet Hunters TESS: look through the brightness records of stars for the dips that planets make, in a web browser.",
+     "url": "https://science.nasa.gov/citizen-science/planet-hunters-tess"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Redox-driven mineral and organic associations in Jezero Crater, Mars",
+     "by": "Hurowitz and colleagues, Nature",
+     "year": 2025,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12422973"
+    },
+    {
+     "title": "Insufficient evidence for DMS and DMDS in the atmosphere of K2-18 b",
+     "by": "Luque and colleagues, Astronomy & Astrophysics",
+     "year": 2025,
+     "url": "https://www.aanda.org/10.1051/0004-6361/202555580"
+    },
+    {
+     "title": "NASA's Mars Sample Return is dead, leaving China to retrieve signs of life from the Red Planet",
+     "by": "Live Science",
+     "year": 2026,
+     "url": "https://www.livescience.com/space/mars/nasas-mars-sample-return-is-dead-leaving-china-to-retrieve-signs-of-life-from-the-red-planet"
+    },
+    {
+     "title": "NASA's Tally of Planets Outside Our Solar System Reaches 6,000",
+     "by": "NASA Jet Propulsion Laboratory",
+     "year": 2025,
+     "url": "https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/"
+    },
+    {
+     "title": "Cassini proves complex chemistry in Enceladus ocean",
+     "by": "European Space Agency",
+     "year": 2025,
+     "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini_proves_complex_chemistry_in_Enceladus_ocean"
+    }
+   ],
+   "doors": [
+    {
+     "to": "origin-of-life",
+     "why": "A second, separate origin of life, even a dead microbe on Mars, would show that the step from chemistry to biology is easy. Until then, every estimate of company in the galaxy rests on a start that nobody can yet explain."
+    },
+    {
+     "to": "plate-tectonics",
+     "why": "Moving plates bury carbon and release it again, which helps keep Earth's climate steady enough for oceans. If plate tectonics proves rare on rocky planets, worlds that stay fit for life over billions of years may be rare too."
+    },
+    {
+     "to": "deep-sea-life",
+     "why": "Whole animal communities in Earth's trenches feed on chemicals from the sea floor instead of sunlight. That is one reason the dark oceans inside Europa and Enceladus count as places to look, and our own abyss is where we learn what to look for."
+    },
+    {
+     "to": "whale-song",
+     "why": "No one has yet decoded a message from another species on Earth, with the sender in plain view. Working out what sperm whale clicks carry would be the best rehearsal available for a signal from a mind with which we share no history."
+    },
+    {
+     "to": "complex-cells",
+     "why": "Microbes ruled Earth alone for well over a billion years before complex cells appeared. If that merger was a stroke of luck, the galaxy may be alive almost everywhere and still have nobody in it to answer a signal."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "complex-cells",
+   "field": "life",
+   "name": "Complex Cells",
+   "question": "How did simple microbes merge into cells like ours?",
+   "status": "open",
+   "asked": {
+    "year": 1905,
+    "approx": true,
+    "who": "Konstantin Mereschkowsky, arguing that the green parts of plant cells were once microbes"
+   },
+   "scene": "For twelve years a team in Japan nursed a scoop of mud from the sea floor off their coast, trying to grow one microbe in it. Its cells take two to three weeks to divide. When Hiroyuki Imachi and his colleagues finally saw it clearly, it had long, branching arms.",
+   "known": "That microbe is an Asgard archaeon, one of the closest known living relatives of every plant, animal and fungus. Our cells are partnerships: an Asgard-like cell took in a bacterium, and its descendants are the mitochondria that power us. The deal seems to have worked only once, because all complex life shares one ancestor. A Bristol-led study in December 2025 dated the first moves, an inner skeleton and the beginnings of a nucleus, to almost 2.9 billion years ago, long before the air held much oxygen.",
+   "unknown": "The order of events is in dispute. Either the host grew complex and then took in its partner, or the partner's arrival made complexity possible. In October 2026 Imachi's team reported growing two of our nearest known microbial relatives. Both were simple inside, with no nucleus or compartments, and both sent out long arms that gripped other microbes. No halfway cell has been found alive, and it is unclear why bacteria and archaea, in their vast numbers, never repeated the trick.",
+   "ideas": [
+    {
+     "id": "power-first",
+     "name": "Power came first",
+     "text": "Nick Lane and William Martin argue that only a cell with its own internal power stations could afford a big genome, so the merger came before everything else. Michael Lynch and Georgi Marinov worked out the energy costs and found the advantage far smaller than claimed."
+    },
+    {
+     "id": "complexity-first",
+     "name": "Complexity came first",
+     "text": "Asgard archaea carry genes for a cell skeleton, and the Bristol dates put a proto-nucleus well before mitochondria. Dates read from genes lean on assumptions about how fast genes change, and the newly grown relatives show no inner compartments at all."
+    },
+    {
+     "id": "embrace",
+     "name": "A slow embrace",
+     "text": "The cultured Asgards live by swapping food with the microbes they hold on to. Long contact could have drawn a bacterium inside, perhaps as protection against oxygen. It fits the living cells, but nobody has seen one of them swallow a partner."
+    }
+   ],
+   "settle": "Growing more Asgard archaea, above all any found with bacteria living inside them, would show which features came before the merger. Fossil cells more than two billion years old with their insides preserved would fix the order directly.",
+   "next": null,
+   "working": [
+    {
+     "who": "Hiroyuki Imachi, Masaru Nobu and colleagues, JAMSTEC, Japan",
+     "what": "Growing Asgard archaea in the laboratory and watching how they live with partners.",
+     "url": "https://www.jamstec.go.jp/e/about/press_release/20261029/"
+    },
+    {
+     "who": "Brett Baker's group, University of Texas at Austin",
+     "what": "Reading Asgard genomes from sediments to learn which of them could use oxygen.",
+     "url": "https://cns.utexas.edu/news/research/break-longstanding-mystery-about-origin-complex-life"
+    },
+    {
+     "who": "Palaeobiology groups, University of Bristol",
+     "what": "Dating the steps towards complex cells from duplicated genes.",
+     "url": "https://www.bristol.ac.uk/news/2025/december/complex-life-developed-earlier-than-previously-thought-new-study-reveals.html"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "Eukaryotes' closest relatives are internally simple syntrophic peptidotrophic archaea",
+     "by": "Imachi, Nobu and colleagues, Nature",
+     "year": 2026,
+     "url": "https://www.nature.com/articles/s41586-026-11170-7"
+    },
+    {
+     "title": "Isolation of an archaeon at the prokaryote–eukaryote interface",
+     "by": "Imachi, Nobu and colleagues, Nature",
+     "year": 2020,
+     "url": "https://www.nature.com/articles/s41586-019-1916-6"
+    },
+    {
+     "title": "Complex life developed earlier than previously thought, new study reveals",
+     "by": "University of Bristol",
+     "year": 2025,
+     "url": "https://www.bristol.ac.uk/news/2025/december/complex-life-developed-earlier-than-previously-thought-new-study-reveals.html"
+    },
+    {
+     "title": "Microbiologists took 12 years to grow a microbe tied to complex life's origins",
+     "by": "Science News",
+     "year": 2020,
+     "url": "https://www.sciencenews.org/article/microbiologists-grow-microbe-tied-complex-life-origins"
+    },
+    {
+     "title": "Symbiosis in eukaryotic evolution",
+     "by": "López-García, Eme and Moreira, Journal of Theoretical Biology",
+     "year": 2017,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638015"
+    }
+   ],
+   "doors": [
+    {
+     "to": "are-we-alone",
+     "why": "Every animal, plant and mushroom seems to descend from a single merger of two microbes. If that was a fluke that took Earth over a billion years to hit, then most living planets may hold nothing larger than slime."
+    },
+    {
+     "to": "deep-biosphere",
+     "why": "The nearest living relatives of complex cells were first noticed in mud from beneath the sea floor. The more of that buried world is sampled, the better the odds of meeting a cousin that still shows how the merger began."
+    },
+    {
+     "to": "sex",
+     "why": "Every major branch of complex life inherited the machinery for sex, so it goes back to their common ancestor. If sex began as a way to repair two genomes newly forced to share a cell, the two origins are one story."
+    },
+    {
+     "to": "ageing",
+     "why": "The merger left our cells with mitochondria, power stations that carry their own small, easily damaged set of genes. If that damage helps to age us, then growing old is partly the price of the deal that made animals possible."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cambrian-explosion",
+   "field": "life",
+   "name": "Cambrian Explosion",
+   "question": "Why did so many kinds of animal appear so suddenly?",
+   "status": "open",
+   "asked": {
+    "year": 1859,
+    "approx": false,
+    "who": "Charles Darwin, who listed the sudden fossils as a serious case against his own theory"
+   },
+   "scene": "In Yunnan, south-west China, a team split open thin-layered rock more than 539 million years old and kept finding animals that were not supposed to be there. Among more than 700 fossils were worm-like animals with elaborate mouthparts and early relatives of starfish. They published in Science in April 2026.",
+   "known": "Most of the main branches of the animal family tree first show up as fossils within a few tens of millions of years, around the start of the Cambrian period 539 million years ago. Before that come soft, quilted forms that are hard to place. After it come eyes, jaws, jointed legs and shells. A quarry in Hunan, described in Nature in January 2026, gave up 153 kinds of animal from soon after an extinction 513 million years ago, more than half of them new to science.",
+   "unknown": "The argument is over how sudden it really was, and what set it off. Genetic clocks suggest the main branches split long before the fossils show them. Either the first animals were small, soft and seldom preserved, or the clocks run wrong. The Yunnan fossils favour an earlier start. Triggers are just as contested: oxygen rose, but by how much and when is disputed, and one change in the sea does not explain why so many body plans came at once and so few since.",
+   "ideas": [
+    {
+     "id": "oxygen",
+     "name": "A breath of oxygen",
+     "text": "Large, active animals need oxygen, and chemical traces in rocks suggest it was rising. A 2024 study found only a small rise, with the deep sea catching up some 140 million years later, so oxygen may have opened the door without pushing anyone through."
+    },
+    {
+     "id": "arms-race",
+     "name": "Hunters and hunted",
+     "text": "Once some animals could see and chase others, armour, speed and burrowing all began to pay, and each defence invited a new attack. It explains shells and eyes well. It does not say why hunting began when it did."
+    },
+    {
+     "id": "long-fuse",
+     "name": "A long, hidden fuse",
+     "text": "The genes that lay out animal bodies are shared by flies and people, so they are older than both. Animals may have been diversifying quietly for tens of millions of years. The weakness is how few convincing early fossils there are."
+    }
+   ],
+   "settle": "More sites like the ones in Yunnan, dated exactly and spread through the 40 million years before the Cambrian, would show whether the branches appear in a rush or a trickle. Matching oxygen records from the same layers would test the trigger.",
+   "next": null,
+   "working": [
+    {
+     "who": "Yunnan University and the University of Oxford",
+     "what": "Describing the Jiangchuan fossils, from just before the Cambrian began.",
+     "url": "https://www.ox.ac.uk/news/2026-04-03-spectacular-fossil-treasure-trove-pushes-back-origins-complex-animals"
+    },
+    {
+     "who": "Nanjing Institute of Geology and Palaeontology, Chinese Academy of Sciences",
+     "what": "Working through more than 50,000 specimens from the Huayuan quarry in Hunan.",
+     "url": "https://english.nigpas.cas.cn/new/hs/rp/202601/t20260128_1147565.html"
+    },
+    {
+     "who": "Royal Ontario Museum, Toronto",
+     "what": "Excavating and describing Burgess Shale animals in the Canadian Rockies.",
+     "url": "https://www.rom.on.ca/magazine/seabed-summit"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "The dawn of the Phanerozoic: a transitional fauna from the late Ediacaran of southwest China",
+     "by": "Li, Dunn, Parry and colleagues, Science",
+     "year": 2026,
+     "url": "https://ora.ox.ac.uk/objects/uuid:3706ed13-df2c-4f6b-a679-1ab88c4ff581"
+    },
+    {
+     "title": "Spectacular fossil treasure trove pushes back origins of complex animals",
+     "by": "University of Oxford",
+     "year": 2026,
+     "url": "https://www.ox.ac.uk/news/2026-04-03-spectacular-fossil-treasure-trove-pushes-back-origins-complex-animals"
+    },
+    {
+     "title": "Huayuan Biota Decodes Earth's First Phanerozoic Mass Extinction",
+     "by": "Nanjing Institute of Geology and Palaeontology",
+     "year": 2026,
+     "url": "https://english.nigpas.cas.cn/new/hs/rp/202601/t20260128_1147565.html"
+    },
+    {
+     "title": "The Cambrian explosion's spark",
+     "by": "Stanford University",
+     "year": 2024,
+     "url": "https://news.stanford.edu/stories/2024/07/revisiting-the-cambrian-explosion-s-spark"
+    },
+    {
+     "title": "A Treasure Trove of Cambrian Fossils Rewrites the Story of Early Life",
+     "by": "Quanta Magazine",
+     "year": 2026,
+     "url": "https://www.quantamagazine.org/a-treasure-trove-of-cambrian-fossils-rewrites-the-story-of-early-life-20260501/"
+    }
+   ],
+   "doors": [
+    {
+     "to": "great-unconformity",
+     "why": "Over much of the world, a huge slice of rock is missing just beneath the Cambrian. If the erosion that removed it also washed minerals into the sea, it may have supplied shells and skeletons, and it may have destroyed older fossils too."
+    },
+    {
+     "to": "body-shape",
+     "why": "Most basic animal layouts appeared in one burst and almost none have been added since. Learning how cells build a body today would show whether those early designs became locked in, or whether evolution simply stopped needing new ones."
+    },
+    {
+     "to": "animal-minds",
+     "why": "Eyes, brains and hunting all enter the fossil record around the Cambrian. If experience needs a nervous system that turns senses into choices, this burst may also mark the first time anything on Earth felt like something."
+    },
+    {
+     "to": "complex-cells",
+     "why": "Complex cells existed for a billion years or more before animals filled the sea. Whatever held them back, whether oxygen, genes or chance, is the missing middle between the first merged cell and the Cambrian crowd."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "sex",
+   "field": "life",
+   "name": "The Cost of Sex",
+   "question": "Why do most animals and plants bother with sex?",
+   "status": "open",
+   "asked": {
+    "year": 1862,
+    "approx": false,
+    "who": "Charles Darwin, in a paper on primroses, calling the subject \"hidden in darkness\""
+   },
+   "scene": "The Amazon molly is a small fish of Texan and Mexican rivers, and every one is female. She mates with males of related species, but only to set her eggs growing, and the father's genes are thrown away. Her daughters are copies of her. The line has lasted about 100,000 years.",
+   "known": "On paper she should win. Half of a sexual population is male and bears no young, so a clone starts with roughly twice the growth rate. In New Zealand mud snails, where sexual and clonal females live side by side, an Indiana team measured the cost in 2017 and found it was at least twofold. Yet nearly all animals and plants have sex, at least now and then. The molly, it turned out in 2026, keeps its genes healthy partly by copying good stretches of DNA over damaged ones.",
+   "unknown": "Something must repay that twofold loss, and quickly, or clones would take over within a few dozen generations. The textbook answer, that sex creates variety, is not enough by itself: shuffling breaks up winning hands as readily as it deals them. Each proposed benefit works in some species under some conditions. None has been shown to cover the whole bill, and tiny bdelloid rotifers seem to have managed without males for tens of millions of years.",
+   "ideas": [
+    {
+     "id": "red-queen",
+     "name": "Outrunning parasites",
+     "text": "Parasites adapt to the commonest type of host, so rare new combinations escape. In the New Zealand snails, sex is commonest where parasites are. Models suggest infection must be severe to pay the full cost, and many species are not hit that hard."
+    },
+    {
+     "id": "clearing-mutations",
+     "name": "Clearing out bad genes",
+     "text": "Clones collect harmful mutations with no way to separate them from good genes; sex can shed them in batches. The molly's trick of copying over damage shows that some clones have another way out."
+    },
+    {
+     "id": "faster-adaptation",
+     "name": "Keeping the good, losing the bad",
+     "text": "Sex lets a helpful mutation escape the poor genes it arose among, and yeast grown in the laboratory adapts faster with it. That pays off over many generations, while the cost falls due in every single one."
+    }
+   ],
+   "settle": "Long trials in nature, with sexual and clonal lines of one species competing while parasites, mutation and climate are varied one at a time, would show what pays the bill. There may turn out to be no single answer for all species.",
+   "next": null,
+   "working": [
+    {
+     "who": "Wesley Warren's group, University of Missouri, and partners",
+     "what": "Reading the Amazon molly's genome to see how a clone avoids decay.",
+     "url": "https://showme.missouri.edu/2026/mizzou-team-discovers-what-makes-all-female-fish-species-a-scientific-miracle"
+    },
+    {
+     "who": "Bdelloid rotifer researchers, Universities of Stirling and Oxford",
+     "what": "Testing whether bdelloid rotifers truly live without sex, and how.",
+     "url": "https://www.biology.ox.ac.uk/node/4049571"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "Gene conversion empowers natural selection in a clonal fish species",
+     "by": "Ricemeyer, Warren and colleagues, Nature",
+     "year": 2026,
+     "url": "https://www.nature.com/articles/s41586-026-10180-9"
+    },
+    {
+     "title": "The two-fold cost of sex",
+     "by": "Indiana University Department of Biology",
+     "year": 2017,
+     "url": "https://biology.indiana.edu/news-events/news/2017/gibson-two-fold-cost-of-sex.html"
+    },
+    {
+     "title": "On the two forms, or dimorphic condition, in the species of Primula",
+     "by": "Charles Darwin, Journal of the Linnean Society",
+     "year": 1862,
+     "url": "https://darwin-online.org.uk/converted/published/1862_primula_F1717.html"
+    },
+    {
+     "title": "Recombination in bdelloid rotifer genomes: asexuality, transfer and stress",
+     "by": "Wilson and colleagues, Trends in Genetics",
+     "year": 2024,
+     "url": "https://www.biology.ox.ac.uk/node/4049571"
+    },
+    {
+     "title": "This fish has cloned itself for 100,000 years. Scientists just figured out how.",
+     "by": "National Geographic",
+     "year": 2026,
+     "url": "https://www.nationalgeographic.com/animals/article/this-fish-has-been-able-to-clone-itself-for-100000-years"
+    }
+   ],
+   "doors": [
+    {
+     "to": "ageing",
+     "why": "Animals that reproduce by sex set aside egg and sperm cells that can carry on for ever, and a body that need only last long enough. If that split is what allows bodies to wear out, sex and ageing came as one bargain."
+    },
+    {
+     "to": "eels",
+     "why": "European eels cross an ocean to mate once and die, and all of them appear to belong to one breeding stock. Few animals pay more for sex, so watching them do it would show what such thorough mixing buys."
+    },
+    {
+     "to": "complex-cells",
+     "why": "The machinery for sex is shared by every major branch of complex life, so their last common ancestor already had it. Finding out how complex cells formed may show whether sex started as a repair job for a newly merged genome."
+    },
+    {
+     "to": "cambrian-explosion",
+     "why": "Sexual shuffling lets useful changes from different parents meet in one body. If that speeds up evolution as much as some models say, the Cambrian rush of new animals could not have happened among clones."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "ageing",
+   "field": "life",
+   "name": "Ageing",
+   "question": "Why do our bodies wear out when some animals barely do?",
+   "status": "open",
+   "asked": {
+    "year": -350,
+    "approx": true,
+    "who": "Aristotle, asking why some animals live long and others die soon"
+   },
+   "scene": "In 2016 researchers dated 28 Greenland sharks from carbon locked inside their eyes before birth. The largest, a female five metres long, came out at about 392 years old, give or take 120. She may well have been swimming in Arctic waters when Isaac Newton was a baby.",
+   "known": "The pace of ageing varies enormously between species. A mouse is old at three; naked mole-rats, which are about the same size, can live past 30, and a study with more than 3,000 records found that their risk of death did not rise with age as ours does. The pace can also be changed. Altering single genes lengthens the lives of worms, and the drug rapamycin does it in mice. In June 2026 the first patient was dosed with a gene therapy meant to return old eye cells to a younger state.",
+   "unknown": "Researchers do not agree on what ageing is. A survey of 103 specialists, published in 2024, found no shared view of what it is, what causes it or when it begins. Saying that things break explains little, because living bodies repair themselves all the time, and a shark's does so for centuries. It is unclear whether the many changes in old tissue spring from one process or a dozen, and which of them are causes and which only results.",
+   "ideas": [
+    {
+     "id": "selection-fades",
+     "name": "Evolution stops caring",
+     "text": "Peter Medawar pointed out that most wild animals die young of other causes, so genes that harm the old are hardly weeded out. It explains why ageing exists. It does not say which genes or which damage matter, or how to slow them."
+    },
+    {
+     "id": "damage-builds",
+     "name": "Damage piles up",
+     "text": "DNA breaks, proteins clump and worn-out cells linger, all more with age. Clearing some of it helps mice. Yet long-lived species face the same wear and cope, so the real question is what sets the budget for repair."
+    },
+    {
+     "id": "lost-instructions",
+     "name": "Cells lose their place",
+     "text": "Chemical tags tell each cell which genes to use, and they blur with age. Resetting them has restored sight in mice, which hints that the original pattern survives. The risk is cancer, and whether a whole animal can be reset is unproven."
+    }
+   ],
+   "settle": "A treatment that delayed every sign of ageing together, in animals that live as long as we do, would point to one underlying cause. If each organ needs its own fix, ageing is many separate failures sharing a name.",
+   "next": {
+    "when": "2030",
+    "what": "XPRIZE Healthspan is due to award its prize for giving older people back at least ten years of lost function.",
+    "url": "https://www.xprize.org/news/20-healthspan-finalist-teams-advance-in-the-race-to-extend-healthy-aging"
+   },
+   "working": [
+    {
+     "who": "Life Biosciences, Boston",
+     "what": "Testing in people whether old optic nerve cells can be partly reset.",
+     "url": "https://www.globenewswire.com/news-release/2026/06/09/3308634/0/en/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies.html"
+    },
+    {
+     "who": "Dog Aging Project, United States",
+     "what": "Following pet dogs through life and testing rapamycin in middle-aged ones.",
+     "url": "https://dogagingproject.org/"
+    }
+   ],
+   "help": [
+    {
+     "what": "Dog Aging Project: owners in the United States can put their dog forward and report on its health each year.",
+     "url": "https://dogagingproject.org/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eye lens radiocarbon reveals centuries of longevity in the Greenland shark",
+     "by": "Nielsen and colleagues, Science",
+     "year": 2016,
+     "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+    },
+    {
+     "title": "Naked mole-rat mortality rates defy Gompertzian laws by not increasing with age",
+     "by": "Ruby, Smith and Buffenstein, eLife",
+     "year": 2018,
+     "url": "https://elifesciences.org/articles/31157"
+    },
+    {
+     "title": "Disagreement on foundational principles of biological aging (news release)",
+     "by": "Gladyshev and colleagues, PNAS Nexus, via EurekAlert",
+     "year": 2024,
+     "url": "https://www.eurekalert.org/news-releases/1066600"
+    },
+    {
+     "title": "ER-100 enters optic neuropathy trial",
+     "by": "The Ophthalmologist",
+     "year": 2026,
+     "url": "https://theophthalmologist.com/issues/2026/articles/july/er-100-enters-optic-neuropathy-trial/"
+    },
+    {
+     "title": "The Evolution of Aging",
+     "by": "Nature Education, Scitable",
+     "year": 2011,
+     "url": "https://www.nature.com/scitable/knowledge/library/the-evolution-of-aging-23651151"
+    }
+   ],
+   "doors": [
+    {
+     "to": "arrow-of-time",
+     "why": "The arrow of time says disorder tends to grow, which makes damage easier than repair. Living things push back by burning energy, and some scarcely age, so the arrow makes ageing possible while leaving open why ours runs at the speed it does."
+    },
+    {
+     "to": "deep-biosphere",
+     "why": "Microbes sealed in seabed mud for 101.5 million years woke and divided when they were fed. If a cell can stay in working order that long on almost nothing, wearing out looks like a habit of bodies, and one that chemistry does not strictly demand."
+    },
+    {
+     "to": "sex",
+     "why": "Once animals kept a separate line of egg and sperm cells, the rest of the body only had to last until the next generation was launched. Explaining why sex took over may therefore explain why bodies were allowed to wear out."
+    },
+    {
+     "to": "body-shape",
+     "why": "Some flatworms regrow any missing part and seem hardly to age. If their cells keep a plan of the whole body to return to, then ageing in us may partly be that plan going out of focus."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "animal-navigation",
+   "field": "life",
+   "name": "The Animal Compass",
+   "question": "How do animals feel the Earth's magnetic field?",
+   "status": "open",
+   "asked": {
+    "year": 1859,
+    "approx": false,
+    "who": "Alexander von Middendorff, proposing that migrating birds steer by the magnetic pole"
+   },
+   "scene": "On 13 October 2022 a five-month-old bar-tailed godwit left Alaska with a satellite tag on its back. It had never made the journey before. Eleven days later it came down in Tasmania, having flown 13,560 kilometres over open ocean without once landing to eat, drink or rest.",
+   "known": "Birds, sea turtles, salmon and eels all react to the Earth's magnetic field, faint as it is, at about 50 millionths of a tesla. Turn the field around a caged robin with electric coils and the bird changes the way it wants to fly. Young loggerhead turtles, in work published in 2025, learned the magnetic signature of a place where they had been fed, and danced when they felt it again. Radio waves upset the turtles' compass but left that map sense alone, which suggests one animal can carry two magnetic senses.",
+   "unknown": "Nobody has agreed on the sensor. A magnetic field passes straight through flesh, so the detector could be tiny and could be anywhere in the body. Promising candidates have fallen before: iron-rich cells in pigeon beaks, once hailed as the answer, were shown in 2012 to be ordinary immune cells. Since 2025 there have been two new claims for pigeons alone, one in the inner ear and one in the liver, while the leading idea for robins is in the eye.",
+   "ideas": [
+    {
+     "id": "quantum-eye",
+     "name": "A quantum compass in the eye",
+     "text": "Light striking the protein cryptochrome makes paired electrons whose spins respond to weak fields. In 2021 the robin version proved sensitive in the laboratory. It has never been shown guiding a bird, and a 2023 study of tens of thousands of flies found no effect."
+    },
+    {
+     "id": "inner-ear",
+     "name": "Currents in the inner ear",
+     "text": "Turning the head in a magnetic field should induce tiny voltages in the fluid of the balance canals. In 2025 pigeons' brains responded to fields, in the dark, along the pathway from the inner ear. Whether songbirds, whose compass needs light, do the same is untested."
+    },
+    {
+     "id": "iron-cells",
+     "name": "Iron in the body",
+     "text": "In May 2026 a Bonn-led team reported that pigeons stripped of iron-loaded liver cells got lost under cloud yet flew straight home in sunshine. Critics say the drug may have upset the birds, and no nerve signal from the cells has been shown."
+    }
+   ],
+   "settle": "Find the cells that respond, silence only those in a wild bird on migration, and see whether it goes astray under cloud. For the quantum idea, alter cryptochrome 4 in robins and run the same test. Independent laboratories would need to repeat it.",
+   "next": null,
+   "working": [
+    {
+     "who": "Universities of Oldenburg and Oxford",
+     "what": "Testing whether robin cryptochrome works as a light-driven magnetic sensor.",
+     "url": "https://uol.de/en/news/article/how-evolution-has-optimised-the-magnetic-sensor-in-birds"
+    },
+    {
+     "who": "Lohmann Lab, University of North Carolina at Chapel Hill",
+     "what": "Teaching young sea turtles magnetic addresses to separate map from compass.",
+     "url": "https://www.unc.edu/posts/2025/02/12/dancing-turtles-unlock-scientific-discovery/"
+    },
+    {
+     "who": "University of Bonn and Max Planck Institute of Animal Behavior",
+     "what": "Following up iron-loaded liver cells in homing pigeons.",
+     "url": "https://phys.org/news/2026-05-pigeons-magnetic-sensors-livers.html"
+    }
+   ],
+   "help": [
+    {
+     "what": "Log the birds you see in eBird; pooled sightings are how scientists map when and where migrants travel.",
+     "url": "https://www.birds.cornell.edu/home/citizen-science-be-part-of-something-bigger"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+     "by": "Xu and colleagues, Nature",
+     "year": 2021,
+     "url": "https://ora.ox.ac.uk/objects/uuid:c1bedca7-c96d-414a-94a2-c9a14aab18fa"
+    },
+    {
+     "title": "Finally, a new route for the magnetic-sense field",
+     "by": "The Transmitter",
+     "year": 2026,
+     "url": "https://www.thetransmitter.org/sensory-systems/finally-a-new-route-for-the-magnetic-sense-field/"
+    },
+    {
+     "title": "No evidence for magnetic field effects on the behaviour of Drosophila",
+     "by": "Bassetto and colleagues, Nature",
+     "year": 2023,
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10432270/"
+    },
+    {
+     "title": "A new study says homing pigeon livers act like compasses. Other experts aren't so sure",
+     "by": "Scientific American",
+     "year": 2026,
+     "url": "https://www.scientificamerican.com/article/a-new-study-says-homing-pigeon-livers-act-like-compasses-other-experts-arent-so-sure/"
+    },
+    {
+     "title": "Juvenile Bar-tailed Godwit \"B6\" Sets World Record",
+     "by": "US Geological Survey",
+     "year": 2022,
+     "url": "https://usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record"
+    }
+   ],
+   "doors": [
+    {
+     "to": "entanglement",
+     "why": "In the cryptochrome idea, light creates two electrons whose spins start out entangled, and their fate gives a robin its heading. If it is right, entanglement lasts in warm, wet tissue, though physicists dispute whether the bird needs it or merely has it."
+    },
+    {
+     "to": "eels",
+     "why": "Young eels placed in artificial magnetic fields swim in the directions that would carry them along the Gulf Stream. If adults read the same signals, the eel's hidden breeding ground could be a magnetic address, and tracking it would show how such a map works."
+    },
+    {
+     "to": "inner-core",
+     "why": "The field that birds and turtles steer by is made by molten iron moving around the solid inner core. That field drifts and has flipped many times, so any animal compass must have been built to cope with whatever the core does next."
+    },
+    {
+     "to": "animal-minds",
+     "why": "A magnetic sense has no counterpart in human experience. Finding where a robin's compass enters its brain would be a clean test of whether we can ever say what another animal perceives, as opposed to what it does."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "body-shape",
+   "field": "life",
+   "name": "The Body Plan",
+   "question": "How do cells know what shape of body to build?",
+   "status": "open",
+   "asked": {
+    "year": 1891,
+    "approx": false,
+    "who": "Hans Driesch, who split a sea urchin embryo and got two whole larvae"
+   },
+   "scene": "In the spring of 1891 Hans Driesch put two-celled sea urchin embryos in a small glass tube of sea water and shook it hard for five minutes. A few split into single cells. He expected half-animals. The next day he had whole larvae, properly formed and smaller than usual. Each cell had made everything.",
+   "known": "Part of the toolkit is known. Signals spread through an embryo, and cells read their strength as a position. In 1952 Alan Turing showed on paper that two interacting chemicals could make stripes unaided, and in 2014 the spacing of a mouse's toes was found to work much that way. The precision is startling. Your arms grow for some 16 years with no known signal passing between them, and end up matched in length to about 0.2 per cent.",
+   "unknown": "Nobody can read a genome and predict the body it will build. Genes list the parts; no gene has been found that states how long a nose is or when a liver should stop growing. Cut off a salamander's leg and a new one grows to the right size and quits, so the tissue must be measuring itself against something. Where that target is kept, and how cells gauge a shape thousands of times bigger than themselves, is the open part.",
+   "ideas": [
+    {
+     "id": "chemical-maps",
+     "name": "Chemical maps",
+     "text": "Lewis Wolpert proposed that cells read their place from the strength of a signal, like the bands of a flag. Such gradients have been found in flies and vertebrates. They fade within a fraction of a millimetre, so they cannot easily measure a whole limb."
+    },
+    {
+     "id": "push-and-pull",
+     "name": "Push and pull",
+     "text": "Growing tissue folds, stretches and presses, and cells respond to being squeezed by slowing down or changing course. That could tell an organ when it is full size. Yet limbs moved between large and small salamanders still grew to their donor's size."
+    },
+    {
+     "id": "electrical-pattern",
+     "name": "An electrical pattern",
+     "text": "Cells hold voltages, and Michael Levin's team at Tufts altered them in flatworms to make animals that regrew two heads, cut after cut. How much of normal growth such patterns direct, as against genes and chemistry, is disputed."
+    }
+   ],
+   "settle": "From cells and their signals alone, predict the finished size and shape of an organ, then change the signals to order a different shape and get it. Until that works for a limb or a liver, the rules are incomplete.",
+   "next": null,
+   "working": [
+    {
+     "who": "Allen Discovery Center, Tufts University",
+     "what": "Reading and rewriting the electrical patterns that guide regrowth.",
+     "url": "https://allencenter.tufts.edu/"
+    },
+    {
+     "who": "Technische Universität Dresden",
+     "what": "Working out how cells tell a growing organ to start, take shape and stop.",
+     "url": "https://fis.tu-dresden.de/portal/en/publications/startshapestop-cell-communication-mechanisms-controlling-organ-size(9a683f0d-f854-4b32-aca7-e02e636c8ef0).html"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "Arms and the Man: The Problem of Symmetric Growth",
+     "by": "Lewis Wolpert, PLoS Biology",
+     "year": 2010,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2935459"
+    },
+    {
+     "title": "How do body parts grow to their right sizes?",
+     "by": "Knowable Magazine",
+     "year": 2020,
+     "url": "https://knowablemagazine.org/article/living-world/2020/how-do-body-parts-grow-their-right-sizes"
+    },
+    {
+     "title": "The Potency of the First Two Cleavage Cells in Echinoderm Development, by Hans Driesch",
+     "by": "Embryo Project Encyclopedia, Arizona State University",
+     "year": 2012,
+     "url": "https://embryo.asu.edu/pages/potency-first-two-cleavage-cells-echinoderm-development-experimental-production-partial-and"
+    },
+    {
+     "title": "Researchers reveal bioelectric patterns guiding worms' regenerative body plan after injury",
+     "by": "Tufts University",
+     "year": 2017,
+     "url": "https://now.tufts.edu/2017/05/23/researchers-reveal-bioelectric-patterns-guiding-worms-regenerative-body-plan-after"
+    },
+    {
+     "title": "How Did You Get Five Fingers?",
+     "by": "National Geographic",
+     "year": 2014,
+     "url": "https://www.nationalgeographic.com/science/phenomena/2014/08/01/how-did-you-get-five-fingers/"
+    }
+   ],
+   "doors": [
+    {
+     "to": "why-maths-works",
+     "why": "In 1952 Turing wrote equations for how chemicals might paint patterns, with no embryo to check them against. Decades later the toes of a mouse fitted. That mathematics done at a desk can foretell flesh is a large part of what needs explaining about mathematics."
+    },
+    {
+     "to": "cambrian-explosion",
+     "why": "Flies and people lay out their bodies with closely related genes, inherited from before the Cambrian. If shape comes from tuning a shared toolkit, that explosion may have been animals discovering what the kit could do."
+    },
+    {
+     "to": "memory",
+     "why": "Flatworms trained to know a place still knew it after losing their heads and growing new ones. If a body can store what it learned outside the brain, the record of its own shape and the record of its past may use similar machinery."
+    },
+    {
+     "to": "ageing",
+     "why": "A salamander can rebuild a leg to plan and a human cannot. If our cells still hold that plan and have only stopped consulting it, then repairing old bodies may be a matter of reminding them."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "deep-sea-life",
+   "field": "ocean",
+   "name": "The Unseen Seafloor",
+   "question": "What lives in the deep sea that nobody has seen?",
+   "status": "open",
+   "asked": {
+    "year": 1843,
+    "approx": false,
+    "who": "Edward Forbes, who argued that nothing at all lived below about 300 fathoms"
+   },
+   "scene": "In 1841 Edward Forbes trailed a dredge behind a survey ship in the Aegean Sea. The deeper it went, the fewer animals came up, and he worked out that below 300 fathoms, about 550 metres, there would be none. In 2023 scientists released film of a fish at 8,336 metres, in a trench off Japan.",
+   "known": "Life goes all the way down. In 2025 a Chinese team in a crewed submersible reported beds of tubeworms and clams as deep as 9,533 metres, living on chemicals that seep from the sea floor. Yet divers, robots and cameras have shown us less than 0.001 per cent of the deep sea floor, an area roughly the size of Rhode Island, in about 44,000 dives since 1958. Sonar had charted 28.7 per cent of the whole seabed by April 2026, but sonar draws hills and cannot see animals.",
+   "unknown": "Nobody can say how many species are down there. In one stretch of the Pacific wanted for mining, the Clarion-Clipperton Zone, about nine in ten of the species that scientists have found have no name. Our sample is also lopsided. Most of the recorded dives were made close to the coasts of the United States, Japan and New Zealand. Guessing the rest from those is like describing every forest on Earth after a walk along a few roads.",
+   "ideas": [
+    {
+     "id": "millions-of-species",
+     "name": "Millions of species",
+     "text": "Every fresh sample of deep mud seems to hold animals not seen before, and in 1992 two American biologists projected millions of species from that pattern. Critics replied that a small strip of sea floor cannot carry so large a sum."
+    },
+    {
+     "id": "wide-ranging-few",
+     "name": "Fewer, but far-ranging",
+     "text": "Cold, dark plains run on for thousands of kilometres, so one species might range across an ocean and the total be modest. Genetic tests keep splitting supposed single species into several, which pushes the count back up."
+    },
+    {
+     "id": "chemical-oases",
+     "name": "A hidden chain of oases",
+     "text": "The 2025 trench animals lived off methane and hydrogen sulphide along some 2,500 kilometres of trench. Such communities may be common wherever one plate dives under another. So far only a handful of trenches have been searched this way."
+    }
+   ],
+   "settle": "Cameras and sampling spread evenly over the whole sea floor, in place of clusters near rich countries' coasts, until new sites stop producing new animals. The point where that curve flattens would give the count.",
+   "next": {
+    "when": "2030",
+    "what": "The Seabed 2030 project aims to finish the first complete sonar map of the ocean floor.",
+    "url": "https://seabed2030.org/2026/04/20/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year/"
+   },
+   "working": [
+    {
+     "who": "Ocean Discovery League, United States",
+     "what": "Counting what has been seen, and building cheaper deep-sea cameras.",
+     "url": "https://www.eurekalert.org/news-releases/1082535"
+    },
+    {
+     "who": "The Nippon Foundation-Nekton Ocean Census",
+     "what": "Running expeditions and workshops to find and name new marine species.",
+     "url": "https://oceancensus.org/?p=20861"
+    },
+    {
+     "who": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences",
+     "what": "Taking crewed dives to the floors of the deepest trenches.",
+     "url": "https://lssf.cas.cn/en/news/rh/202508/t20250808_5079331.html"
+    }
+   ],
+   "help": [
+    {
+     "what": "FathomVerse: a free phone game in which players sort real photographs of deep-sea animals and help train the software that finds them.",
+     "url": "https://www.mbari.org/project/fathomverse/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "How little we've seen: A visual coverage estimate of the deep seafloor",
+     "by": "Bell and colleagues, Science Advances",
+     "year": 2025,
+     "url": "https://www.vliz.be/imisdocs/publications/ocrd/414029.pdf"
+    },
+    {
+     "title": "Global seabed mapping reaches new milestone as five million square kilometres added in a year",
+     "by": "Seabed 2030",
+     "year": 2026,
+     "url": "https://seabed2030.org/2026/04/20/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year/"
+    },
+    {
+     "title": "Researchers discover chemosynthetic life in extreme depths of hadal trenches",
+     "by": "Chinese Academy of Sciences",
+     "year": 2025,
+     "url": "https://lssf.cas.cn/en/news/rh/202508/t20250808_5079331.html"
+    },
+    {
+     "title": "Around 90% of species in proposed deep-sea mining zone are unnamed",
+     "by": "Natural History Museum, London",
+     "year": 2023,
+     "url": "https://www.nhm.ac.uk/discover/news/2023/may/90-of-species-in-prospective-deep-sea-mining-zone-are-unnamed.html"
+    },
+    {
+     "title": "The deepest fish ever filmed was found 8,336 meters below the surface in a vast ocean trench",
+     "by": "IFLScience",
+     "year": 2025,
+     "url": "https://www.iflscience.com/the-deepest-fish-ever-filmed-was-found-8336-meters-below-the-surface-in-a-vast-ocean-trench-81379"
+    }
+   ],
+   "doors": [
+    {
+     "to": "are-we-alone",
+     "why": "The trench animals live without sunlight, on chemicals from the rocks. That makes the deep sea the closest thing on Earth to the oceans under the ice of Europa and Enceladus, and what survives here shapes what space probes will be built to notice there."
+    },
+    {
+     "to": "dark-oxygen",
+     "why": "If metal nodules on the abyssal plain really give off oxygen, some deep animals may depend on them in ways nobody planned for. The claim is contested, and settling it would change what is at stake when the nodules are mined."
+    },
+    {
+     "to": "deep-biosphere",
+     "why": "Trench animals eat with the help of microbes that feed on gases rising from below. The life seen on the sea floor may be the visible top of a far larger living world buried in the rock underneath."
+    },
+    {
+     "to": "eels",
+     "why": "Eels are common in rivers, yet their breeding has escaped every net and camera sent after it. If an animal that familiar can vanish into the open ocean, the count of deep creatures nobody has met could be very large."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "eels",
+   "field": "ocean",
+   "name": "The Eel Nursery",
+   "question": "Where and how do European eels breed?",
+   "status": "open",
+   "asked": {
+    "year": -350,
+    "approx": true,
+    "who": "Aristotle, who found no eggs in eels and decided they grew out of mud"
+   },
+   "scene": "On 17 March 2026 the research ship Walther Herwig III left Bermuda with 12 scientists aboard and began towing fine nets through the Sargasso Sea. They were after the larvae of the European eel, see-through slips shaped like willow leaves. Every European eel is thought to begin life out there. Nobody has seen how.",
+   "known": "Aristotle could find no eggs or milt in eels. In the 1920s Johannes Schmidt, after years of netting their larvae across the Atlantic, traced them to the place where they were smallest, the Sargasso. In 2022 a team published the first direct evidence of adults going there. Of 26 females tagged with satellite transmitters in the Azores, five surfaced their tags inside the Sargasso Sea, one of them within the presumed breeding area. From European rivers the full journey is 5,000 to 10,000 kilometres.",
+   "unknown": "The trail ends there. No one has caught a breeding adult or found an egg of this species in the wild, so spawning in the Sargasso is still an inference. The smallest larvae turn up scattered across some 2,000 kilometres of ocean, which leaves no obvious spot to search. The depth, the trigger and the way males and females meet are guesses. Meanwhile the number of young eels arriving in Europe has dropped by about 95 per cent since the 1980s.",
+   "ideas": [
+    {
+     "id": "temperature-fronts",
+     "name": "Meeting at a temperature front",
+     "text": "Warm and cool water meet in the Sargasso along long, shifting fronts, and the smallest larvae are often netted near them. A front would work as a signpost in open ocean. But it moves, and no adult has been caught at one."
+    },
+    {
+     "id": "undersea-ridge",
+     "name": "Landmarks on the sea floor",
+     "text": "The Japanese eel, whose eggs have been netted at sea, spawns near an undersea ridge. In 2020 a team suggested that Atlantic eels use the Mid-Atlantic Ridge. Other eel researchers published a rebuttal, saying the larvae do not support it."
+    },
+    {
+     "id": "scattered-spawning",
+     "name": "No single place",
+     "text": "Larvae spread over so wide an area may mean that eels breed wherever and whenever they arrive, over months. The tagged eels swam too slowly to make one season, which fits. It leaves open how thinly scattered animals find a mate."
+    }
+   ],
+   "settle": "Net a freshly laid egg and test its DNA, or film a pair spawning. Tags small and tough enough to follow an eel to its last day could lead a ship to the right patch of water at the right time.",
+   "next": {
+    "when": "2029",
+    "what": "The German-led larval survey of the Sargasso Sea runs every three years, so another is due.",
+    "url": "https://www.slu.se/en/news/2026/04/pa-jakt-efter-alens-hemligheter-mitt-ute-i-sargassohavet/"
+   },
+   "working": [
+    {
+     "who": "Thünen Institute of Fisheries Ecology, Germany",
+     "what": "Counting eel larvae in the spawning area, most recently in spring 2026.",
+     "url": "https://www.thuenen.de/en/institutes/fisheries-ecology/projects/studies-in-the-spawning-area-of-the-european-eel"
+    },
+    {
+     "who": "Swedish University of Agricultural Sciences",
+     "what": "Studying eel larvae at sea and the decline of eels at home.",
+     "url": "https://www.slu.se/en/news/2026/04/pa-jakt-efter-alens-hemligheter-mitt-ute-i-sargassohavet/"
+    },
+    {
+     "who": "Environment Agency and Zoological Society of London",
+     "what": "Tracking eels by satellite, and counting young eels in British rivers.",
+     "url": "https://www.gov.uk/government/news/ancient-mystery-of-european-eel-migration-unravelled-to-help-combat-decline-of-critically-endangered-species"
+    }
+   ],
+   "help": [
+    {
+     "what": "Zoological Society of London: adults can train to count and release eels in rivers around the Thames. Training re-opens in March 2027.",
+     "url": "https://www.zsl.org/what-we-do/projects/volunteer-londons-rivers"
+    }
+   ],
+   "sources": [
+    {
+     "title": "First direct evidence of adult European eels migrating to their breeding place in the Sargasso Sea",
+     "by": "Wright and colleagues, Scientific Reports",
+     "year": 2022,
+     "url": "https://link.springer.com/10.1038/s41598-022-19248-8"
+    },
+    {
+     "title": "In search of the eel's secrets in the middle of the Sargasso Sea",
+     "by": "Swedish University of Agricultural Sciences",
+     "year": 2026,
+     "url": "https://www.slu.se/en/news/2026/04/pa-jakt-efter-alens-hemligheter-mitt-ute-i-sargassohavet/"
+    },
+    {
+     "title": "European Eels Strew Their Eggs Across 2,000 km of Ocean",
+     "by": "The Scientist",
+     "year": 2019,
+     "url": "https://www.the-scientist.com/european-eels-strew-their-eggs-across-2-000-km-of-ocean-65779"
+    },
+    {
+     "title": "No new evidence for an Atlantic eels spawning area outside the Sargasso Sea",
+     "by": "Scientific Reports",
+     "year": 2022,
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276751/"
+    },
+    {
+     "title": "The Mysterious, Vexing, and Utterly Engrossing Search for the Origin of Eels",
+     "by": "Hakai Magazine",
+     "year": 2022,
+     "url": "https://hakaimagazine.com/features/the-mysterious-vexing-and-utterly-engrossing-search-for-the-origin-of-eels/"
+    }
+   ],
+   "doors": [
+    {
+     "to": "animal-navigation",
+     "why": "An eel leaves a European river and heads for water it last knew as a drifting larva, years before. If it steers by the Earth's magnetic field, finding its magnetic sensor would show how, and the spawning ground would show how exact that sense can be."
+    },
+    {
+     "to": "sex",
+     "why": "Eels stop eating, swim an ocean and die, all to mix their genes once. Any theory of why sex pays must be able to cover that bill, and the eel's breeding ground is where it is finally settled."
+    },
+    {
+     "to": "deep-sea-life",
+     "why": "Tagged eels spend their days hundreds of metres down on the way to the Sargasso, where few cameras ever look. Better eyes in the deep sea would serve both searches, for the creatures nobody has met and for the breeding of one we eat."
+    },
+    {
+     "to": "ageing",
+     "why": "A European eel can wait in fresh water for decades, then ripen, breed and die within a season or two. Whatever holds its decline back, and then lets it go, would tell us a good deal about what sets the pace of ageing."
+    }
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "whale-song",
+   "field": "ocean",
+   "name": "Whale Song",
+   "question": "What are whales saying to one another?",
+   "status": "open",
+   "asked": {
+    "year": 1971,
+    "approx": false,
+    "who": "Roger Payne and Scott McVay, showing that humpback sounds are songs with a structure"
+   },
+   "scene": "In the late 1960s Roger Payne kept replaying a tape made by a navy engineer listening off Bermuda. Printed out as long graphs, the moans and squeaks of humpback whales stopped looking like noise. The same phrases came round in the same order, for as long as half an hour, and then the whale began again.",
+   "known": "In each humpback population the males sing the same song, change it as they go, and pick up new ones from their neighbours, so that tunes have travelled across the South Pacific from west to east. Sperm whales talk in clicks, grouped in short bursts called codas. In 2024 Project CETI reported that 8,719 codas recorded off Dominica were built from 18 rhythms and five tempos, in at least 143 common combinations. In 2025 it added that the clicks come in two vowel-like qualities.",
+   "unknown": "Nobody can match a single song or coda to a meaning. Finding rich structure is one step, and showing that whales notice it is another. In November 2026 Luke Rendell, Peter Tyack and five other whale researchers argued that talk of an alphabet and of vowels runs ahead of the evidence, because neither study tested whether different codas tell a listener different things. It is not even agreed what humpback song is for.",
+   "ideas": [
+    {
+     "id": "courtship-display",
+     "name": "Song as a display",
+     "text": "Only male humpbacks sing, mostly around the breeding season, which points to courting females or facing down rivals. It is the majority view. The puzzle is that females show little visible interest in singers, and other males who swim up are seldom attacked."
+    },
+    {
+     "id": "song-as-sonar",
+     "name": "Song as a way to search",
+     "text": "Eduardo Mercado argues that singers listen for echoes and use song as sonar, to pick out other whales miles away. It would explain why females keep their distance. Most whale biologists are unpersuaded, and it does not easily explain why songs follow fashions."
+    },
+    {
+     "id": "clan-badges",
+     "name": "Codas as badges",
+     "text": "Sperm whale families that share a set of codas keep company, and clans that share waters keep their own, so codas may say who we are. That accounts for the clan patterns but not for the finer variation within them."
+    },
+    {
+     "id": "building-blocks",
+     "name": "Codas as building blocks",
+     "text": "Project CETI sees rhythm, tempo and vowel-like quality as parts that combine, as sounds do in speech. The critics answer that the same few codas are repeated over and over, and that no difference in meaning has been shown."
+    }
+   ],
+   "settle": "Play altered songs or codas to wild whales, predict what they will do, and be right again and again when rival explanations predict something else. Decades of recordings matched to what the whales were doing at the time would show what to try.",
+   "next": null,
+   "working": [
+    {
+     "who": "Project CETI, Dominica",
+     "what": "Recording sperm whales and using machine learning to find patterns in their clicks.",
+     "url": "https://listen.projectceti.org/"
+    },
+    {
+     "who": "Sea Mammal Research Unit, University of St Andrews",
+     "what": "Following how humpback songs change and pass between populations.",
+     "url": "https://research-portal.st-andrews.ac.uk/en/publications/humpback-whale-song-revolutions-continue-to-spread-from-the-centr/"
+    },
+    {
+     "who": "Eduardo Mercado, University at Buffalo",
+     "what": "Testing the idea that humpbacks sing to find one another.",
+     "url": "https://www.buffalo.edu/news/releases/2025/10/mercado-why-whales-sing.html"
+    }
+   ],
+   "help": [],
+   "sources": [
+    {
+     "title": "Anthropocentric comparisons with human language impede our understanding of whale communication",
+     "by": "Rendell and colleagues, PNAS",
+     "year": 2026,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13798092/"
+    },
+    {
+     "title": "Contextual and combinatorial structure in sperm whale vocalisations",
+     "by": "Sharma and colleagues, Nature Communications",
+     "year": 2024,
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11076547"
+    },
+    {
+     "title": "Sperm whales may make their own vowel sounds, similar to human language",
+     "by": "Scientific American",
+     "year": 2025,
+     "url": "https://www.scientificamerican.com/article/sperm-whales-may-make-their-own-vowel-sounds-similar-to-human-language/"
+    },
+    {
+     "title": "Songs of Humpback Whales",
+     "by": "Payne and McVay, Science",
+     "year": 1971,
+     "url": "https://openpolar.no/Record/craaas%3A10.1126%2Fscience.173.3997.585"
+    },
+    {
+     "title": "Humpback whales change their tune",
+     "by": "University of St Andrews",
+     "year": 2018,
+     "url": "https://news.st-andrews.ac.uk/archive/humpback-whales-change-their-tune/"
+    }
+   ],
+   "doors": [
+    {
+     "to": "animal-minds",
+     "why": "If a whale's codas refer to things, places or absent friends, whales have thoughts of a kind we have confirmed in very few animals. If they are only rhythm and belonging, they still show a mind that cares about its company."
+    },
+    {
+     "to": "machine-consciousness",
+     "why": "Software can now learn to produce convincing whale codas while nobody, machine or human, knows what they mean. That is a clean case of fluent output without known understanding, which is the same trap that waits when we ask whether a talking machine is aware."
+    },
+    {
+     "to": "are-we-alone",
+     "why": "A signal from another world would arrive with no dictionary and no shared history. Whale codas offer the same problem with the senders close by and able to answer, so success or failure off Dominica is a measure of our chances with the stars."
+    },
+    {
+     "to": "animal-navigation",
+     "why": "Humpbacks cross whole oceans and still gather within earshot of one another. If song helps them keep in touch or find a gathering, then whale song and the magnetic sense are two halves of how an animal finds its way in open water."
+    }
+   ],
+   "checked": "2026-12-24"
+  }
+ ],
+ "answered": [
+  {
+   "id": "heredity-molecule",
+   "field": "life",
+   "name": "The Stuff of Heredity",
+   "question": "Which molecule carries heredity from parent to child?",
+   "asked": 1885,
+   "answered": 1944,
+   "how": "In 1885 Oscar Hertwig argued that nuclein, the substance Friedrich Miescher had found in cell nuclei in 1869, passes on inherited traits. Most chemists bet on proteins. In 1944 Oswald Avery's team changed one strain of bacteria into another with purified DNA. Hershey and Chase won over doubters in 1952, and the double helix of 1953 showed how DNA is copied.",
+   "url": "https://www.mun.ca/biology/scarr/2250_History.html"
+  }
+ ]
+}

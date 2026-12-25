@@ -1,0 +1,77 @@
+  0.00  A1   deep bell                  beginning                 2376 years
+  3.24  E6   music box, stuttering      hubble-tension              13 years
+  6.84  A5   music box                  holography                  33 years
+  7.20  A4   music box                  quantum-gravity            110 years
+  7.92  A1   deep bell                  nature-of-time            2376 years
+  7.92  F#5  music box                  information-paradox         50 years
+  8.28  G4   music box                  arrow-of-time              152 years
+  9.00  C#5  music box                  black-hole-interiors        87 years
+  9.72  C#4  music box                  three-dimensions           279 years
+ 10.44  B4   music box                  measurement                 94 years
+ 10.44  F#5  music box                  quantum-computers           45 years
+ 11.52  C#5  music box                  glass                       78 years
+ 12.60  B4   glass                      entanglement                91 years
+ 12.60  G5   music box                  superconductors             40 years
+ 13.32  B4   celesta, sliding up        navier-stokes               92 years
+ 14.04  G4   celesta, sliding up        riemann                    167 years
+ 14.40  B3   music box                  perfect-numbers            388 years
+ 14.40  C#5  music box                  p-vs-np                     70 years
+ 14.76  B4   glass                      why-maths-works            105 years
+ 15.48  F#4  music box                  twin-primes                177 years
+ 16.20  B4   music box                  collatz                     89 years
+ 16.92  C#4  music box                  goldbach                   284 years
+ 17.28  A4   music box                  inscribed-square           115 years
+ 18.00  C#5  music box                  machine-consciousness       77 years
+ 18.36  C#4  glass                      hard-problem               312 years
+ 18.72  A1   deep bell                  dreams                    2376 years
+ 19.08  A4   music box                  memory                     122 years
+ 19.44  A3   music box                  animal-minds               446 years
+ 20.16  F#4  music box                  anaesthesia                180 years
+ 20.52  A1   deep bell                  sleep                     2376 years
+ 21.60  A4   music box                  body-shape                 135 years
+ 22.32  G4   music box                  cambrian-explosion         167 years
+ 22.68  A1   deep bell                  ageing                    2376 years
+ 23.04  G4   music box                  origin-of-life             155 years
+ 23.76  F#4  music box                  animal-navigation          171 years
+ 24.12  A4   music box                  complex-cells              121 years
+ 24.84  E2   deep bell                  are-we-alone              2326 years
+ 24.84  G4   music box                  sex                        164 years
+ 26.28  B4   music box                  deep-biosphere             100 years
+ 26.64  A1   deep bell                  eels                      2376 years
+ 26.64  A6   music box, stuttering      dark-oxygen                  2 years
+ 27.00  F#4  music box                  milky-seas                 172 years
+ 27.72  E5   music box                  whale-song                  55 years
+ 28.08  F#4  music box                  deep-sea-life              182 years
+ 28.80  G4   music box                  earthquakes                146 years
+ 28.80  F#5  music box                  plate-tectonics             53 years
+ 29.88  F#4  music box                  ball-lightning             188 years
+ 30.24  C#5  music box                  earths-water                75 years
+ 30.96  G4   music box                  moon-origin                147 years
+ 30.96  E6   music box, stuttering      planet-nine                 12 years
+ 31.68  B4   music box                  inner-core                  90 years
+ 32.40  G4   music box                  great-unconformity         157 years
+ 33.12  B4   music box                  magnetic-monopoles          95 years
+ 33.48  A4   music box                  cosmic-rays                114 years
+ 33.84  C#5  music box                  three-generations           79 years
+ 34.56  B4   music box                  neutrino-mass               96 years
+ 35.28  B4   glass                      weak-gravity                89 years
+ 35.64  B4   music box                  constants                   97 years
+ 36.36  G5   music box                  early-black-holes           35 years
+ 37.08  B4   music box                  dark-matter                 93 years
+ 37.44  B5   music box                  fast-radio-bursts           19 years
+ 37.80  G1   deep bell                  cosmic-size               2401 years
+ 38.16  F#5  music box                  inflation                   47 years
+ 38.52  F#4  music box                  fate-of-the-universe       172 years
+ 39.24  A5   music box                  dark-energy                 28 years
+ 39.60  B4   music box                  matter-antimatter           93 years
+ 39.96  E6   music box, stuttering      hubble-tension              13 years
+ 40.32  A1   deep bell                  beginning                 2376 years
+ 48.24  D2   deep bell                  atoms                     2348 years
+ 52.56  D4   music box and tubular bell fermats-last-theorem       358 years
+ 52.92  F#4  music box and tubular bell gravitational-waves         99 years
+ 53.28  A4   music box and tubular bell what-powers-the-sun         93 years
+ 53.64  D5   music box and tubular bell neuron-doctrine             83 years
+ 54.00  F#5  music box and tubular bell heredity-molecule           59 years
+ 54.36  A5   music box and tubular bell continents-move             56 years
+ 54.72  D6   music box and tubular bell higgs-boson                 48 years
+ 55.08  F#6  music box and tubular bell bloop                        8 years

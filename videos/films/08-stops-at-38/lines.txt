@@ -1,0 +1,15 @@
+# One line per caption. v10 has no full stop: it is never finished. v15 in the film is this same v10 file again.
+v1 | This one-minute film stops at thirty-eight seconds.
+v2 | So do the equations.
+v3 | In nineteen thirty-nine, two physicists followed a star as it fell in on itself.
+v4 | From far away, the fall slows, and fades. It never finishes.
+v5 | Now ride it down.
+v6 | This time, the fall has an end.
+v7 | That end is less like a place, and more like a moment.
+v8 | You can't steer round a moment.
+v9 | Nobody inside can send word back.
+v10 | So at the very end, there is
+v11 | Maybe space and time really do stop.
+v12 | Or the fall halts, and bounces.
+v13 | Or there is no inside at all.
+v14 | Detectors are listening. You can help.
