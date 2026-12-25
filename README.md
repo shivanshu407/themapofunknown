@@ -14,7 +14,7 @@ You need Node 22 or later.
 npm install
 npm run dev        the site, reloading as you edit
 npm run build      the finished site in dist/
-npm run preview    dist/ plus the theories API, kept in memory (run the build first)
+npm run preview    dist/ plus the theories API on a Postgres kept in memory (run the build first)
 npm test           tests for the theories API
 npm run pictures   redraw the pictures in public/og and public/sea (needs Playwright with Chromium)
 ```
@@ -47,11 +47,16 @@ The number of years is worked out when the site is built and again in the visito
 
 Until a database is connected, theories are saved only in each visitor's own browser, and the page says so. To share them:
 
-1. In Vercel, install [Upstash for Redis](https://vercel.com/marketplace/upstash/upstash-kv) on the free plan and connect it to this project, leaving the prefix blank. That adds `KV_REST_API_URL` and `KV_REST_API_TOKEN`.
-2. In Project Settings, Environment Variables, add `ADMIN_KEY` with 16 or more characters. The page at `/admin.html` can make one for you.
-3. Redeploy.
+1. In the Supabase project, open the SQL editor, paste all of [`supabase/setup.sql`](supabase/setup.sql) and run it. Running it again later is safe and keeps what visitors wrote.
+2. In Vercel, connect the Supabase project to this one from the Storage tab. That adds `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. If Supabase was not created through Vercel, add those two by hand in Project Settings, Environment Variables. The key is the one that starts with `sb_secret_`.
+3. In the same place, add `ADMIN_KEY` with 16 or more characters. The page at `/admin.html` can make one for you.
+4. Redeploy.
 
-Nobody needs an account. Each address counts once per idea or theory, a scrambled form of it is kept for up to 30 days, and three reports from different addresses hide a theory. You can bring it back or delete it at `/admin.html`.
+Nobody needs an account. Each address counts once per idea or theory, and a scrambled form of it is kept for about 30 days. Three reports from different addresses hide a theory. You can bring it back or delete it at `/admin.html`.
+
+Only the site's own server can reach the tables. The browser never talks to Supabase, and the publishable key opens nothing. Vercel calls `/api/tidy` once a day to clear out expired hashes.
+
+Supabase pauses free projects that are hardly used for a week and emails you first. If that happens, the theories cannot be reached until you press Resume in its dashboard. Nothing is lost.
 
 ## Where things are
 
@@ -62,7 +67,8 @@ Nobody needs an account. Each address counts once per idea or theory, a scramble
 | `src/widgets/` | The hands-on experiments and the theory wall |
 | `src/world/height.js` | The shape of the mountain, shared by the browser and the build so that every light sits on the ground |
 | `scripts/` | Places the mysteries, writes a plain page for each, serves the site locally |
-| `api/theories.js` | The one server function |
+| `api/` | The theories (`theories.js`) and the daily clear-out (`tidy.js`) |
+| `supabase/setup.sql` | The database: tables, and the only functions that may touch them |
 
 Add `?map` to the address to skip the opening. Browsers that cannot draw 3D get the same mysteries as a list, and every mystery has its own page at `/q/its-id`.
 

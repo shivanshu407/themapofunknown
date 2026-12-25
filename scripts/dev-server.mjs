@@ -1,140 +1,75 @@
 /*
- * Local test server. Node only, nothing to install.
+ * Local test server.
  *
  *   node scripts/dev-server.mjs [folder] [port]  serves the folder (dist if not named) and /api/theories
  *   node dev-server.mjs [folder] --unconfigured  the same, but as if no database were connected
  *
- * The API runs against an in-memory stand-in for Upstash, so everything is forgotten when this stops.
+ * The API runs against a Postgres kept in memory, so everything is forgotten when this stops.
  * It uses <folder>/api/theories.js if there is one, else the one in this repository.
  * The owner page's key is ADMIN_KEY from the environment, or "local-test-key-1234".
  */
 import http from 'node:http';
 import path from 'node:path';
-import { createReadStream, existsSync, realpathSync } from 'node:fs';
+import { createReadStream, existsSync, readFileSync, realpathSync } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 
-/* ---------- a stand-in for Upstash Redis ---------- */
+/* ---------- a stand-in for Supabase ---------- */
 
-// Knows only the commands and options api/theories.js uses. Anything else is an error, as a typing slip should be.
-export function createFakeRedis() {
-  const data = new Map(); // key -> {type, value, expires}
+// A real Postgres, in memory, set up with supabase/setup.sql, behind the one part of Supabase's API that the site uses:
+// POST /rest/v1/rpc/<function> with a JSON object of named arguments.
+export async function createFakeSupabase() {
+  const { PGlite } = await import('@electric-sql/pglite');
+  const sql = new PGlite();
+  await sql.exec('create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;');
+  await sql.exec(readFileSync(path.join(HERE, '..', 'supabase', 'setup.sql'), 'utf8'));
   const calls = [];
+  const secret = 'sb_secret_' + Math.random().toString(36).slice(2);
+  const publishable = 'sb_publishable_' + Math.random().toString(36).slice(2);
+  const roles = { [secret]: 'service_role', [publishable]: 'anon' };
 
-  const read = (key, type) => {
-    const entry = data.get(key);
-    if (entry && entry.expires <= Date.now()) data.delete(key);
-    const live = data.get(key);
-    if (live && live.type !== type) throw new Error('WRONGTYPE Operation against a key holding the wrong kind of value');
-    return live;
-  };
-  const write = (key, type, fresh) => {
-    if (!read(key, type)) data.set(key, { type, value: fresh, expires: Infinity });
-    return data.get(key);
-  };
-  const number = (s) => {
-    const n = s === '+inf' ? Infinity : s === '-inf' ? -Infinity : Number(s);
-    if (s === '' || Number.isNaN(n)) throw new Error('ERR value is not a valid number');
-    return n;
-  };
-  const bump = (key, by) => {
-    const entry = write(key, 'string', '0');
-    entry.value = String(number(entry.value) + by);
-    return Number(entry.value);
-  };
-  const zset = (key) => read(key, 'zset')?.value ?? new Map();
-  const ranked = (key) => [...zset(key)].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? 1 : -1));
-  const flat = (rows, scores) => rows.flatMap(([m, s]) => (scores ? [m, String(s)] : [m]));
-  const syntax = () => new Error('ERR syntax error');
+  const run = (role, name, args) => sql.transaction(async (tx) => {
+    const { rows: [found] } = await tx.query(`
+      select p.proargnames as names, p.prorettype = 'void'::regtype as nothing,
+        (select array_agg(t::regtype::text order by n) from unnest(p.proargtypes) with ordinality as a(t, n)) as types
+      from pg_proc p where p.pronamespace = 'public'::regnamespace and p.proname = $1`, [name]);
+    const names = found?.names ?? [];
+    if (!found || Object.keys(args).sort().join() !== [...names].sort().join()) {
+      return [404, { code: 'PGRST202', message: `Could not find the function public.${name} in the schema cache` }];
+    }
+    await tx.exec('set local role ' + role);
+    const given = names.map((n, i) => `${n} => (select r.${n} from json_to_record($1::json) as r(${n} ${found.types[i]}))`);
+    const { rows: [row] } = await tx.query(`select to_json(public.${name}(${given.join(', ')})) as answer`, names.length ? [JSON.stringify(args)] : []);
+    return found.nothing ? [204] : [200, row.answer];
+  }).catch((e) => [e.code === '42501' ? 403 : 400, { code: e.code, message: e.message }]);
 
-  const commands = {
-    GET: ([key]) => read(key, 'string')?.value ?? null,
-    MGET: (keys) => keys.map((key) => read(key, 'string')?.value ?? null),
-    GETDEL: ([key]) => { const value = commands.GET([key]); data.delete(key); return value; },
-    DEL: (keys) => keys.filter((key) => data.delete(key)).length,
-    INCR: ([key]) => bump(key, 1),
-    DECR: ([key]) => bump(key, -1),
-    SET: ([key, value, ...options]) => {
-      let expires = Infinity;
-      let onlyNew = false;
-      while (options.length) {
-        const option = options.shift();
-        if (option === 'EX') expires = Date.now() + number(options.shift()) * 1000;
-        else if (option === 'NX') onlyNew = true;
-        else throw syntax();
-      }
-      if (onlyNew && read(key, 'string')) return null;
-      data.set(key, { type: 'string', value, expires });
-      return 'OK';
-    },
-    HINCRBY: ([key, field, by]) => {
-      const hash = write(key, 'hash', new Map()).value;
-      hash.set(field, String(number(hash.get(field) ?? '0') + number(by)));
-      return Number(hash.get(field));
-    },
-    HGETALL: ([key]) => [...(read(key, 'hash')?.value ?? [])].flat(),
-    ZADD: ([key, ...rest]) => {
-      if (rest[0] === 'XX' && rest[1] === 'INCR' && rest.length === 4) {
-        if (!zset(key).has(rest[3])) return null;
-        return commands.ZINCRBY([key, rest[2], rest[3]]);
-      }
-      if (rest.length !== 2) throw syntax();
-      const set = write(key, 'zset', new Map()).value;
-      const added = !set.has(rest[1]);
-      set.set(rest[1], number(rest[0]));
-      return Number(added);
-    },
-    ZINCRBY: ([key, by, member]) => {
-      const set = write(key, 'zset', new Map()).value;
-      set.set(member, (set.get(member) ?? 0) + number(by));
-      return String(set.get(member));
-    },
-    ZREM: ([key, ...members]) => members.filter((m) => zset(key).delete(m)).length,
-    ZCARD: ([key]) => zset(key).size,
-    ZSCORE: ([key, member]) => (zset(key).has(member) ? String(zset(key).get(member)) : null),
-    ZMSCORE: ([key, ...members]) => members.map((m) => commands.ZSCORE([key, m])),
-    ZREVRANGE: ([key, from, to, withScores]) => {
-      if (withScores !== undefined && withScores !== 'WITHSCORES') throw syntax();
-      return flat(ranked(key).slice(number(from), number(to) + 1), withScores);
-    },
-    ZREVRANGEBYSCORE: ([key, max, min, withScores, limit, offset, count]) => {
-      if (withScores !== 'WITHSCORES' || limit !== 'LIMIT') throw syntax();
-      const rows = ranked(key).filter(([, s]) => s <= number(max) && s >= number(min));
-      return flat(rows.slice(number(offset), number(offset) + number(count)), true);
-    },
-  };
-
-  const run = (command) => {
-    const [name, ...args] = command;
-    calls.push(command);
-    if (!commands[name]) return { error: `ERR unknown command '${name}'` };
-    if (!args.length || args.some((a) => typeof a !== 'string')) return { error: 'ERR wrong arguments' };
-    try { return { result: commands[name](args) }; } catch (e) { return { error: e.message }; }
-  };
-
-  const token = 'fake-' + Math.random().toString(36).slice(2);
   const server = http.createServer(async (req, res) => {
     const chunks = [];
     for await (const chunk of req) chunks.push(chunk);
-    const reply = (status, body) => {
-      res.writeHead(status, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify(body));
-    };
-    if (req.headers.authorization !== 'Bearer ' + token) return reply(401, { error: 'WRONGPASS' });
-    if (req.method !== 'POST' || req.url !== '/pipeline') return reply(404, { error: 'not found' });
-    reply(200, JSON.parse(Buffer.concat(chunks)).map(run));
+    const role = roles[req.headers.apikey];
+    const name = /^\/rest\/v1\/rpc\/(\w+)$/.exec(req.url)?.[1];
+    let answer = [401, { message: 'Invalid API key' }];
+    if (role && (req.method !== 'POST' || !name)) answer = [404, { message: 'not found' }];
+    else if (role) {
+      const args = JSON.parse(Buffer.concat(chunks).toString() || '{}');
+      calls.push([name, args]);
+      answer = await run(role, name, args);
+    }
+    res.writeHead(answer[0], { 'Content-Type': 'application/json' });
+    res.end(answer.length > 1 ? JSON.stringify(answer[1]) : undefined);
   });
   return {
-    token, data, calls, run,
+    secret, publishable, calls, sql,
+    clear: () => sql.exec('truncate motu.theories, motu.ideas, motu.claims, motu.repeats, motu.limits'),
     async listen() {
       await new Promise((done) => server.listen(0, '127.0.0.1', done));
       server.unref();
       return `http://127.0.0.1:${server.address().port}`;
     },
-    close: () => { server.closeAllConnections(); server.close(); },
+    close: async () => { server.closeAllConnections(); server.close(); await sql.close(); },
   };
 }
 
@@ -191,14 +126,12 @@ async function main() {
   const options = process.argv.slice(2);
   const unconfigured = options.includes('--unconfigured');
   const [folder = path.join(HERE, '..', 'dist'), port = '3000'] = options.filter((o) => !o.startsWith('--'));
-  for (const name of ['KV_REST_API_URL', 'KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN']) {
-    delete process.env[name]; // never touch a real database from here
-  }
+  for (const name of ['SUPABASE_URL', 'SUPABASE_SECRET_KEY']) delete process.env[name]; // never touch a real database from here
   process.env.ADMIN_KEY ||= 'local-test-key-1234';
   if (!unconfigured) {
-    const fake = createFakeRedis();
-    process.env.KV_REST_API_URL = await fake.listen();
-    process.env.KV_REST_API_TOKEN = fake.token;
+    const fake = await createFakeSupabase();
+    process.env.SUPABASE_URL = await fake.listen();
+    process.env.SUPABASE_SECRET_KEY = fake.secret;
   }
   const own = path.join(path.resolve(folder), 'api', 'theories.js');
   const handler = createRequire(import.meta.url)(existsSync(own) ? own : path.join(HERE, '..', 'api', 'theories.js'));

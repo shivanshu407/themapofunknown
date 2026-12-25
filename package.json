@@ -12,6 +12,7 @@
     "pictures": "node scripts/pictures.mjs"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
     "@fontsource-variable/alegreya": "^5.3.1",
     "@fontsource/alegreya-sans": "^5.3.1",
     "vite": "^8.4.6"

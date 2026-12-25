@@ -1,9 +1,10 @@
 // Run with: npm test
-import test from 'node:test';
+import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
+import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import { createDevServer, createFakeRedis } from '../scripts/dev-server.mjs';
+import { createDevServer, createFakeSupabase } from '../scripts/dev-server.mjs';
 
 const require = createRequire(import.meta.url);
 const API = require.resolve('../api/theories.js');
@@ -14,18 +15,24 @@ const Q = Object.keys(ids).find((q) => ids[q].length > 1);
 const Q2 = Object.keys(ids).find((q) => q !== Q);
 const [IDEA, IDEA2] = ids[Q];
 const TEXT = 'Perhaps the missing mass is ordinary matter hiding in a fold we cannot see into.';
-const VARS = ['KV_REST_API_URL', 'KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_URL', 'UPSTASH_REDIS_REST_TOKEN', 'ADMIN_KEY'];
+const VARS = ['SUPABASE_URL', 'SUPABASE_SECRET_KEY', 'ADMIN_KEY'];
+
+// One Postgres for the whole file, emptied for each test.
+const fake = await createFakeSupabase();
+const url = await fake.listen();
+after(() => fake.close());
+const rows = async (query) => (await fake.sql.query(query)).rows;
 
 let people = 0;
 const person = () => { people += 1; return { token: 'browser-token-number-' + people, ip: `198.51.${people >> 8}.${people & 255}` }; };
 
 // A fresh function, database and environment for each test.
 async function start(t, { env = {}, vercelBody = false } = {}) {
-  const fake = createFakeRedis();
-  const url = await fake.listen();
+  await fake.clear();
+  fake.calls.length = 0;
   const before = VARS.map((v) => [v, process.env[v]]);
   VARS.forEach((v) => delete process.env[v]);
-  for (const [k, v] of Object.entries({ KV_REST_API_URL: url, KV_REST_API_TOKEN: fake.token, ADMIN_KEY: KEY, ...env })) {
+  for (const [k, v] of Object.entries({ SUPABASE_URL: url, SUPABASE_SECRET_KEY: fake.secret, ADMIN_KEY: KEY, ...env })) {
     if (v !== undefined) process.env[k] = v;
   }
   const logged = [];
@@ -44,7 +51,6 @@ async function start(t, { env = {}, vercelBody = false } = {}) {
   t.after(() => {
     server.closeAllConnections();
     server.close();
-    fake.close();
     before.forEach(([k, v]) => { if (v === undefined) delete process.env[k]; else process.env[k] = v; });
   });
   const { port } = server.address();
@@ -144,7 +150,7 @@ test('what a theory may not be', async (t) => {
     assert.equal(answer.body.error, code, JSON.stringify([text, more, answer.body]));
     assert.ok(answer.body.message.length > 10);
   }
-  assert.equal(s.fake.calls.length, 0, 'a refused theory costs no Redis commands');
+  assert.equal(s.fake.calls.length, 0, 'a refused theory never reaches the database');
 });
 
 test('honest science is not taken for spam', async (t) => {
@@ -194,7 +200,7 @@ test('one address can only post so much, and cannot use up the limit for everyon
   assert.match(answers[4].body.message, /Try again in about/);
   const before = s.fake.calls.length;
   await s.post(flood, TEXT + ' Once more');
-  assert.equal(s.fake.calls.length, before, 'a known flood costs no Redis commands');
+  assert.equal(s.fake.calls.length, before, 'a known flood never reaches the database');
   assert.equal((await s.post(person(), 'Somebody else entirely has an idea about this.')).status, 201);
 });
 
@@ -329,7 +335,7 @@ test('the owner can hide and delete', async (t) => {
   assert.deepEqual([listed.hidden, listed.reported, listed.newest, listed.total], [[], [], [], 0]);
   refused(await s.admin({ action: 'restore', q: Q, theory: id }), 404, 'gone');
   refused(await s.admin({ action: 'list', from: -1 }), 400, 'bad_request');
-  assert.ok(!JSON.stringify([...s.fake.data.keys()]).includes(id));
+  assert.deepEqual(await rows('select * from motu.theories'), []);
 });
 
 test('owner actions need the right key', async (t) => {
@@ -363,7 +369,7 @@ test('no key or a short key turns the owner page off', async (t) => {
 });
 
 test('without a database it says so', async (t) => {
-  const s = await start(t, { env: { KV_REST_API_URL: undefined, KV_REST_API_TOKEN: undefined } });
+  const s = await start(t, { env: { SUPABASE_URL: undefined, SUPABASE_SECRET_KEY: undefined } });
   for (const answer of [await s.get('?q=' + Q), await s.get('?popular=1'), await s.post(person()), await s.admin({ action: 'list' })]) {
     assert.equal(answer.status, 503);
     assert.deepEqual(answer.body, { configured: false });
@@ -371,33 +377,44 @@ test('without a database it says so', async (t) => {
   }
 });
 
-test('the other pair of names works too, but not half of each', async (t) => {
+test('half a connection counts as none, and a stray slash or space does no harm', async (t) => {
   const s = await start(t);
-  process.env.UPSTASH_REDIS_REST_TOKEN = process.env.KV_REST_API_TOKEN;
-  delete process.env.KV_REST_API_TOKEN;
+  const key = process.env.SUPABASE_SECRET_KEY;
+  delete process.env.SUPABASE_SECRET_KEY;
   assert.equal((await s.get('?q=' + Q)).body.configured, false);
-  process.env.UPSTASH_REDIS_REST_URL = process.env.KV_REST_API_URL + '/';
+  process.env.SUPABASE_SECRET_KEY = key + '\n';
+  process.env.SUPABASE_URL += '/';
   assert.equal((await s.get('?q=' + Q)).status, 200);
+});
+
+test('until the script has been run, theories stay on the device', async (t) => {
+  const s = await start(t);
+  await fake.sql.exec('alter function public.motu_read rename to motu_read_away');
+  t.after(() => fake.sql.exec('alter function public.motu_read_away rename to motu_read'));
+  const answer = await s.get('?q=' + Q);
+  assert.equal(answer.status, 503);
+  assert.deepEqual(answer.body, { configured: false });
+  assert.match(s.logged.join(), /run supabase\/setup\.sql/);
 });
 
 test('a failing database gives nothing away', async (t) => {
   const s = await start(t);
   const who = person();
   await s.post(who);
-  const real = { url: process.env.KV_REST_API_URL, token: process.env.KV_REST_API_TOKEN };
+  const real = { url: process.env.SUPABASE_URL, key: process.env.SUPABASE_SECRET_KEY };
+  t.after(() => fake.sql.exec('alter table if exists motu.away rename to theories; alter table if exists motu.ideas_away rename to ideas'));
   const broken = {
-    'not listening': () => { process.env.KV_REST_API_URL = 'http://127.0.0.1:1'; },
-    'not an address': () => { process.env.KV_REST_API_URL = 'nonsense-address'; },
-    'wrong token': () => { process.env.KV_REST_API_URL = real.url; process.env.KV_REST_API_TOKEN = 'secret-but-wrong'; },
-    'command fails': () => {
-      process.env.KV_REST_API_TOKEN = real.token;
-      s.fake.data.set('motu:b:' + Q2, { type: 'string', value: 'x', expires: Infinity });
-      s.fake.data.set('motu:pop', { type: 'string', value: 'x', expires: Infinity });
-      s.fake.data.set('motu:total', { type: 'hash', value: new Map(), expires: Infinity });
+    'not listening': () => { process.env.SUPABASE_URL = 'http://127.0.0.1:1'; },
+    'not an address': () => { process.env.SUPABASE_URL = 'nonsense-address'; },
+    'wrong key': () => { process.env.SUPABASE_URL = real.url; process.env.SUPABASE_SECRET_KEY = 'secret-but-wrong'; },
+    'publishable key': () => { process.env.SUPABASE_SECRET_KEY = fake.publishable; },
+    'function fails': () => {
+      process.env.SUPABASE_SECRET_KEY = real.key;
+      return fake.sql.exec('alter table motu.theories rename to away; alter table motu.ideas rename to ideas_away');
     },
   };
   for (const [name, breakIt] of Object.entries(broken)) {
-    breakIt();
+    await breakIt();
     for (const answer of [
       await s.get('?q=' + Q2), await s.get('?popular=1'),
       await s.post(person(), 'A theory written while it is broken: ' + name),
@@ -411,7 +428,7 @@ test('a failing database gives nothing away', async (t) => {
   }
   const log = s.logged.join('\n');
   assert.ok(log.includes('storage'));
-  for (const secret of [real.token, real.url, 'secret-but-wrong', who.ip, who.token, 'nonsense', 'motu:', 'written while']) {
+  for (const secret of [real.key, real.url, fake.publishable, 'secret-but-wrong', who.ip, who.token, 'nonsense', 'motu.', 'written while']) {
     assert.ok(!log.includes(secret), 'logged ' + secret);
   }
 });
@@ -426,9 +443,55 @@ test('nothing stored gives away an address or a browser token, and address hashe
   await s.admin({ action: 'list' }, 'wrong-key-wrong-key', who);
   const everything = JSON.stringify(s.fake.calls) + s.logged.join();
   for (const secret of [who.ip, who.token, KEY, 'wrong-key']) assert.ok(!everything.includes(secret));
-  const personal = [...s.fake.data].filter(([k]) => /^motu:[avrd]:/.test(k));
-  assert.ok(personal.length >= 8);
-  for (const [k, entry] of personal) assert.ok(Number.isFinite(entry.expires), k + ' never expires');
+  const count = async () => (await rows('select (select count(*) from motu.claims) + (select count(*) from motu.repeats) + (select count(*) from motu.limits) as n'))[0].n;
+  assert.ok(await count() >= 8);
+  await fake.sql.exec(`update motu.claims set expires = expires - interval '366 days'; update motu.repeats set expires = expires - interval '366 days';
+    update motu.limits set expires = expires - interval '366 days'`);
+  delete require.cache[API];
+  await require(API).tidy();
+  assert.equal(await count(), 0, 'every hash expires');
+  assert.equal((await rows('select * from motu.theories')).length, 1);
+});
+
+test('expired claims and limits no longer count, even before they are cleared out', async (t) => {
+  const s = await start(t);
+  const ada = person();
+  const idea = { q: Q, idea: IDEA };
+  await s.send(ada, { action: 'back', ...idea });
+  await fake.sql.exec(`update motu.claims set expires = now() - interval '1 second'`);
+  assert.equal((await s.send(ada, { action: 'unback', ...idea })).body.already, true);
+  assert.equal((await s.send(ada, { action: 'back', ...idea })).body.backs, 2);
+});
+
+test('taking back a backing does not free an address somebody else is using by then', async (t) => {
+  const s = await start(t);
+  const ada = person();
+  const eve = { ...person(), ip: ada.ip };
+  const idea = { q: Q, idea: IDEA };
+  await s.send(ada, { action: 'back', ...idea });
+  await fake.sql.exec(`update motu.claims set expires = now() - interval '1 second' where expires < now() + interval '40 days'`);
+  assert.equal((await s.send(eve, { action: 'back', ...idea })).body.backs, 2);
+  assert.equal((await s.send(ada, { action: 'unback', ...idea })).body.backs, 1);
+  refused(await s.send({ ...person(), ip: ada.ip }, { action: 'back', ...idea }), 409, 'address_backed');
+});
+
+test('the publishable key opens nothing', async () => {
+  const names = await rows(`select proname, pronargs from pg_proc where pronamespace = 'public'::regnamespace and proname like 'motu%'`);
+  assert.equal(names.length, 11);
+  const [{ open }] = await rows(`select count(*)::int as open from pg_proc p, (values ('anon'), ('authenticated')) as r (who)
+    where p.proname like 'motu%' and has_function_privilege(r.who, p.oid, 'execute')`);
+  assert.equal(open, 0);
+  const [{ seen }] = await rows(`select count(*)::int as seen from (values ('anon'), ('authenticated'), ('service_role')) as r (who) where has_schema_privilege(r.who, 'motu', 'usage')`);
+  assert.equal(seen, 0);
+  const [{ bare }] = await rows(`select count(*)::int as bare from pg_class where relnamespace = 'motu'::regnamespace and relkind = 'r' and not relrowsecurity`);
+  assert.equal(bare, 0);
+});
+
+test('running the script again keeps what is there', async (t) => {
+  const s = await start(t);
+  await s.post(person());
+  await fake.sql.exec(readFileSync(new URL('../supabase/setup.sql', import.meta.url), 'utf8'));
+  assert.equal((await s.get('?q=' + Q)).body.total, 1);
 });
 
 test('requests from elsewhere, and odd requests, are refused', async (t) => {
@@ -468,11 +531,11 @@ test('reading stays cheap', async (t) => {
     assert.equal((await s.get(query)).status, 200);
     return s.fake.calls.length - before;
   };
-  assert.equal(await cost('?q=' + Q2), 2, 'an empty mystery');
+  assert.equal(await cost('?q=' + Q2), 1, 'an empty mystery');
   await s.post(person());
-  assert.equal(await cost('?q=' + Q), 3, 'a mystery with theories');
+  assert.equal(await cost('?q=' + Q), 1, 'a mystery with theories');
   assert.equal(await cost('?q=' + Q), 0, 'asked again at once');
-  assert.equal(await cost('?popular=1'), 4);
+  assert.equal(await cost('?popular=1'), 1);
 });
 
 test('works with the body already read, as Vercel does it', async (t) => {
