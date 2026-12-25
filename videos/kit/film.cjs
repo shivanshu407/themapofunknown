@@ -14,12 +14,14 @@
  *   site.roll(seconds)                         let the site run and film it
  *   site.tap(selector)   site.scrollTo(px, seconds)   site.drag([[x, y], ...], seconds)   site.page (Playwright)
  *   site.open('eels')                          fly to a mystery
- * opts: { out: 'x.mp4', fps: 30, width: 432, path: '/?map', hide: true|false|'css selectors', base: 'http://localhost:3100', css: '' }
+ * opts: { out: 'x.mp4' (a film) or 'folder/' (one JPEG a frame, 00000.jpg on, to draw under captions with canvas.cjs), fps: 30, width: 432, path: '/?map', hide: true|false|'css selectors', base: 'http://localhost:3100', css: '' }
  *   width 360 to 432 gives the phone layout with big type; 1080 gives a wide view with small type. Output is always 1080x1920.
  * Environment, for a computer with a graphics card: FILM_GPU=1 draws with the card instead of in software, FILM_CHANNEL=msedge or chrome uses an installed browser.
  */
 const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
+const fs = require('node:fs'), path = require('node:path');
+const { H264, TO709 } = require('./canvas.cjs');
 const once = (e, n) => new Promise((r) => e.once(n, r));
 const BARE = '.hud, #panel, #labels, #hint, #welcome, #trail, #skip, #compass, #tools, #foot, #bar, #depth { display: none !important; }';
 
@@ -28,10 +30,11 @@ async function start(o) {
   const browser = await chromium.launch({ channel: process.env.FILM_CHANNEL || undefined, args: [...(process.env.FILM_GPU ? ['--use-angle=default', '--ignore-gpu-blocklist', '--enable-gpu'] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader']), '--hide-scrollbars'] });
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1080 / w, hasTouch: w < 760, isMobile: w < 760, locale: 'en-GB' });
   const page = await ctx.newPage();
-  const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-', '-vf', 'scale=1080:1920:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'fast', '-crf', '14', '-movflags', '+faststart', o.out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const folder = o.out.endsWith('/'); if (folder) fs.mkdirSync(o.out, { recursive: true });
+  const ff = folder ? null : spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', String(fps), '-i', '-', '-vf', TO709, ...H264(fps), '-movflags', '+faststart', o.out], { stdio: ['pipe', 'inherit', 'inherit'] });
   let n = 0;
-  const frame = async () => { const b = await page.screenshot({ type: 'jpeg', quality: 95 }); if (!ff.stdin.write(b)) await once(ff.stdin, 'drain'); n++; };
-  const stop = async () => { ff.stdin.end(); await once(ff, 'close'); await browser.close(); return { file: o.out, frames: n, seconds: n / fps }; };
+  const frame = async () => { const b = await page.screenshot({ type: 'jpeg', quality: 95 }); if (folder) fs.writeFileSync(path.join(o.out, `${String(n).padStart(5, '0')}.jpg`), b); else if (!ff.stdin.write(b)) await once(ff.stdin, 'drain'); n++; };
+  const stop = async () => { if (ff) { ff.stdin.end(); await once(ff, 'close'); } await browser.close(); return { file: o.out, frames: n, seconds: n / fps }; };
   const css = () => page.addStyleTag({ content: '/**/' + (o.hide === true ? BARE : typeof o.hide === 'string' ? `${o.hide} { display: none !important; }` : '') + (o.css ?? '') });
   return { page, fps, frame, stop, css, base: o.base ?? 'http://localhost:3100', w, h };
 }

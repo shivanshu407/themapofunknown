@@ -22,6 +22,8 @@ The split is there to find out which side is faster. The laptop's five need no F
 ## To carry on
 1. Take one film each. A script is complete alone: shots, words, voice lines with measured times, sound, numbers, sources, a list of checks, and production notes at the end.
 2. Run everything from the top folder of this repository. The tools are in `videos/kit/`:
+   - `canvas.cjs` turns a page that draws one frame at a time into a film, stills or a contact sheet. `kit.js` has small helpers for such pages.
+   - `finish.py` puts the sound on, sets the loudness, checks the file and makes contact sheets.
    - `film.cjs` films the site in portrait, frame by frame. `FILM_GPU=1` and `FILM_CHANNEL=msedge` are for a computer with a graphics card and have not been tried.
    - `say.py` makes the voice (Kokoro, free, local) and measures every line.
    - `music-box/` is the finished tune for film 10, with a rough mix. `weigh-it/` is the galaxy and the string sound for film 06.
