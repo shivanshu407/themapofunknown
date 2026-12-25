@@ -26,7 +26,10 @@ function serve(assets) {
   const s = http.createServer((q, r) => {
     const p = decodeURIComponent(new URL(q.url, 'http://x').pathname), top = assets && p.startsWith('/assets/') ? path.resolve(assets) : ROOT;
     const f = path.join(top, top === ROOT ? p : p.slice(7));
-    if (!f.startsWith(top + path.sep) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
+    if (!f.startsWith(top + path.sep) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) {
+      if (p !== '/favicon.ico') console.error(`page: ${p} is missing${/^\/(node_modules|src\/generated)\//.test(p) ? '. Run npm ci and npm run build first.' : ''}`);
+      r.writeHead(404); return r.end();
+    }
     r.writeHead(200, { 'content-type': TYPES[path.extname(f)] ?? 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
   });
   return new Promise((ok) => s.listen(0, '127.0.0.1', () => ok(s)));

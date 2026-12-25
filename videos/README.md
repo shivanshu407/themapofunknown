@@ -22,7 +22,7 @@ The times are from a cloud machine with four processor cores and no graphics car
 The title and caption to post with each film are under "Post" in its script. Switch on the "AI-generated" label when posting.
 
 ## To make or change a film
-1. Build the site and run it at http://localhost:3100: `node scripts/dev-server.mjs dist 3100`.
+1. Run `npm ci` and `npm run build`. The films take their fonts and the map from them. Then run the site at http://localhost:3100: `node scripts/dev-server.mjs dist 3100`.
 2. From the top folder of this repository run `videos/films/<name>/make.sh`. It makes everything from nothing: voice, footage of the site, picture, sound and cover. The finished film and its cover land in `videos/final/`, which git ignores. The top of each `make.sh` says how to redo only a part.
 3. It needs Node with Playwright, ffmpeg, FluidSynth with `FluidR3_GM.sf2`, and a Python with numpy, scipy, soundfile, mido, pillow and Kokoro (`~/tts/bin/python` unless told otherwise).
 4. Do not post any film. That is the owner's to do.
