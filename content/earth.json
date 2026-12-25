@@ -1,0 +1,1164 @@
+{
+  "questions": [
+    {
+      "id": "earthquakes",
+      "field": "earth",
+      "name": "Earthquake Prediction",
+      "question": "Can anyone say when the next big earthquake will strike?",
+      "status": "open",
+      "asked": {
+        "year": 1880,
+        "approx": true,
+        "who": "John Milne, starting a science of earthquakes in Japan after a shock hit Yokohama"
+      },
+      "scene": "Parkfield, California, lies on the San Andreas fault. Its moderate earthquakes had come round so regularly that in 1985 government seismologists put a limit on the next one: before 1993. They packed the valley with instruments and waited. The ground broke on 28 September 2004, and the instruments saw nothing obvious coming.",
+      "known": "Forecasting works. Faults load slowly and slip suddenly, so geologists can give odds over decades. The US Geological Survey put the chance of a magnitude 6.7 or larger earthquake in the San Francisco Bay region between 2014 and 2043 at 72 per cent. It also issues odds for aftershocks as a matter of routine. Prediction is a bolder claim. It names a time, a place and a size in advance, and nobody has ever done that reliably.",
+      "unknown": "Researchers disagree about whether great earthquakes differ from tiny ones in their first moments. If the few that grow are merely lucky, there is no early sign to find. In 2023 Quentin Bletery and Jean-Mathieu Nocquet combined satellite positioning records from 90 large earthquakes and saw slip speeding up for about two hours beforehand. Critics found that the curve vanishes once noise shared between stations is removed. The pair replied in 2025 that the filter may erase real signals too, but granted that theirs is unproved.",
+      "ideas": [
+        {
+          "id": "slow-start",
+          "name": "A slow start",
+          "text": "Big earthquakes begin with a patch of fault that slides quietly, then faster. Faults in the laboratory do this. The trouble is catching it outdoors: the instruments packed around Parkfield in 2004 recorded no obvious sign."
+        },
+        {
+          "id": "cascade",
+          "name": "A cascade",
+          "text": "Every earthquake starts small, and a few keep setting off the next patch until a long stretch goes. That explains why big ones give no clear signal. It sits awkwardly with the foreshocks that do precede some large earthquakes, though these are recognised only afterwards."
+        },
+        {
+          "id": "hidden-patterns",
+          "name": "Patterns in the noise",
+          "text": "Machine learning can time slips on laboratory faults from the faint sounds they make, lately on metre-scale faults. Real faults may wait centuries between great earthquakes, so there are very few examples to learn from."
+        }
+      ],
+      "settle": "Predictions published in advance, scored against ordinary statistical forecasts, and right far more often over many large earthquakes. Sensors on a fault as it fails would show whether the slow start is real. If size is settled only mid-rupture, no earlier sign could reveal it.",
+      "next": null,
+      "working": [
+        {
+          "who": "ETH Zurich, deep underground laboratory",
+          "what": "Set off some 8,000 tiny earthquakes along a chosen fault deep under the Swiss Alps.",
+          "url": "https://www.preventionweb.net/news/deep-beneath-swiss-alps-researchers-trigger-8000-tiny-quakes-controlled-test"
+        },
+        {
+          "who": "Kyoto University",
+          "what": "Teaches machines to predict slips on metre-scale laboratory faults.",
+          "url": "https://www.kyoto-u.ac.jp/en/research-news/2025-11-20"
+        },
+        {
+          "who": "US Geological Survey",
+          "what": "Publishes running odds of aftershocks following significant earthquakes.",
+          "url": "https://earthquake.usgs.gov/data/oaf/overview.php"
+        }
+      ],
+      "help": [
+        {
+          "what": "Report any shaking you feel to Did You Feel It?, which turns thousands of reports into maps of how hard the ground moved.",
+          "url": "https://earthquake.usgs.gov/earthquakes/dyfi/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Implications for prediction and hazard assessment from the 2004 Parkfield earthquake",
+          "by": "Bakun et al., Nature",
+          "year": 2005,
+          "url": "https://doi.org/10.1038/NATURE04067"
+        },
+        {
+          "title": "The Parkfield, California, earthquake prediction experiment",
+          "by": "Bakun and Lindh, Science, hosted by USGS",
+          "year": 1985,
+          "url": "https://earthquake.usgs.gov/learn/parkfield/bakunLindh85.html"
+        },
+        {
+          "title": "Earthquake outlook for the San Francisco Bay region 2014-2043",
+          "by": "US Geological Survey",
+          "year": 2016,
+          "url": "https://pubs.usgs.gov/publication/fs20163020"
+        },
+        {
+          "title": "Do large earthquakes start with a precursory phase of slow slip?",
+          "by": "Bletery and Nocquet, Seismica",
+          "year": 2025,
+          "url": "https://seismica.library.mcgill.ca/article/view/1383"
+        },
+        {
+          "title": "Earthquake precursors? Not so fast",
+          "by": "Hubbard and Bradley, Earthquake Insights",
+          "year": 2023,
+          "url": "https://earthquakeinsights.substack.com/p/earthquake-precursors-not-so-fast"
+        }
+      ],
+      "doors": [
+        {
+          "to": "plate-tectonics",
+          "why": "Moving plates load the faults that break. Knowing how that motion began, and why Earth has it while Venus seems not to, would help explain why strain here gathers along narrow faults and fails in earthquakes."
+        },
+        {
+          "to": "inner-core",
+          "why": "Earthquakes that repeat almost identically, years apart, are the best clock anyone has for the turning of the inner core. Understanding why some faults repeat themselves would help with timing the next shock and with timing the core."
+        },
+        {
+          "to": "fast-radio-bursts",
+          "why": "Repeating fast radio bursts come with aftershocks that follow earthquake-like statistics, according to a 2023 study from Tokyo. If the crusts of neutron stars crack as faults do, a rule learned from either kind of quake could apply to both."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "earths-water",
+      "field": "earth",
+      "name": "Earth's Water",
+      "question": "Where did Earth's oceans come from?",
+      "status": "open",
+      "asked": {
+        "year": 1951,
+        "approx": true,
+        "who": "William Rubey, in 'Geologic history of sea water: an attempt to state the problem'"
+      },
+      "scene": "The Rosetta spacecraft sampled the gas streaming off comet 67P and weighed its water, molecule by molecule. Comets were a favourite explanation for our oceans. This water did not match: the first reading had more than three times as much heavy hydrogen as the sea. The search moved closer to home.",
+      "known": "Hydrogen comes in a light and a heavy form, and the ratio works like a postmark. In 2020 a French team found that enstatite chondrites, dry-looking meteorites made of much the same stuff as Earth, hold so much hydrogen that an Earth built of them would have at least three oceans' worth of water, with nearly the right postmark. In 2025 an Oxford group showed that hydrogen in one such meteorite is native to the rock. Comets are back too: the water of comet 12P matches the sea, within the errors.",
+      "unknown": "Being able to supply the water is different from having done it. Earth assembled hot, out of collisions, and nobody can say how much hydrogen survived, sank into the core or boiled away. A 2026 study of lunar soil suggests that meteorites arriving in the past four billion years brought only a fraction of an ocean, which closes one easy way out. The ratio in today's sea is a blend, and several recipes give it.",
+      "ideas": [
+        {
+          "id": "built-in",
+          "name": "Built in",
+          "text": "Earth's own building blocks carried the hydrogen. Enstatite chondrites hold plenty, in nearly the right ratio. The trouble is keeping it through a molten childhood and the impact thought to have made the Moon."
+        },
+        {
+          "id": "wet-asteroids",
+          "name": "Wet asteroids",
+          "text": "Water-rich asteroids from farther out struck the young Earth. Their water resembles the sea's, and a few per cent of Earth's mass in them could hold several oceans. They had to come early, because lunar soil points to few late arrivals."
+        },
+        {
+          "id": "made-here",
+          "name": "Made on the spot",
+          "text": "The bodies that built Earth wore hydrogen atmospheres, which reacted with oxygen in molten rock to make water. Calculations suggest that this could have filled the oceans. It needs those bodies to have grown large before the gas around the young Sun cleared."
+        },
+        {
+          "id": "comets",
+          "name": "Comets",
+          "text": "Ice came in from the outer solar system. Comet 12P has the right water, and a 2024 reanalysis shrank the mismatch in 67P. The average comet still has about twice the sea's share of heavy hydrogen, and other gases limit comets to a few per cent."
+        }
+      ],
+      "settle": "Hydrogen ratios from rock that has stayed deep since Earth formed, set beside clean samples from asteroids, comets and icy bodies in the asteroid belt. Early Earth may have mixed its sources so thoroughly that only rough proportions can be recovered.",
+      "next": {
+        "when": "mid-2030s",
+        "what": "China's Tianwen-2, which sampled an asteroid in December 2026, is due to reach 311P, a comet in the asteroid belt.",
+        "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
+      },
+      "working": [
+        {
+          "who": "University of Oxford, Earth Sciences",
+          "what": "Tracks where hydrogen sits inside meteorites that resemble Earth's raw material.",
+          "url": "https://www.ox.ac.uk/news/2025-04-16-scientists-find-evidence-overturns-theories-origin-water-earth"
+        },
+        {
+          "who": "NASA astromaterials researchers, Houston",
+          "what": "Read lunar soil as a record of how much meteorite material has fallen here.",
+          "url": "https://science.nasa.gov/science-research/astromaterials/nasa-finds-lunar-regolith-limits-meteorites-as-source-of-earths-water"
+        },
+        {
+          "who": "University of New Mexico",
+          "what": "Tests how a growing Earth could have made water from rock and hydrogen.",
+          "url": "https://news.unm.edu/news/unm-research-suggests-earth-may-have-formed-much-of-its-water-as-the-planet-grew"
+        }
+      ],
+      "help": [
+        {
+          "what": "Run a fireball camera in the UK, and help to find the next meteorite that lands there.",
+          "url": "https://ukfall.org.uk/get-a-camera/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Origin of Water in the Terrestrial Planets: Insights from Meteorite Data and Planet Formation Models",
+          "by": "Izidoro and Piani, Elements, on arXiv",
+          "year": 2022,
+          "url": "https://arxiv.org/abs/2302.02674"
+        },
+        {
+          "title": "Scientists find evidence that overturns theories of the origin of water on Earth",
+          "by": "University of Oxford",
+          "year": 2025,
+          "url": "https://www.ox.ac.uk/news/2025-04-16-scientists-find-evidence-overturns-theories-origin-water-earth"
+        },
+        {
+          "title": "Constraints on the impactor flux to the Earth-Moon system from oxygen isotopes of the lunar regolith",
+          "by": "Gargano et al., PNAS",
+          "year": 2026,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41557800/"
+        },
+        {
+          "title": "A D/H Ratio Consistent with Earth's Water in Halley-type Comet 12P from ALMA HDO Mapping",
+          "by": "Cordiner et al., Nature Astronomy, on arXiv",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2508.05925"
+        },
+        {
+          "title": "The origins and concentrations of water, carbon, nitrogen and noble gases on Earth",
+          "by": "Marty, Earth and Planetary Science Letters, on arXiv",
+          "year": 2012,
+          "url": "https://arxiv.org/abs/1405.6336"
+        }
+      ],
+      "doors": [
+        {
+          "to": "moon-origin",
+          "why": "If Earth was already wet when the Moon-forming impact struck, its water had to survive a collision that melted much of the planet. If that impact delivered the water, the Moon and the oceans share one origin."
+        },
+        {
+          "to": "plate-tectonics",
+          "why": "Water weakens rock and helps plates bend and sink. If Earth was wet from the start, its plates could have begun moving early. If the water came late, perhaps the plates did too."
+        },
+        {
+          "to": "origin-of-life",
+          "why": "If Earth's water was built in, seas could have formed as soon as the crust cooled, giving chemistry longer to arrive at living cells. A late delivery would shorten the time in which life had to begin."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "If rocky planets inherit or make water as they grow, seas should be common around other stars. If Earth's came from a chance bombardment, living worlds could be rarer, which bears directly on whether we have company."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "plate-tectonics",
+      "field": "earth",
+      "name": "Plate Tectonics",
+      "question": "When and why did Earth's plates begin to move?",
+      "status": "open",
+      "asked": {
+        "year": 1973,
+        "approx": true,
+        "who": "Kevin Burke and John Dewey, tracing plate motions back into the Precambrian"
+      },
+      "scene": "In the Pilbara, a hot red corner of Western Australia, lava set 3.48 billion years ago with tiny magnetic grains inside it, each frozen in line with the Earth's field. In March 2026 a team led from Harvard read the grains like old compasses and reported that the ground had travelled.",
+      "known": "Earth's outer shell is broken into plates that move a few centimetres a year. They sink at trenches and carry old sea floor back into the mantle, so almost all the ocean floor is young. Venus is nearly Earth's twin in size, yet no network of plates has been found there, or on any other planet. The Pilbara lavas suggest crust already shifting 3.48 billion years ago, while a block now in South Africa barely moved. South African zircon crystals from 3.8 billion years ago carry chemical hints that sinking had begun.",
+      "unknown": "Two blocks that move differently are a start. Plate tectonics means a connected global network, and rocks that old survive only in scraps. The scraps also disagree: magnetism sealed in zircons from South Africa and Western Australia suggests that neither place drifted between 3.9 and 3.4 billion years ago. The beginning is a physics problem as well. Sinking slabs drive the plates today, so something else had to start the first one.",
+      "ideas": [
+        {
+          "id": "early-gradual",
+          "name": "Early and gradual",
+          "text": "Zircons from 3.8 billion years ago and crust drifting by 3.48 billion years ago point to an early start that slowly spread. The evidence comes from very few places, and sinking can leave the same traces without any plates."
+        },
+        {
+          "id": "late-arrival",
+          "name": "A late arrival",
+          "text": "Rocks made by cold, deep, modern-style sinking become common only in roughly the last billion years. The doubt is survival: a hotter early Earth would have made different rocks, and nobody can tell how many older examples were lost."
+        },
+        {
+          "id": "plume",
+          "name": "Cracked by a plume",
+          "text": "A column of hot rock breaks the outer shell and the broken edge sinks, starting the first trench. Computer models manage it, and trenches around some round scars on Venus look the part. Other models make similar scars with no sinking plate at all."
+        }
+      ],
+      "settle": "Magnetic records from many more blocks of crust of the same age, each moving its own way, would show a true network. Fresh radar maps of Venus could show whether plumes start trenches today. A single starting date may not exist.",
+      "next": {
+        "when": "early 2030s",
+        "what": "ESA's EnVision is due to launch for Venus, with a European radar to replace one NASA withdrew in 2026.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862569"
+      },
+      "working": [
+        {
+          "who": "Harvard palaeomagnetism group",
+          "what": "Reads ancient motion from magnetism locked in Australian and South African rocks.",
+          "url": "https://news.harvard.edu/gazette/story/2026/03/a-world-shifting-moment-literally"
+        },
+        {
+          "who": "Researchers reworking NASA Magellan data",
+          "what": "Find signs of rising hot rock beneath 52 of the round scars on Venus.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12077499"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Paleomagnetic detection of relative plate motions and an infrequently reversing core dynamo at 3.5 Ga",
+          "by": "Brenner et al., Science",
+          "year": 2026,
+          "url": "https://www.science.org/doi/10.1126/science.adw9250"
+        },
+        {
+          "title": "Earth's continental plates were moving 3.48 billion years ago",
+          "by": "Science News",
+          "year": 2026,
+          "url": "https://www.sciencenews.org/article/earth-tectonic-plates-earliest-evidence"
+        },
+        {
+          "title": "Contemporaneous mobile- and stagnant-lid tectonics on the Hadean Earth",
+          "by": "Valley et al., Nature",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916489"
+        },
+        {
+          "title": "Hadaean to Palaeoarchaean stagnant-lid tectonics revealed by zircon magnetism",
+          "by": "Tarduno et al., Nature",
+          "year": 2023,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10266976"
+        },
+        {
+          "title": "The importance of continents, oceans and plate tectonics for the evolution of complex life",
+          "by": "Stern and Gerya, Scientific Reports",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11015018"
+        }
+      ],
+      "doors": [
+        {
+          "to": "inner-core",
+          "why": "Sinking plates chill the bottom of the mantle and draw heat out of the core, which helps to drive Earth's magnetic field and to freeze its centre. The date the plates began moving therefore bears on when the inner core could start to grow."
+        },
+        {
+          "to": "earths-water",
+          "why": "Water seems to help plates bend and to keep them sinking. If Earth's oceans were there from the beginning, the plates could have started early. If the oceans came later, the first trench may have had to wait for them."
+        },
+        {
+          "to": "great-unconformity",
+          "why": "When plates collide they raise mountains, and rain and ice wear them down. If moving plates caused the great gap in the rock record, then the gap is also a record of which continents were colliding or splitting, and when."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "Moving plates recycle carbon between air and rock, which may have kept Earth's climate mild. If plates need a rare accident to get going, and if life-bearing worlds cannot manage without them, such worlds could be rare too."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "inner-core",
+      "field": "earth",
+      "name": "The Inner Core",
+      "question": "What is Earth's inner core doing, and how old is it?",
+      "status": "open",
+      "asked": {
+        "year": 1936,
+        "approx": false,
+        "who": "Inge Lehmann, explaining earthquake waves that arrived where none should"
+      },
+      "scene": "Inge Lehmann kept her earthquake records on cards in old oatmeal boxes. In 1929 a large earthquake shook New Zealand, and waves turned up at stations that Earth's liquid core should have shielded. In 1936 the Danish seismologist gave her explanation: something at the very centre was bouncing them back.",
+      "known": "At the centre is a ball of mostly solid iron, floating in a shell of liquid metal. Earthquakes that repeat almost exactly act as its stopwatch. Comparing them from 1991 to 2023, a 2024 study found that the inner core turned slightly faster than the rest of the planet from 2003 to 2008, then went back along the same path, two to three times more slowly. In 2025 some of the same researchers reported that its surface may be changing shape as well.",
+      "unknown": "The differences between the waves are tiny, and either turning or a reshaping of the surface can produce them. Research groups have read similar records as a swing lasting about seventy years, as much shorter swings, and as no regular rhythm at all. The age is just as unsettled. Pure iron needs deep chilling before it starts to freeze, deeper than the present core seems to allow, so how the first crystal formed is a puzzle in its own right.",
+      "ideas": [
+        {
+          "id": "slow-swing",
+          "name": "A slow swing",
+          "text": "The gravity of the lumpy mantle pulls the inner core back and forth. A 2023 study found a cycle of about seventy years that matches changes in the length of the day. Good earthquake records do not yet cover one full cycle."
+        },
+        {
+          "id": "restless-surface",
+          "name": "A restless surface",
+          "text": "The outermost layer is near melting, and the liquid iron above it can push it about. Some waves change in ways that turning cannot explain. Telling the two apart depends on a small number of well-placed earthquakes."
+        },
+        {
+          "id": "late-birth",
+          "name": "A late birth",
+          "text": "The solid core may be young. Rocks about 565 million years old record a magnetic field close to collapse, as if the core were short of power until freezing began. Good readings are sparse, and some geologists have put the start over a billion years ago."
+        }
+      ],
+      "settle": "Another decade or two of matching earthquakes, recorded by dense arrays, would show whether the motion repeats. The age needs old magnetic rocks and laboratory measurements of how well hot, squeezed iron conducts heat to agree on one date.",
+      "next": null,
+      "working": [
+        {
+          "who": "University of Southern California",
+          "what": "Compares repeating South Atlantic earthquakes to separate turning from changes at the surface.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11236701"
+        },
+        {
+          "who": "Peking University",
+          "what": "Traces the rotation back through decades of recordings.",
+          "url": "https://link.springer.com/article/10.1038/s41561-022-01112-z"
+        },
+        {
+          "who": "University of Leeds and partners",
+          "what": "Calculate which mixture of elements would have let the core begin to freeze.",
+          "url": "https://environment.leeds.ac.uk/see/news/article/5991/hidden-chemistry-of-earth-s-core-revealed-by-how-it-froze"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Inner core backtracking by seismic waveform change reversals",
+          "by": "Wang et al., Nature",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11236701"
+        },
+        {
+          "title": "Earth's inner core is less solid than previously thought",
+          "by": "University of Southern California",
+          "year": 2025,
+          "url": "https://today.usc.edu/earths-inner-core-is-less-solid-than-previously-thought/"
+        },
+        {
+          "title": "Multidecadal variation of the Earth's inner-core rotation",
+          "by": "Yang and Song, Nature Geoscience",
+          "year": 2023,
+          "url": "https://link.springer.com/article/10.1038/s41561-022-01112-z"
+        },
+        {
+          "title": "Early Cambrian renewal of the geodynamo and the origin of inner core structure",
+          "by": "Zhou et al., Nature Communications",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9296475"
+        },
+        {
+          "title": "Inge Lehmann: Discoverer of the Earth's Inner Core",
+          "by": "American Museum of Natural History",
+          "year": 2000,
+          "url": "https://www.amnh.org/learn-teach/curriculum-collections/earth-inside-and-out/inge-lehmann-discoverer-of-the-earth-s-inner-core"
+        }
+      ],
+      "doors": [
+        {
+          "to": "earthquakes",
+          "why": "The inner core is seen mainly through earthquake waves that cross the whole planet. Faults that rupture in the same way every few years make the comparison possible, so progress on why earthquakes repeat sharpens the view of the core."
+        },
+        {
+          "to": "plate-tectonics",
+          "why": "Cold plates sinking to the base of the mantle control how fast the core loses heat. Fix when plates began to sink and you narrow down when the inner core could first have frozen; fix the core's age and you test the plates."
+        },
+        {
+          "to": "cambrian-explosion",
+          "why": "Some geologists link a near-collapse of Earth's magnetic field about 565 million years ago to a core with no solid centre yet. If they are right, the inner core began to freeze soon afterwards, and the field recovered while animals were spreading through the seas."
+        },
+        {
+          "to": "animal-navigation",
+          "why": "Birds and turtles steer by a magnetic field that the growing inner core now helps to power. If the core froze late, that field was once weak and unsteady, and animals can have relied on it only since it recovered."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "ball-lightning",
+      "field": "earth",
+      "name": "Ball Lightning",
+      "question": "What is ball lightning, and is it one thing?",
+      "status": "open",
+      "asked": {
+        "year": 1838,
+        "approx": true,
+        "who": "François Arago, collecting eyewitness reports in his essay on thunder"
+      },
+      "scene": "On the night of 23 July 2012, researchers from Lanzhou were recording ordinary lightning on the Qinghai Plateau when a bolt struck the ground 0.9 kilometres away and something stayed behind. A glowing ball about five metres across slid sideways and was gone in under two seconds. Their cameras were fitted with spectrographs, so its light was split into colours.",
+      "known": "The light carried the signatures of silicon, iron and calcium, ordinary elements of soil, and they glowed for the whole life of the ball. It seems to be the first spectrum ever taken of ball lightning. Nearly everything else comes from witnesses, whose stories François Arago was already gathering in 1838. They tend to agree on a sphere that drifts, lasts for seconds and vanishes quietly or with a bang. Some put it indoors, or passing through a window.",
+      "unknown": "A ball of hot air should cool and rise almost at once. Something has to feed the glow or trap it, and no laboratory ball has combined the lifetime, the drift and the indifference to walls. One spectrum cannot say whether every report describes the same thing. A blue orb filmed near Rich Valley, Alberta, in July 2025 may have been ball lightning or an arc on a power line, and the video alone cannot say which.",
+      "ideas": [
+        {
+          "id": "burning-soil",
+          "name": "Burning soil",
+          "text": "Lightning vaporises the ground, and a cloud of hot silicon burns slowly in the air. The Qinghai spectrum fits. Balls reported inside aircraft and houses, with no soil to burn, do not."
+        },
+        {
+          "id": "microwave-bubble",
+          "name": "A microwave bubble",
+          "text": "A strike traps intense microwaves inside a shell of glowing gas, which could pass through glass. That covers many of the odder reports. Nobody has recorded the microwaves or made such a ball."
+        },
+        {
+          "id": "made-in-the-brain",
+          "name": "Made in the eye or brain",
+          "text": "The magnetic pulse of very close lightning could make a person see a glowing blob, as magnetic coils do in laboratories. After correcting their sums, its proposers think the eye likelier than the brain. Cameras, and several people describing one object, do not fit."
+        }
+      ],
+      "settle": "A second capture with more instruments: a spectrum, fast video, and radio and magnetic sensors all on the same ball. Or a laboratory ball that lives for several seconds after its power is switched off.",
+      "next": null,
+      "working": [
+        {
+          "who": "New Mexico Tech, Richard Sonnenfeld",
+          "what": "Collects dated, located sightings so that they can be matched with lightning and radar records.",
+          "url": "https://kestrel.nmt.edu/~rsonnenf/BL/"
+        },
+        {
+          "who": "Texas State University, Karl Stephan",
+          "what": "Studies photos and videos of possible sightings, and weeds out power-line arcs and camera glare.",
+          "url": "https://news.txst.edu/research-and-innovation/2026/texas-state-researcher-explores-ball-lightning.html"
+        }
+      ],
+      "help": [
+        {
+          "what": "If you have ever seen ball lightning, file a report on the New Mexico Tech site.",
+          "url": "https://kestrel.nmt.edu/~rsonnenf/BL/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Observation of the optical and spectral characteristics of ball lightning",
+          "by": "Cen, Yuan and Xue, Physical Review Letters",
+          "year": 2014,
+          "url": "https://fisherp.mit.edu/wp-content/uploads/2020/04/PhysRevLett.112.035001.pdf"
+        },
+        {
+          "title": "First Spectrum of Ball Lightning",
+          "by": "Philip Ball, Physics (American Physical Society)",
+          "year": 2014,
+          "url": "https://physics.aps.org/articles/v7/5"
+        },
+        {
+          "title": "Relativistic-microwave theory of ball lightning",
+          "by": "Wu, Scientific Reports",
+          "year": 2016,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916449"
+        },
+        {
+          "title": "Transcranial stimulability of phosphenes by long lightning electromagnetic pulses",
+          "by": "Peer and Kendl, Physics Letters A, with erratum",
+          "year": 2010,
+          "url": "https://arxiv.org/abs/1005.1153"
+        },
+        {
+          "title": "Possible ball lightning observed during thunderstorm near Rich Valley, Alberta",
+          "by": "The Watchers",
+          "year": 2025,
+          "url": "https://watchers.news/2025/07/10/possible-rare-ball-lightning-captured-camera-alberta-canada/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "milky-seas",
+          "why": "Both began as stories from witnesses who were hard to believe. Satellites turned the glowing sea into something that can be measured. Ball lightning still waits for its equivalent, and the milky sea shows how quickly doubt fades once an instrument is watching."
+        },
+        {
+          "to": "hard-problem",
+          "why": "If a magnetic pulse from lightning can stir the eye or brain into seeing a glowing sphere, then some ball lightning is an experience with nothing in front of it. Why such nerve activity should look like anything at all is the hard problem of consciousness."
+        },
+        {
+          "to": "earthquakes",
+          "why": "Strange lights are also reported around some earthquakes, and some researchers blame electric charge released by stressed rock. If that is real, one relative of ball lightning needs no thunderstorm, and a few earthquakes may give a visible sign before they strike."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "moon-origin",
+      "field": "earth",
+      "name": "Birth of the Moon",
+      "question": "How was the Moon made?",
+      "status": "open",
+      "asked": {
+        "year": 1879,
+        "approx": true,
+        "who": "George Darwin, who proposed it was flung off by a fast-spinning Earth"
+      },
+      "scene": "Timo Hopp's team took fifteen rocks from Earth and six Moon samples carried home by Apollo, and compared the iron in them with extreme care. If another world had struck Earth and left its wreckage in orbit, the Moon's iron ought to bear a foreign stamp. In 2025 they reported that none could be found.",
+      "known": "Most researchers agree on the outline. About 4.5 billion years ago a young planet, now called Theia, ran into the growing Earth, and the wreckage gathered into the Moon. That explains why the Moon has so little iron at its centre, and may explain why it is short of easily boiled elements. The awkward part is its recipe. In oxygen, titanium and now iron, Moon rock and Earth rock are almost identical, far closer than Earth is to most meteorites.",
+      "unknown": "In the standard simulations, a glancing blow from a body the size of Mars builds a Moon that is 70 to 80 per cent Theia. The two should then differ, and they hardly do. One 2020 study did find a slight oxygen difference in some lunar rocks, and others dispute how much it means. Either Theia was made of the same material as Earth, or the crash blended everything, or the simulations have the physics wrong. Theia itself is gone.",
+      "ideas": [
+        {
+          "id": "twin-neighbours",
+          "name": "Twin neighbours",
+          "text": "Theia grew beside Earth out of similar material. The 2025 iron study favours this and places it nearer the Sun than Earth. It asks for a very close match, and models of planet growth have put the odds of one at only 5 to 10 per cent."
+        },
+        {
+          "id": "mixing-cloud",
+          "name": "A cloud that mixed",
+          "text": "A harder crash turns Earth into a swollen, spinning body of partly vaporised rock, and the Moon condenses from the blend. It explains the match. It also leaves the pair spinning too fast, and the excess must be lost somehow."
+        },
+        {
+          "id": "many-blows",
+          "name": "Many smaller blows",
+          "text": "Twenty or thirty lesser impacts each throw up a moonlet, and the moonlets merge. Many small hits average out to something like Earth. Getting them to join cleanly, again and again, is the weak step."
+        }
+      ],
+      "settle": "Rock from Venus would show whether neighbours share a recipe. If it matches Earth as closely as the Moon does, much of the puzzle goes away. Pristine rock from the Moon's mantle would test whether its deep interior matches too.",
+      "next": {
+        "when": "2028",
+        "what": "NASA aims to land two astronauts of Artemis IV near the lunar south pole, where they are to collect samples.",
+        "url": "https://www.nasa.gov/mission/artemis-iv/"
+      },
+      "working": [
+        {
+          "who": "Max Planck Institute for Solar System Research and University of Chicago",
+          "what": "Use traces of iron and other metals to work out where Theia formed.",
+          "url": "https://www.mps.mpg.de/theia-and-earth-were-neighbors"
+        },
+        {
+          "who": "University of Arizona",
+          "what": "Models how the strength of rock changes the Moon-forming impact.",
+          "url": "https://news.arizona.edu/news/soft-and-stretchy-or-rock-solid-new-modeling-study-sheds-light-how-earth-got-its-moon"
+        },
+        {
+          "who": "Southwest Research Institute",
+          "what": "Simulates new collision scenarios that could have made the Moon.",
+          "url": "https://www.swri.org/node/12948796"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "The Moon-forming impactor Theia originated from the inner Solar System",
+          "by": "Hopp et al., Science",
+          "year": 2025,
+          "url": "https://crimson.oca.eu/images/LAGRANGE/pages_perso/morby/hopp2025_science390.pdf"
+        },
+        {
+          "title": "Theia and Earth Were Neighbors",
+          "by": "Max Planck Institute for Solar System Research",
+          "year": 2025,
+          "url": "https://www.mps.mpg.de/theia-and-earth-were-neighbors"
+        },
+        {
+          "title": "Distinct oxygen isotope compositions of the Earth and Moon",
+          "by": "Cano, Sharp and Shearer, Nature Geoscience",
+          "year": 2020,
+          "url": "https://ui.adsabs.harvard.edu/abs/2020NatGe..13..270C"
+        },
+        {
+          "title": "Origin of the Moon",
+          "by": "Canup et al., arXiv",
+          "year": 2021,
+          "url": "https://arxiv.org/abs/2103.02045"
+        },
+        {
+          "title": "Oxygen isotope identity of the Earth and Moon with implications for the formation of the Moon and source of volatiles",
+          "by": "Fischer et al., PNAS",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11670184"
+        }
+      ],
+      "doors": [
+        {
+          "to": "earths-water",
+          "why": "The impact that made the Moon may have stripped water from Earth, or left enough to fill the seas. If Theia grew next door from the same material as Earth, it brought no new kind of water, and the oceans' source lies in what built them both."
+        },
+        {
+          "to": "plate-tectonics",
+          "why": "Two continent-sized lumps at the base of the mantle may be remains of Theia. If so, the crash that made the Moon may still be steering Earth's hot plumes, and may have helped to break the surface into plates."
+        },
+        {
+          "to": "origin-of-life",
+          "why": "The collision thought to have made the Moon would have melted Earth's surface, so nothing living could have come through it. The date of that crash sets the earliest moment from which life's beginning can be counted."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "A large moon steadies a planet's tilt and raises its tides. If moons like ours come only from rare collisions, and if life needs that help, both of which are uncertain, then Earth may have less company in the galaxy."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "planet-nine",
+      "field": "earth",
+      "name": "Planet Nine",
+      "question": "Is there another big planet beyond Neptune?",
+      "status": "disputed",
+      "asked": {
+        "year": 2014,
+        "approx": false,
+        "who": "Chad Trujillo and Scott Sheppard, noticing that the farthest orbits line up"
+      },
+      "scene": "In 2014 Chad Trujillo and Scott Sheppard reported an icy body, 2012 VP113, that never comes near Neptune, and noticed that the farthest known orbits shared an odd alignment. Two years later at Caltech, Konstantin Batygin and Mike Brown gave the suspected culprit a mass and an orbit. It has been known as Planet Nine ever since.",
+      "known": "Batygin and Brown put the odds of the alignment being chance at 0.007 per cent, and proposed a planet of at least ten Earth masses. By 2024 the estimate had shrunk to about 6.6 Earths, roughly 500 times as far from the Sun as we are. Three sky surveys have between them ruled out 78 per cent of the predicted hiding places. In 2026 the new Rubin Observatory turned up more than 1,000 new bodies beyond Neptune, one of them a candidate dwarf planet, and no ninth planet so far.",
+      "unknown": "The evidence is a small set of orbits, found by telescopes that look in some directions and seasons more than others. A 2021 analysis of three careful surveys found their objects consistent with no alignment at all. A 2026 study that allowed for uneven searching saw the alignment slip towards chance, from 2.7 to 1.9 sigma, as the sample grew from 21 objects to 25, mostly because of two newcomers, 2017 OF201 and 2023 KQ14. A warp elsewhere beyond Neptune hints at a different planet, smaller and nearer.",
+      "ideas": [
+        {
+          "id": "distant-giant",
+          "name": "A distant giant",
+          "text": "A planet several times Earth's mass shepherds the far orbits and tips some of them steeply on their sides, as is observed. Most of its predicted hiding places have now been searched without success."
+        },
+        {
+          "id": "smaller-world",
+          "name": "A smaller world",
+          "text": "A body smaller and nearer than Planet Nine could cause the warp in the outer Kuiper belt, the icy ring beyond Neptune, that a Princeton team reported in 2025. The signal rests on a few dozen objects and could still be chance."
+        },
+        {
+          "id": "no-planet",
+          "name": "No planet",
+          "text": "We see only far objects that swing close, in patches of sky we happen to search. That can fake a pattern, and surveys with well-measured blind spots found none. Defenders reply that those samples were too small to rule it out."
+        },
+        {
+          "id": "passing-star",
+          "name": "A passing star",
+          "text": "Another star swept close by long ago and stirred the orbits, with no planet needed. Simulations published in 2024 reproduce many of the strange orbits. The star is long gone, but counts of far-off bodies that orbit backwards could test the idea."
+        }
+      ],
+      "settle": "Rubin will photograph the southern sky repeatedly for ten years, deep enough to catch most versions of the planet as a slowly moving dot. A sighting ends the argument. Without one, dozens of new far orbits, fairly sampled, would decide it.",
+      "next": null,
+      "working": [
+        {
+          "who": "Vera C. Rubin Observatory, Chile",
+          "what": "Finds distant icy bodies in bulk as it repeatedly scans the southern sky.",
+          "url": "https://rubinobservatory.org/news/11000-new-asteroids"
+        },
+        {
+          "who": "Princeton University",
+          "what": "Measures how strongly the farthest orbits really line up, and in what plane they lie.",
+          "url": "https://arxiv.org/abs/2508.14156"
+        },
+        {
+          "who": "Kindai University, Japan",
+          "what": "Simulates a hidden planet of one to two Earth masses, which it calls Planet X2.",
+          "url": "https://arxiv.org/abs/2611.39197"
+        }
+      ],
+      "help": [
+        {
+          "what": "Search Rubin Observatory images for faint tails on small solar system bodies, with Rubin Comet Catchers.",
+          "url": "https://www.zooniverse.org/projects/orionnau/rubin-comet-catchers"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Evidence for a Distant Giant Planet in the Solar System",
+          "by": "Batygin and Brown, Astronomical Journal",
+          "year": 2016,
+          "url": "https://arxiv.org/abs/1601.05438"
+        },
+        {
+          "title": "A Pan-STARRS1 Search for Planet Nine",
+          "by": "Brown, Holman and Batygin, Astronomical Journal",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2401.17977"
+        },
+        {
+          "title": "No Evidence for Orbital Clustering in the Extreme Trans-Neptunian Objects",
+          "by": "Napier et al., Planetary Science Journal",
+          "year": 2021,
+          "url": "https://arxiv.org/abs/2102.05601"
+        },
+        {
+          "title": "Measuring Apsidal Clustering",
+          "by": "Siraj, Chyba and Tremaine, arXiv",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2604.25990"
+        },
+        {
+          "title": "Possible new dwarf planet in the solar system",
+          "by": "Sky & Telescope",
+          "year": 2026,
+          "url": "https://skyandtelescope.org/astronomy-news/possible-new-dwarf-planet-in-the-solar-system/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "dark-matter",
+          "why": "Two physicists proposed in 2019 that Planet Nine might be a small black hole left over from the big bang. If that were so, some of the universe's dark matter could be made of such objects, and a planet hunt would have found it."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "Planets between Earth and Neptune in size are the commonest kind found around other stars, and the Sun appears to have none. Finding one beyond Neptune would make our system look more ordinary, and remove one reason to think that a world like Earth needs unusual surroundings."
+        },
+        {
+          "to": "earths-water",
+          "why": "A large unseen planet would have stirred the icy bodies of the outer solar system since early times and sent some of them inwards. Anyone adding up the water that comets could have brought to Earth would then have to include it."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "great-unconformity",
+      "field": "earth",
+      "name": "The Great Unconformity",
+      "question": "What erased more than a billion years of rock in some places?",
+      "status": "open",
+      "asked": {
+        "year": 1869,
+        "approx": true,
+        "who": "John Wesley Powell, running the Colorado River through the Grand Canyon"
+      },
+      "scene": "In the summer of 1869 John Wesley Powell led a small party down the Colorado River by boat, and a breaker capsized one of the craft. In the walls of the Grand Canyon he recognised a strange join, where sandstone lies straight across far older rock. The time missing between them is more than twice as long as all the time since.",
+      "known": "In parts of the canyon the sandstone is about half a billion years old and the rock beneath it about 1.8 billion, so more than a billion years have left nothing. Gaps of the same kind turn up on several continents. In 2019 one team calculated that an average of three to five kilometres of rock had been stripped from the continents worldwide. Soon after the gap closes, animal fossils become plentiful.",
+      "unknown": "Erosion leaves nothing behind to date. Geologists rely on crystals that record when buried rock cooled as its cover was removed, and the same crystals allow more than one history. Some places seem to point to ice, others to mountains worn down long before any global glaciation. One camp argues there was never a single event: many gaps of different ages, with different local causes, have been filed under one name.",
+      "ideas": [
+        {
+          "id": "snowball-ice",
+          "name": "Ice on a frozen planet",
+          "text": "Glaciers ground the continents down when Earth froze over, roughly 700 million years ago. The chemistry of ancient zircons and some cooling histories fit. At several sites the stripping seems to have finished before the ice came."
+        },
+        {
+          "id": "tectonics",
+          "name": "Mountains and breakups",
+          "text": "Supercontinents rose, collided and split, and erosion followed. A 2026 study in PNAS, based mainly on rocks from north China, puts most of the stripping long before the ice. Critics replied that later heating had reset its crystals, which the authors dispute."
+        },
+        {
+          "id": "many-gaps",
+          "name": "Many gaps, one name",
+          "text": "Each region lost its rock at its own time, and rising seas later buried them all, making them look like one event. Crystals from Colorado were first read this way, but rivals say later dating there points to ice. They also ask why so little sediment survives."
+        }
+      ],
+      "settle": "Cooling histories from dozens of sites on every continent, with all the data open. If the stripping bunches up during the global glaciations, ice did it. If it is scattered across a billion years, the single great gap dissolves into many.",
+      "next": null,
+      "working": [
+        {
+          "who": "Dartmouth College",
+          "what": "Uses the cooling histories of crystals to argue that glaciers did much of the cutting.",
+          "url": "https://home.dartmouth.edu/news/2022/01/study-links-glaciers-earths-great-unconformity"
+        },
+        {
+          "who": "University of Southampton",
+          "what": "Proposed in 2026 that a retreating giant escarpment stripped ancient North America.",
+          "url": "https://www.southampton.ac.uk/news/2026/08/lost-megaescarpment-across-ancient-usa-may-explain-grand-canyon-missing-billion-years.page"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Tectonism rather than \"snowball Earth\" glaciation is responsible for the Great Unconformity",
+          "by": "Zhan et al., PNAS",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956897"
+        },
+        {
+          "title": "Neoproterozoic glacial origin of the Great Unconformity",
+          "by": "Keller et al., PNAS",
+          "year": 2019,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6347685"
+        },
+        {
+          "title": "Diachronous development of Great Unconformities before Neoproterozoic Snowball Earth",
+          "by": "Flowers et al., PNAS",
+          "year": 2020,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7229757"
+        },
+        {
+          "title": "A reset clock cannot keep time: Thermal overprinting obscures Great Unconformity origins in North China",
+          "by": "McDannell et al., PNAS letter",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342933"
+        },
+        {
+          "title": "1.3 Billion Years Vanished From the Grand Canyon's Rock Record",
+          "by": "Jack Knudson, Discover Magazine",
+          "year": 2026,
+          "url": "https://www.discovermagazine.com/1-3-billion-years-vanished-from-the-grand-canyon-s-rock-record-a-cold-case-that-has-puzzled-geologists-since-the-1860s-49392"
+        }
+      ],
+      "doors": [
+        {
+          "to": "cambrian-explosion",
+          "why": "The gap closes just as animals spread through the fossil record. A few earlier animals already had mineral skeletons. If the erosion washed minerals into shallow seas, the force that cut the rock away may also have helped shells and skeletons to become common."
+        },
+        {
+          "to": "plate-tectonics",
+          "why": "If the missing rock was lost as continents collided and split, the gap is a worn-down diary of plate motion. If ice removed it all at once, the diary says little about plates and a great deal about a frozen planet."
+        },
+        {
+          "to": "complex-cells",
+          "why": "The missing layers span much of the time in which complex cells were taking hold. Whatever removed them may also have removed fossils that would show how those cells arose, so dating the gap helps to show where intact rock might survive."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "deep-biosphere",
+      "field": "ocean",
+      "name": "The Deep Biosphere",
+      "question": "How deep does life go, and how does it survive?",
+      "status": "open",
+      "asked": {
+        "year": 1926,
+        "approx": true,
+        "who": "Edson Bastin, finding living bacteria in water pumped up from oil fields"
+      },
+      "scene": "In 2016 the drill ship Chikyu lowered its pipe through nearly five kilometres of sea off Japan, then bored 1.2 kilometres into the sediment below. Helicopters carried cores ashore to a clean laboratory. Near the bottom of the hole the mud sits at 120 degrees Celsius, and the team still found life.",
+      "known": "Buried life outweighs humanity many times over. The Deep Carbon Observatory's 2018 estimate was 15 to 23 billion tonnes of carbon in deep microbes, hundreds of times the carbon in all living people. Much of it hardly seems alive. In 2020 a Japanese-led team fed microbes from Pacific sediment 101.5 million years old, laid down while dinosaurs lived, and found that they woke up, ate and multiplied.",
+      "unknown": "The cores from off Japan had stretches up to 192 metres thick, between inhabited ones, where no microbes could be detected, so temperature alone does not draw the boundary, and nobody knows what does. The energy reaching many buried cells looks too small to grow on, perhaps enough for repairs. They may divide once in centuries, or lie dormant until something feeds them, and either is too slow to watch in a human lifetime.",
+      "ideas": [
+        {
+          "id": "hot-floor",
+          "name": "A hot floor",
+          "text": "Proteins and membranes fail somewhere above 120 degrees Celsius, so life stops where rock gets that hot. Laboratory records sit close to that figure. Yet cores show life vanishing and returning at shallower, cooler depths, so something else matters too."
+        },
+        {
+          "id": "slow-living",
+          "name": "Living slowly",
+          "text": "Cells cut their needs to almost nothing and spend what they get on repair. That fits the tiny energy supply in cold mud. In the hottest layers microbes seem to do the reverse, burning energy fast to mend heat damage."
+        },
+        {
+          "id": "rock-power",
+          "name": "Fed by rock",
+          "text": "Water split by natural radioactivity, or reacting with iron-rich rock, makes hydrogen that microbes can eat. Some communities in deep mines appear to live this way. How much of the whole deep biosphere it feeds is poorly measured."
+        }
+      ],
+      "settle": "Holes drilled until every trace of life stops, in several kinds of rock, with contamination ruled out. Cells given labelled food could be timed as they grow, though the slowest would outlast the experimenters.",
+      "next": null,
+      "working": [
+        {
+          "who": "Deep Mine Microbial Observatory, South Dakota",
+          "what": "Studies microbes living in rock fluids down to nearly a mile underground in an old gold mine.",
+          "url": "https://sanfordlab.org/experiments/demmo"
+        },
+        {
+          "who": "University of Southern California, Karen Lloyd",
+          "what": "Studies buried cells that persist for hundreds of thousands of years on barely enough energy to survive.",
+          "url": "https://dornsife.usc.edu/magazine/buried-alive/"
+        },
+        {
+          "who": "MARUM, University of Bremen",
+          "what": "Co-led the hunt for the temperature limit of life beneath the sea floor.",
+          "url": "https://marum.de/en/T-Limit.html"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Temperature limits to deep subseafloor life in the Nankai Trough subduction zone",
+          "by": "Heuer et al., Science",
+          "year": 2020,
+          "url": "https://authors.library.caltech.edu/106949"
+        },
+        {
+          "title": "Aerobic microbial life persists in oxic marine sediment as old as 101.5 million years",
+          "by": "Morono et al., Nature Communications",
+          "year": 2020,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387439"
+        },
+        {
+          "title": "Life in Deep Earth totals 15 to 23 billion tons of carbon",
+          "by": "Deep Carbon Observatory, via ScienceDaily",
+          "year": 2018,
+          "url": "https://sciencedaily.com/releases/2018/12/181210101909.htm"
+        },
+        {
+          "title": "Rapid metabolism fosters microbial survival in the deep, hot subseafloor biosphere",
+          "by": "Beulig et al., Nature Communications",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8789916"
+        },
+        {
+          "title": "The Pursuit of Life Where It Seems Unimaginable",
+          "by": "Quanta Magazine",
+          "year": 2025,
+          "url": "https://www.quantamagazine.org/the-pursuit-of-life-where-it-seems-unimaginable-20250820/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "origin-of-life",
+          "why": "If life can run on rock and water with no sunlight, it may have begun underground, or sheltered there while asteroids struck the young Earth. Either way, the deepest living cells could preserve habits older than photosynthesis."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "Mars and Europa have hostile surfaces but may hold warm, wet rock inside. How deep life survives on Earth sets how deep we would need to look there, and how much living space other worlds could be hiding."
+        },
+        {
+          "to": "ageing",
+          "why": "Some buried cells seem to go hundreds or thousands of years without dividing, spending what little energy they have on repair. If that holds up, ageing is something a cell can put off for a very long time, given slow living and steady maintenance."
+        },
+        {
+          "to": "dark-oxygen",
+          "why": "Some microbes in deep groundwater make oxygen in total darkness, and natural radioactivity splits water in rock. Even if metal nodules on the sea floor turn out to make none, buried life shows that oxygen without sunlight is possible."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "milky-seas",
+      "field": "ocean",
+      "name": "Milky Seas",
+      "question": "What makes the sea glow white from horizon to horizon?",
+      "status": "open",
+      "asked": {
+        "year": 1854,
+        "approx": true,
+        "who": "Captain Kingman of the American clipper Shooting Star, sailing off Java"
+      },
+      "scene": "On the moonless night of 25 January 1995 the British merchant ship Lima, off the Horn of Africa, sailed into water that glowed white in every direction, as if it were crossing a snowfield. The crew reported it and sailed on. Ten years later Steven Miller's team showed the same glow, in the same place, in old satellite images.",
+      "known": "The patch in the satellite images covered about 15,400 square kilometres and lasted three nights. One off Java in 2019 passed 100,000 square kilometres and glowed for weeks, and a yacht's crew who had crossed it confirmed what the satellite saw. The likely source is bacteria. Disturbed plankton flash blue, whereas this light is steady, and water sampled during one milky sea in 1985 held the luminous microbe Vibrio harveyi.",
+      "unknown": "That one sample, four decades old, is nearly all the direct evidence. Nobody knows why bacteria that usually live thinly scattered should crowd a patch of ocean the size of a country and switch on together. Laboratory strains usually glow only when they are packed closely. What feeds the crowd, what ends it, and how deep the glow reaches are still guesses, because no research ship has yet arrived on purpose while one was alight.",
+      "ideas": [
+        {
+          "id": "dying-algae",
+          "name": "A feast on dying algae",
+          "text": "Currents bring up nutrients, algae bloom and die, and bacteria multiply on the remains until they are dense enough to glow. The 1985 sample fits. Most algal blooms in the same waters never turn white."
+        },
+        {
+          "id": "fish-lure",
+          "name": "An invitation to fish",
+          "text": "Glowing specks may attract fish, and a fish's gut is a good home for these bacteria. That gives them a reason to shine. It does not explain why they should do so across a whole region at once."
+        },
+        {
+          "id": "climate-trigger",
+          "name": "Monsoon and climate",
+          "text": "Sightings cluster in the north-west Indian Ocean and around Indonesia, and appear to follow monsoon winds and large climate swings. A database published in 2025 shows the pattern. It says when to look and leaves the biology unexplained."
+        }
+      ],
+      "settle": "A research ship, sent by a satellite alert, sampling from the surface downwards while a milky sea begins, peaks and fades. Cell counts, genes and nutrients together would show what is glowing and what set it off.",
+      "next": null,
+      "working": [
+        {
+          "who": "Colorado State University",
+          "what": "Built a database of sightings since 1600 and looks for conditions that predict the next one.",
+          "url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.0gb5mkmbc"
+        },
+        {
+          "who": "NOAA satellite service",
+          "what": "Runs the night-time sensors that can pick out a milky sea from orbit.",
+          "url": "https://www.nesdis.noaa.gov/node/8461"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Detection of a bioluminescent milky sea from space",
+          "by": "Miller et al., PNAS",
+          "year": 2005,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1242338"
+        },
+        {
+          "title": "Honing in on bioluminescent milky seas from space",
+          "by": "Miller et al., Scientific Reports",
+          "year": 2021,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8322353"
+        },
+        {
+          "title": "Boat encounter with the 2019 Java bioluminescent milky sea",
+          "by": "Miller, PNAS",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9303900"
+        },
+        {
+          "title": "With new database researchers may be able to predict rare milky seas bioluminescent, glowing event",
+          "by": "Colorado State University, via EurekAlert",
+          "year": 2025,
+          "url": "https://www.eurekalert.org/news-releases/1079636"
+        },
+        {
+          "title": "Scientists are using new satellite tech to find glow-in-the-dark milky seas of maritime lore",
+          "by": "Steven Miller, The Conversation",
+          "year": 2021,
+          "url": "https://theconversation.com/scientists-are-using-new-satellite-tech-to-find-glow-in-the-dark-milky-seas-of-maritime-lore-166542"
+        }
+      ],
+      "doors": [
+        {
+          "to": "ball-lightning",
+          "why": "For centuries both a white, glowing sea and a floating ball of lightning were known only from witnesses. Satellites settled that milky seas are real and vast. Ball lightning has one good spectrum and is waiting for the same kind of proof."
+        },
+        {
+          "to": "deep-biosphere",
+          "why": "In buried mud, microbes are starved and hardly divide; in a milky sea they crowd together and shine. Working out what tells a starved cell to wake, or a crowded one to glow, would teach us about both."
+        },
+        {
+          "to": "body-shape",
+          "why": "Luminous bacteria usually switch on only when enough neighbours are present, so each cell is in effect counting. A growing embryo faces a related task as it builds a body: its cells must read signals from their neighbours and act together."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "A milky sea is living light bright enough to be seen from orbit. If microbes on Earth can do that, a glow becomes one conceivable sign to look for on other ocean worlds, though nobody yet has a firm plan to search."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "dark-oxygen",
+      "field": "ocean",
+      "name": "Dark Oxygen",
+      "question": "Do metal nodules on the deep seabed make oxygen?",
+      "status": "disputed",
+      "asked": {
+        "year": 2024,
+        "approx": false,
+        "who": "Andrew Sweetman and colleagues, in Nature Geoscience"
+      },
+      "scene": "Four kilometres down in the Pacific, a sealed chamber pressed into the mud should show oxygen slowly falling as animals and microbes breathe. In 2013 Andrew Sweetman's showed it rising. He blamed the sensors. On later voyages, to a stretch of sea floor called the Clarion-Clipperton Zone, the oxygen rose again.",
+      "known": "In 2024 his team published the claim. In some chambers oxygen had climbed over two days to more than three times the level outside. The sea floor is littered with lumps rich in manganese, nickel and cobalt, which mining companies want. The team measured up to 0.95 volts on their surfaces and suggested they might be splitting seawater into hydrogen and oxygen. Critics, several of them employed by a mining company, objected in December 2025, and one critic wants the paper retracted. In April 2026 the journal warned readers that its editors were weighing the concerns.",
+      "unknown": "Splitting water takes at least 1.23 volts, more than any single nodule showed. A 2026 re-analysis found that oxygen had also risen in chambers with no nodules, and that the link between nodule area and oxygen fades once more chambers are counted. Its authors work, or used to work, for The Metals Company, which hopes to mine the nodules and also helped to fund the 2024 study. Two of the re-analysis's five reviewers approved, and two did not. Neither side has shown what did make the oxygen rise.",
+      "ideas": [
+        {
+          "id": "nodule-battery",
+          "name": "A rock battery",
+          "text": "Layers of different metals make each nodule a weak battery, and the metal oxides in it might lower the voltage needed. It would explain oxygen far from sunlight. The matching hydrogen was never measured, and nobody has shown what would keep the battery charged."
+        },
+        {
+          "id": "trapped-air",
+          "name": "Trapped air",
+          "text": "Air carried down in the equipment would dissolve and look like oxygen being made. The mining company's re-analysis notes that oxygen also rose in a chamber holding only seawater. The original team judged bubbles unlikely, and the critics have not proved the fault."
+        },
+        {
+          "id": "microbes-or-radiation",
+          "name": "Microbes or radiation",
+          "text": "Some microbes release oxygen in the dark, and natural radioactivity splits water. Both happen elsewhere on Earth. The original team put radioactivity at under 0.5 per cent of the oxygen, and thought microbes unlikely to explain most of it."
+        }
+      ],
+      "settle": "Chambers proven free of trapped air, run by independent teams, with nodules, without them and with inert stand-ins, while hydrogen is tracked as well. If oxygen rises just as much without nodules, the battery idea is finished.",
+      "next": {
+        "when": "January 2028",
+        "what": "The Dark Oxygen Research Initiative, set up to test the finding and its causes, is due to finish.",
+        "url": "https://www.sams.ac.uk/science/projects/dori"
+      },
+      "working": [
+        {
+          "who": "Dark Oxygen Research Initiative, Scottish Association for Marine Science",
+          "what": "Built new deep-sea landers to repeat the measurements and look for hydrogen and microbes.",
+          "url": "https://www.sams.ac.uk/science/projects/dori"
+        },
+        {
+          "who": "The Metals Company, Vancouver",
+          "what": "Has published re-analyses that find no link to nodules; it has a commercial stake in the answer.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13560710/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Evidence of dark oxygen production at the abyssal seafloor",
+          "by": "Sweetman et al., Nature Geoscience",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061637"
+        },
+        {
+          "title": "No link between polymetallic nodules and anomalous oxygen concentration increases in benthic experiments from the Clarion Clipperton Zone",
+          "by": "Webber et al. (The Metals Company), F1000Research",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13560710/"
+        },
+        {
+          "title": "Extraordinary claims require extraordinary evidence: evaluating nodule-associated dark oxygen production",
+          "by": "Downes et al., Frontiers in Marine Science",
+          "year": 2025,
+          "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1721853/full"
+        },
+        {
+          "title": "Scientists discover 'dark' oxygen being produced more than 13,000 feet below the ocean surface",
+          "by": "Katie Hunt, CNN, via ABC7 News",
+          "year": 2024,
+          "url": "https://abc7news.com/post/scientists-discover-dark-oxygen-being-produced-more-13000/15084853/"
+        },
+        {
+          "title": "'Dark oxygen' discovery on the seafloor is 'fundamentally at odds with thermodynamics' and should be retracted, experts say",
+          "by": "Live Science",
+          "year": 2026,
+          "url": "https://www.livescience.com/planet-earth/rivers-oceans/dark-oxygen-discovery-on-the-seafloor-is-fundamentally-at-odds-with-thermodynamics-and-should-be-retracted-experts-say"
+        }
+      ],
+      "doors": [
+        {
+          "to": "origin-of-life",
+          "why": "If metal-rich lumps can split seawater, oxygen needs neither sunlight nor life, and accounts of the early Earth would have to allow for that. The catch is that nodules like today's need oxygen to form, so they may have come too late for the first cells."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "Astronomers hope to read oxygen in a distant planet's air as a sign of life. If metal on a dark sea floor can make it with nothing alive, that sign weakens, and any claim of company would need more proof."
+        },
+        {
+          "to": "deep-sea-life",
+          "why": "Many deep-sea animals live on or among the nodules. If those lumps also supplied oxygen, mining would take away breath as well as shelter. If they do not, the unnamed species living down there are still a reason for caution."
+        },
+        {
+          "to": "complex-cells",
+          "why": "Complex cells burn oxygen, and their rise is often tied to the first oxygen from photosynthesis. If the sea floor had a source of its own, some cells could have met it elsewhere, though nodules like today's need oxygen to form in the first place."
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ],
+  "answered": [
+    {
+      "id": "continents-move",
+      "field": "earth",
+      "name": "Drifting Continents",
+      "question": "Do the continents move?",
+      "asked": 1912,
+      "answered": 1968,
+      "how": "On 6 January 1912 Alfred Wegener told a Frankfurt meeting that the continents had drifted apart. Most geologists refused to believe it, since nobody knew of a mechanism that could move them. In the 1960s magnetic stripes on either side of mid-ocean ridges showed new sea floor spreading outwards, and by the end of the decade plate tectonics had won.",
+      "url": "https://www.aps.org/apsnews/2019/01/alfred-wegener-theory-continental-drift"
+    },
+    {
+      "id": "bloop",
+      "field": "ocean",
+      "name": "The Bloop",
+      "question": "What made an enormous rumble in the Pacific in 1997?",
+      "asked": 1997,
+      "answered": 2005,
+      "how": "In 1997 underwater microphones more than 3,000 kilometres apart in the Pacific picked up an enormous rumble, and people wondered about giant squid and unknown sea creatures. NOAA's researchers moved their instruments closer to Antarctica, and in 2005 traced it to an icequake: the sound of an iceberg cracking and breaking away from a glacier.",
+      "url": "https://oceanservice.noaa.gov/facts/bloop.html"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+.page { background: var(--abyss); }
+.page-bar { background: var(--sheet); color: var(--ink); font: 500 1.125rem/1.2 var(--sans); }
+.page-bar .measure { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-block: 18px; border-bottom: 1px solid var(--rule); }
+.page-bar a:first-child { font: 700 1.375rem/1 var(--serif); text-decoration: none; }
+.page .measure { width: 100%; max-width: 744px; margin: 0 auto; }
+.page .shore { padding-top: 40px; }
+.page .entry-question { font-size: clamp(2.125rem, 5.4vw, 3.625rem); padding-right: 0; }
+/* The place on the map, cut from the share picture */
+.where { display: block; margin: 24px 0; position: relative; background: var(--deep); overflow: hidden; }
+.where img { display: block; width: 100%; height: clamp(200px, 30vw, 400px); object-fit: cover; object-position: 50% 100%; }
+.where span { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); padding: 15px 24px; background: var(--foam); color: var(--abyss); font: 500 1.1875rem/1.2 var(--sans); border-radius: 3px; white-space: nowrap; }
+.where:hover span { background: #fff; }
+.page .edge p:first-child { font-size: 1.75rem; }
+.page .deep { background: linear-gradient(#114063, var(--deep) 700px, var(--abyss)); }
+.dive { background: var(--abyss); color: var(--foam); padding: 0 0 70px; }
+.dive a { display: inline-block; padding: 17px 26px; background: var(--foam); color: var(--abyss); font: 500 1.1875rem/1.2 var(--sans); text-decoration: none; border-radius: 3px; }
+.dive a:hover { background: #fff; }
+.list { background: var(--sheet); color: var(--ink); padding: 36px 0 70px; }
+.list h1 { font: 600 2.75rem/1.05 var(--serif); letter-spacing: -0.015em; }
+.list h2 { font: 600 1.6875rem/1.2 var(--serif); margin: 36px 0 6px; }
+.list li { padding: 9px 0; border-top: 1px solid var(--rule); }
+.list li a { font-weight: 600; } .list li span { display: block; font: 400 1.125rem/1.35 var(--sans); color: var(--ink-2); }
+@media (max-width: 759px) { .page-bar a { white-space: nowrap; } .page-bar .measure { gap: 10px; padding-block: 14px; } .page-bar a:first-child { font-size: 1.1875rem; } }

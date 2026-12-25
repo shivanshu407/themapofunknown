@@ -1,0 +1,1262 @@
+{
+  "questions": [
+    {
+      "id": "measurement",
+      "field": "quantum",
+      "name": "Measurement Problem",
+      "question": "What actually happens when a quantum thing is measured?",
+      "status": "open",
+      "asked": {
+        "year": 1932,
+        "approx": false,
+        "who": "John von Neumann, setting out two rules of quantum theory that clash"
+      },
+      "scene": "In a Vienna laboratory, clumps of thousands of sodium atoms fly through three gratings made of ultraviolet light. The pattern they build up, reported in Nature in January 2026, matches quantum theory, in which each clump travels by several paths at once. Yet at the far end a mass spectrometer counts them as single, whole clumps.",
+      "known": "Left alone, a quantum object follows an equation that spreads it smoothly over every option open to it. When it is measured, one option appears, with odds given by a rule named after Max Born. In 1932 John von Neumann wrote both rules into the same book. They contradict each other, and nothing in the theory says which events count as measurements. Its predictions have never failed. Its users still disagree: when more than 1,100 researchers, mostly physicists, answered a Nature survey in 2025, the most popular reading, the Copenhagen one, drew 36 per cent.",
+      "unknown": "The usual quick answer is decoherence. Air, light and warmth entangle an object with its surroundings, and its wave-like behaviour washes out. That process is real, and laboratories measure it. It explains why nobody sees a blurred cat. It does not choose. Afterwards the equation still contains every outcome, and we see one. Either the equation fails somewhere, or something is missing from it, or every outcome happens, or it only ever described what we could expect to see.",
+      "ideas": [
+        {
+          "id": "many-worlds",
+          "name": "Many worlds",
+          "text": "Take the equation at its word: every outcome happens, each in its own branch of reality. Nothing has to be added. The trouble is chance. If everything happens, it is hard to say what a 10 per cent probability is a probability of."
+        },
+        {
+          "id": "collapse",
+          "name": "Real collapse",
+          "text": "Large superpositions fall apart by themselves, perhaps because of gravity. This can be tested, since collapse should make matter give off faint X-rays. In 2026 the XENONnT detector saw none, and ruled out the strengths first proposed for one leading version."
+        },
+        {
+          "id": "pilot-waves",
+          "name": "Pilot waves",
+          "text": "Particles always have definite positions and are steered by a wave, as Louis de Broglie and David Bohm proposed. One outcome appears because there was only ever one. The price is an influence that crosses any distance at once, which sits badly with relativity."
+        },
+        {
+          "id": "nothing-to-explain",
+          "name": "No collapse to explain",
+          "text": "A quantum state is a tool for betting on what an observer will see, so collapse is only a change of expectations. The paradox goes away. Critics reply that this declines to say what the world is doing between looks."
+        }
+      ],
+      "settle": "Collapse theories can be caught or killed, by interfering heavier objects and by hunting their X-rays. If no collapse ever shows, the main surviving views predict the same results, and no known experiment would choose between them.",
+      "next": null,
+      "working": [
+        {
+          "who": "Markus Arndt's group, University of Vienna",
+          "what": "Sending ever heavier particles through gratings to see whether quantum behaviour has a limit.",
+          "url": "https://www.univie.ac.at/en/news/detail/metal-clumps-in-quantum-state-vienna-research-team-breaks-records"
+        },
+        {
+          "who": "XENONnT, Gran Sasso, Italy",
+          "what": "Searching a dark matter detector's data for the X-rays that collapse theories predict.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41964993/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Probing quantum mechanics with nanoparticle matter-wave interferometry",
+          "by": "Pedalino and colleagues, Nature",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12823444/"
+        },
+        {
+          "title": "Decoherence, the measurement problem, and interpretations of quantum mechanics",
+          "by": "Maximilian Schlosshauer",
+          "year": 2005,
+          "url": "https://arxiv.org/abs/quant-ph/0312059"
+        },
+        {
+          "title": "Physicists Divided on What Quantum Mechanics Says about Reality",
+          "by": "Elizabeth Gibney, Nature and Scientific American",
+          "year": 2025,
+          "url": "https://scientificamerican.com/article/physicists-divided-on-what-quantum-mechanics-says-about-reality"
+        },
+        {
+          "title": "Challenging Spontaneous Quantum Collapse with the XENONnT Dark Matter Detector",
+          "by": "XENON Collaboration, Physical Review Letters",
+          "year": 2026,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41964993/"
+        },
+        {
+          "title": "Philosophical Issues in Quantum Theory",
+          "by": "Wayne Myrvold, Stanford Encyclopedia of Philosophy",
+          "year": 2021,
+          "url": "https://plato.stanford.edu/archives/sum2021/entries/qt-issues"
+        }
+      ],
+      "doors": [
+        {
+          "to": "entanglement",
+          "why": "Measure one of two entangled particles and what can be said of the other changes at once. Each account of measurement therefore tells its own story of entanglement, from influences that ignore distance to branching worlds in which nothing travels at all."
+        },
+        {
+          "to": "dark-matter",
+          "why": "If quantum states collapse by themselves, ordinary matter should give off a faint glow of X-rays. One of the sharpest searches for it so far used a detector built to catch dark matter, so a test of measurement comes free with that hunt."
+        },
+        {
+          "to": "quantum-gravity",
+          "why": "Roger Penrose argues that gravity itself ends superpositions once enough mass is involved. If he is right, the riddle of measurement and the riddle of quantum gravity have one answer, and it is quantum theory that has to give way."
+        },
+        {
+          "to": "hard-problem",
+          "why": "Penrose and Stuart Hameroff tie conscious moments to quantum states collapsing inside brain cells. If measurement turns out to involve no real collapse, their account of the mind falls with it. If collapse is real, theirs still has to be shown."
+        },
+        {
+          "to": "quantum-computers",
+          "why": "If quantum states collapse by themselves, quantum computers carry a noise that no engineering can remove. In one leading theory it would hardly trouble a single superconducting qubit, yet it could spoil long calculations on large chips that run without error correction."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "entanglement",
+      "field": "quantum",
+      "name": "Entanglement",
+      "question": "Why do entangled particles agree across any distance?",
+      "status": "framing",
+      "asked": {
+        "year": 1935,
+        "approx": false,
+        "who": "Einstein, Podolsky and Rosen, arguing that quantum theory must be incomplete"
+      },
+      "scene": "In Delft in 2015, two small diamonds sat in laboratories 1.3 kilometres apart. Each held one electron. Again and again the electrons were measured at almost the same instant, too fast for any signal to cross the campus, even at the speed of light. Their answers were linked more strongly than any plan agreed in advance allows.",
+      "known": "Einstein, Podolsky and Rosen argued in 1935 that such links must come from instructions the particles carry with them. In 1964 John Bell showed how to check: any set of local instructions obeys a limit. Careful experiments break it. A Chinese satellite has shared entangled photons between stations 1,200 kilometres apart. In 2018 a team let light from distant quasars choose the settings, so that any hidden arrangement would have to be at least 7.8 billion years old. The links held. They carry no message, because each side alone sees only chance.",
+      "unknown": "Bell's proof shows that at least one comfortable belief is wrong. Perhaps influences are not local. Perhaps a measurement does not have one real result. Perhaps our choice of what to measure is not independent of the particles. No experiment has been able to say which. A faster-than-light signal is the tempting answer, but relativity gives the two events no agreed order. There is a ceiling to explain as well: the links are stronger than ordinary ones, and weaker than relativity alone would allow.",
+      "ideas": [
+        {
+          "id": "distant-influence",
+          "name": "Real influence at a distance",
+          "text": "What happens to one particle truly affects the other, as in David Bohm's version of quantum theory. It reproduces the results directly. It also needs a hidden, preferred order of events that no experiment can detect."
+        },
+        {
+          "id": "branching",
+          "name": "No single result",
+          "text": "In the many-worlds view every measurement gives every result, so no single fact need pass from one place to another. Supporters say influences then stay local, though that is debated. The cost is a reality that keeps branching, and a long argument about what chance means."
+        },
+        {
+          "id": "superdeterminism",
+          "name": "No free choice of test",
+          "text": "The particles and the experimenters' choices were never independent, perhaps because they share a cause in the past. This rescues Einstein's locality. Critics object that the same excuse could explain away any experiment ever done."
+        },
+        {
+          "id": "information",
+          "name": "A rule about information",
+          "text": "Perhaps the links are as strong as they can be without letting anyone learn more than they were sent. Such a rule gives the right ceiling in the simplest case. It has not been shown to pick out quantum theory in full."
+        }
+      ],
+      "settle": "Better Bell tests cannot choose, because the main surviving views predict the same results. A simple principle from which the exact quantum ceiling follows would explain the links' strength. One link found above that ceiling would overturn the theory.",
+      "next": null,
+      "working": [
+        {
+          "who": "Hanson Lab, QuTech, Delft",
+          "what": "Entangling diamond chips in Delft and The Hague, 10 kilometres apart, as steps towards a quantum internet.",
+          "url": "https://arxiv.org/abs/2404.03723"
+        },
+        {
+          "who": "Australian National University",
+          "what": "Testing Bell correlations in the motion of entangled helium atoms, which, unlike light, have mass.",
+          "url": "https://science.anu.edu.au/news-events/news/spooky-quantum-helium-atoms-give-hope-theory-everything"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Experimental loophole-free violation of a Bell inequality using entangled electron spins separated by 1.3 km",
+          "by": "Hensen and colleagues",
+          "year": 2015,
+          "url": "https://arxiv.org/abs/1508.05949"
+        },
+        {
+          "title": "Cosmic Bell Test using Random Measurement Settings from High-Redshift Quasars",
+          "by": "Rauch and colleagues",
+          "year": 2018,
+          "url": "https://arxiv.org/abs/1808.05966"
+        },
+        {
+          "title": "Satellite-Based Entanglement Distribution Over 1200 kilometers",
+          "by": "Yin and colleagues",
+          "year": 2017,
+          "url": "https://arxiv.org/abs/1707.01339"
+        },
+        {
+          "title": "Bell's Theorem",
+          "by": "Myrvold, Genovese and Shimony, Stanford Encyclopedia of Philosophy",
+          "year": 2024,
+          "url": "https://plato.stanford.edu/archives/sum2026/entries/bell-theorem/"
+        },
+        {
+          "title": "Why the Tsirelson bound?",
+          "by": "Jeffrey Bub",
+          "year": 2012,
+          "url": "https://arxiv.org/pdf/1208.3744"
+        }
+      ],
+      "doors": [
+        {
+          "to": "measurement",
+          "why": "Entanglement looks like magic only if each measurement has one real result, fixed on the spot. Views of measurement that drop that assumption, such as many worlds, can do without action at a distance, so settling either argument would reshape the other."
+        },
+        {
+          "to": "holography",
+          "why": "In the best worked examples of holography, lowering the entanglement between two regions makes the space between them stretch and pinch off. If that carries over to our universe, entanglement may be what holds space together."
+        },
+        {
+          "to": "information-paradox",
+          "why": "Hawking's glow comes from pairs of entangled partners, one falling in and one escaping. If information does get out of a black hole, some of those links seem to have to break, or be shared in a way ordinary quantum rules forbid."
+        },
+        {
+          "to": "animal-navigation",
+          "why": "A leading idea for how robins sense the Earth's magnetic field involves pairs of electrons with linked spins, made by light in the eye. If it holds up, animal navigation could show such quantum links lasting, if only briefly, in warm, living tissue."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "quantum-computers",
+      "field": "quantum",
+      "name": "Quantum Computers",
+      "question": "Can quantum computers grow large and reliable enough to matter?",
+      "status": "open",
+      "asked": {
+        "year": 1981,
+        "approx": false,
+        "who": "Richard Feynman, proposing to simulate nature with quantum machines"
+      },
+      "scene": "In May 1981, at a conference on physics and computers, Richard Feynman said that anyone who wanted to simulate nature had better build the simulator out of quantum parts. Such machines now exist. Those with many qubits (quantum bits) still slip about once in every thousand steps at best, and the jobs people want done need billions of steps.",
+      "known": "Two things are not in doubt. On paper, a large quantum computer would factor huge numbers and model molecules far faster than any known ordinary method. And errors can be beaten, by spreading one logical qubit over many physical ones, if the parts are good enough. Google showed this in 2024: each time its code grew, from distance 3 to 5 to 7, a measure of its size, the error rate roughly halved. In 2026 a Chinese team ran a basic set of logic gates on error-corrected qubits, though the gates still failed often.",
+      "unknown": "What is in doubt is scale. A 2025 estimate says breaking standard RSA encryption would take just under a million qubits on a chip; a 2026 design using atoms as qubits claims about 100,000. Today's best machines use a few hundred. No known law forbids the climb. Nobody has yet shown that errors stay rare and independent in a machine that big. Nor is it clear how many useful jobs, beyond codes and chemistry, would gain. The puzzles called NP-complete are not expected to fall.",
+      "ideas": [
+        {
+          "id": "chips",
+          "name": "Superconducting chips",
+          "text": "Fast circuits, chilled close to absolute zero, have shown errors falling as the code grows. Every qubit comes out slightly different and needs its own control lines, so wiring up a million of them is a great obstacle."
+        },
+        {
+          "id": "atoms",
+          "name": "Atoms and ions",
+          "text": "Every atom of a kind is identical, and lasers can move atoms about, which allows leaner codes. One laboratory has held 6,100 atomic qubits at once. The operations are much slower than those on chips, so long calculations take longer."
+        },
+        {
+          "id": "noise-wins",
+          "name": "Noise wins",
+          "text": "The mathematician Gil Kalai argues that noise can never be pushed low enough for error correction to work, and that errors will strike many qubits together. The argument needs no new physics. Results since 2024 lean the other way, though only on small machines."
+        }
+      ],
+      "settle": "Hundreds of logical qubits running many millions of steps, and getting a checkable answer right, would settle it. So would the opposite: an error rate that stops falling however good the parts become.",
+      "next": {
+        "when": "2029",
+        "what": "IBM plans to finish Starling, a machine of 200 logical qubits meant to run 100 million operations.",
+        "url": "https://newsroom.ibm.com/2025-06-10-IBM-Sets-the-Course-to-Build-Worlds-First-Large-Scale,-Fault-Tolerant-Quantum-Computer-at-New-IBM-Quantum-Data-Center"
+      },
+      "working": [
+        {
+          "who": "Google Quantum AI",
+          "what": "Growing error-corrected memories on chips, and trying new codes that need fewer connections.",
+          "url": "https://research.google/blog/dynamic-surface-codes-open-new-avenues-for-quantum-error-correction/"
+        },
+        {
+          "who": "USTC and Tsinghua University, China",
+          "what": "Running logic gates on error-corrected qubits on the Zuchongzhi 3.2 chip.",
+          "url": "https://arxiv.org/abs/2607.01473"
+        },
+        {
+          "who": "Harvard, MIT and QuEra",
+          "what": "Moving arrays of 448 atoms with laser tweezers to test every part of an error-corrected machine.",
+          "url": "https://arxiv.org/abs/2506.20661"
+        }
+      ],
+      "help": [
+        {
+          "what": "Write a small circuit and run it on a real quantum processor through IBM's free Open Plan, which gives ten minutes of machine time every 28 days.",
+          "url": "https://www.ibm.com/quantum/blog/open-plan-updates"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quantum error correction below the surface code threshold",
+          "by": "Google Quantum AI and collaborators",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2408.13687"
+        },
+        {
+          "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+          "by": "Craig Gidney",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2505.15917"
+        },
+        {
+          "title": "Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits",
+          "by": "Cain and colleagues, Oratomic and Caltech",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2603.28627"
+        },
+        {
+          "title": "Quantum computing 40 years later",
+          "by": "John Preskill, Caltech",
+          "year": 2021,
+          "url": "https://arxiv.org/abs/2106.10522"
+        },
+        {
+          "title": "The Limits of Quantum Computers",
+          "by": "Scott Aaronson, Scientific American",
+          "year": 2008,
+          "url": "https://cs.virginia.edu/~robins/The_Limits_of_Quantum_Computers.pdf"
+        }
+      ],
+      "doors": [
+        {
+          "to": "p-vs-np",
+          "why": "Most experts think quantum computers cannot solve NP-complete problems quickly, though nobody has proved it. If P equalled NP, ordinary computers could solve them, and factor large numbers too, which would remove one famous reason for building a quantum machine."
+        },
+        {
+          "to": "superconductors",
+          "why": "A reliable quantum computer could follow the crowded electrons in copper oxides that strain ordinary machines, and so might explain why they superconduct when warm. Many of today's quantum chips are themselves built from cold superconductors."
+        },
+        {
+          "to": "holography",
+          "why": "The codes that protect a quantum computer's data share their mathematics with holography, in which the inside of a space is stored, with spare copies, on its edge. Ideas have begun to pass from one to the other."
+        },
+        {
+          "to": "measurement",
+          "why": "Theories in which quantum states collapse by themselves give quantum computers a faint noise that no engineering removes. It looks harmless to one qubit, yet could spoil long runs on large chips without error correction. Big machines could one day test that answer to the measurement problem."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "superconductors",
+      "field": "quantum",
+      "name": "Warm Superconductors",
+      "question": "Why do some ceramics superconduct at such high temperatures?",
+      "status": "open",
+      "asked": {
+        "year": 1986,
+        "approx": false,
+        "who": "Georg Bednorz and Alex Müller, IBM Zurich, with a copper oxide"
+      },
+      "scene": "In January 1986, at IBM's laboratory in Rüschlikon near Zurich, Georg Bednorz cooled a new ceramic and saw its electrical resistance halve at 11 degrees above absolute zero. Within about two weeks the drop was starting at 35. People make insulators out of ceramics. This one was on its way to carrying current with no loss at all.",
+      "known": "Ordinary superconductors were explained in 1957. Vibrations of the crystal draw electrons into pairs, and the pairs flow without friction. Under crushing pressure that recipe goes a long way: in December 2026 three teams reported a hydrogen-rich compound starting to superconduct near 270 K (degrees above absolute zero), almost the freezing point of water. Copper oxides are different. One works without pressure at 133 K, a record from 1993 that fell in 2026, when the same material, squeezed and quickly released, reached 151 K. Their electrons seem to pair by some other means.",
+      "unknown": "Vibrations look too weak to hold the pairs together at such temperatures, and in copper oxides the pairs have a different, four-lobed shape. The electrons also repel each other so strongly that the usual shortcuts of theory fail. Even the simplest model of them, the Hubbard model, has no exact solution in two dimensions. Then there is the pseudogap, a phase above the superconducting temperature in which some of the electrons already behave oddly. Experts disagree on whether it helps or hinders.",
+      "ideas": [
+        {
+          "id": "spin-ripples",
+          "name": "Ripples of magnetism",
+          "text": "Electrons pair by trading ripples in their magnetic order. This gives the right four-lobed shape, and in 2022 an experiment found the density of pairs tracking the energy behind the magnetic coupling. Critics doubt that a picture of gentle ripples can hold when electrons interact so fiercely."
+        },
+        {
+          "id": "ready-made-pairs",
+          "name": "Ready-made pairs",
+          "text": "Philip Anderson suggested in 1987 that electrons are already linked in pairs in the insulating parent material, and that adding charge sets the pairs free. It makes sense of the pseudogap. Its equations have only been solved approximately, so it is hard to test cleanly."
+        },
+        {
+          "id": "extra-pull",
+          "name": "Vibrations after all",
+          "text": "Crystal vibrations may lend a hand to magnetism. Experiments at Stanford on chains of copper oxide found behaviour the plain Hubbard model could not match without an extra pull between neighbouring electrons. Whether that pull matters in real, layered superconductors is unsettled."
+        }
+      ],
+      "settle": "A theory that names a new compound and its superconducting temperature before anyone has made it. Reliable solutions of the Hubbard model, on computers or with ultracold atoms standing in for electrons, would show whether repulsion alone is enough.",
+      "next": null,
+      "working": [
+        {
+          "who": "University of Houston",
+          "what": "Squeezing superconductors and releasing them quickly, to keep the high-pressure gains at ordinary pressure.",
+          "url": "https://www.uh.edu/nsm/news-events/stories/2026/0310-superconductivity-record.php"
+        },
+        {
+          "who": "Markus Greiner's group, Harvard",
+          "what": "Rebuilding the Hubbard model from ultracold lithium atoms, and mapping the pseudogap they found in it.",
+          "url": "https://arxiv.org/abs/2509.18075"
+        },
+        {
+          "who": "SLAC and Stanford",
+          "what": "Firing X-rays at chains of copper oxide to find what the Hubbard model leaves out.",
+          "url": "https://www6.slac.stanford.edu/news/2025-04-09-longstanding-model-fails-explain-spin-dynamics-1d-cuprates"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "High Temperature Superconductivity in the Cuprates",
+          "by": "Keimer, Kivelson, Norman, Uchida and Zaanen",
+          "year": 2014,
+          "url": "https://arxiv.org/abs/1409.4673"
+        },
+        {
+          "title": "Superconductivity at Frosty Temperatures",
+          "by": "Max Planck Institutes in Hamburg and Mainz",
+          "year": 2026,
+          "url": "https://www.research-in-germany.org/idw-news/en_US/2026/12/2026-12-16_Superconductivity_at_Frosty_Temperatures"
+        },
+        {
+          "title": "Ambient-pressure 151-K superconductivity in HgBa2Ca2Cu3O8+δ via pressure quench",
+          "by": "Deng and colleagues, University of Houston",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2603.12437"
+        },
+        {
+          "title": "High-Temperature Superconductivity Understood at Last",
+          "by": "Charlie Wood, Quanta Magazine",
+          "year": 2022,
+          "url": "https://www.quantamagazine.org/high-temperature-superconductivity-understood-at-last-20220921/"
+        },
+        {
+          "title": "Perovskite-type oxides: the new approach to high-Tc superconductivity (Nobel lecture)",
+          "by": "J. Georg Bednorz and K. Alex Müller",
+          "year": 1987,
+          "url": "https://www.nobelprize.org/uploads/2018/06/bednorz-muller-lecture.pdf"
+        }
+      ],
+      "doors": [
+        {
+          "to": "quantum-computers",
+          "why": "The electrons in a warm superconductor are so entangled that ordinary computers struggle to follow them. Simulating them is one of the first serious jobs planned for a large quantum computer, so success in building one could turn into an answer for the other."
+        },
+        {
+          "to": "holography",
+          "why": "Above their superconducting temperature, copper oxides resist current in a strangely regular way. Some theorists model this with holography, swapping the electrons for an imaginary black hole. If the match proved exact, a theory of gravity would be explaining a ceramic."
+        },
+        {
+          "to": "magnetic-monopoles",
+          "why": "A superconducting ring lets magnetism through only in fixed steps. A single magnetic pole of the smallest allowed strength would shift it by exactly two. That is how Blas Cabrera's detector worked in 1982, so a superconductor is one way to catch a monopole."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "glass",
+      "field": "quantum",
+      "name": "Glass",
+      "question": "What makes a cooling liquid turn into glass?",
+      "status": "open",
+      "asked": {
+        "year": 1948,
+        "approx": true,
+        "who": "Walter Kauzmann, finding that cooled liquids head for an impossible entropy"
+      },
+      "scene": "In a display case at the University of Queensland, a glass funnel of pitch has been dripping since 1930. Hit a lump of pitch with a hammer and it shatters. Leave it in the funnel and it flows: by 2014, nine drops had fallen. Whether you call it a solid depends on how long you are willing to wait.",
+      "known": "Cool most liquids and their molecules snap into a crystal at a sharp temperature. Cool some of them fast enough and they thicken instead, their molecules slowing by some fifteen powers of ten, until they stop flowing. A snapshot of the molecules looks almost the same before and after, so nothing visible explains why they stopped. Old windows are not sagging, though. A study of the kind of medieval glass used in Westminster Abbey calculated that it would flow by about one nanometre at most in a billion years.",
+      "unknown": "Nobody has settled whether glass is a state of matter in its own right or a liquid that has become too slow to wait for. The structure hardly changes, so the usual signs of a phase change are missing. In 1948 Walter Kauzmann noticed something worse. Disorder falls as a liquid cools, and carried far enough the trend would leave it more orderly than its own crystal. Something must step in before that. The liquid always freezes up first, because the wait outgrows any experiment.",
+      "ideas": [
+        {
+          "id": "ideal-glass",
+          "name": "A hidden perfect glass",
+          "text": "Beyond the reach of experiment lies a true transition to an ideal glass, disordered yet perfectly packed. That would answer Kauzmann. In 2026 a simulation of up to 77 particles in a plane showed one, sinking towards absolute zero as the system grew. Three dimensions come next."
+        },
+        {
+          "id": "traffic-jam",
+          "name": "A traffic jam",
+          "text": "The structure is beside the point. In this picture molecules can move only when a neighbour has just moved, so motion dies out as the mobile spots grow rare. Simulations show some of this. It says less about why the disorder falls as it does."
+        },
+        {
+          "id": "thwarted-order",
+          "name": "Order that cannot fit",
+          "text": "Molecules like to gather in shapes, such as 20-sided clusters, that cannot fill space. The strain of that misfit slows everything down. Such clusters turn up in some metallic glasses. Critics find them too particular to explain why so many unlike liquids turn to glass."
+        }
+      ],
+      "settle": "Samples or simulations that stay in balance close to the predicted hidden transition would show whether disorder really runs out there. A mathematical proof that it does, or cannot, in three dimensions would also do.",
+      "next": null,
+      "working": [
+        {
+          "who": "Eric Corwin's group, University of Oregon",
+          "what": "Building ideal glasses of flat disks on a computer, before trying three dimensions.",
+          "url": "https://www.opb.org/article/2026/03/29/oregon-researchers-discover-ideal-glass-mathematically/"
+        },
+        {
+          "who": "Gerhard Jung's group, University of Innsbruck",
+          "what": "Simulating small two-dimensional liquids all the way to absolute zero to watch the hidden transition.",
+          "url": "https://www.uibk.ac.at/en/newsroom/2026/one-step-closer-to-the-ideal-glass/"
+        }
+      ],
+      "help": [
+        {
+          "what": "Watch the live camera on the Queensland pitch funnel. The tenth drop is expected this decade.",
+          "url": "https://smp.uq.edu.au/pitch-drop-experiment"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Modern computational studies of the glass transition",
+          "by": "Ludovic Berthier and David Reichman, Nature Reviews Physics",
+          "year": 2023,
+          "url": "https://arxiv.org/abs/2208.02206"
+        },
+        {
+          "title": "Viscous flow of medieval cathedral glass",
+          "by": "Journal of the American Ceramic Society",
+          "year": 2018,
+          "url": "https://pure.psu.edu/en/publications/viscous-flow-of-medieval-cathedral-glass/"
+        },
+        {
+          "title": "Numerical investigation of the equilibrium Kauzmann transition in a two-dimensional atomistic glass",
+          "by": "Jung, Ozawa, Biroli and Berthier",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2507.03590"
+        },
+        {
+          "title": "Ideal Glass Would Explain Why Glass Exists at All",
+          "by": "Natalie Wolchover, Quanta Magazine",
+          "year": 2020,
+          "url": "https://quantamagazine.org/ideal-glass-would-explain-why-glass-exists-at-all-20200311"
+        },
+        {
+          "title": "Pitch Drop Experiment",
+          "by": "University of Queensland",
+          "year": 2016,
+          "url": "https://smp.uq.edu.au/pitch-drop-experiment"
+        }
+      ],
+      "doors": [
+        {
+          "to": "arrow-of-time",
+          "why": "The arrow of time says that things left alone drift towards balance and stay there. Glass is a stubborn exception in practice: it stalls on the way and carries a record of its past. Knowing why would show how the drift can stall."
+        },
+        {
+          "to": "memory",
+          "why": "In 1982 John Hopfield modelled memory as a system that rolls into one of many valleys, borrowing the physics of magnets. The same kind of rugged landscape that traps a cooling liquid as glass is, in that picture, what lets a brain recall a face."
+        },
+        {
+          "to": "p-vs-np",
+          "why": "Finding the lowest-energy arrangement of some model glassy magnets is at least as hard as any NP-complete problem. If P equalled NP, a computer could find it quickly. Nature, which gets stuck in its glasses, seems to have no such trick."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "quantum-gravity",
+      "field": "gravity",
+      "name": "Quantum Gravity",
+      "question": "How do gravity and quantum mechanics fit together?",
+      "status": "open",
+      "asked": {
+        "year": 1916,
+        "approx": false,
+        "who": "Albert Einstein, noting that quantum theory must modify his new gravity"
+      },
+      "scene": "In Leningrad in the mid-1930s, Matvei Bronstein, not yet thirty, asked how precisely gravity can be measured in one small region. A better measurement needs more mass packed into the probe, and past some limit the probe would close space around itself. Our ideas of space and time, he concluded, might have to go. In 1938 he was shot in Stalin's purge.",
+      "known": "Einstein saw in 1916, months after finishing general relativity, that quantum effects would have to alter it. Each theory passes every test on its own ground. They should collide at a length of about 10⁻³⁵ metres, far beyond any instrument. In the laboratory, nothing small enough to act quantum has yet had its gravity measured. In 2021 physicists in Vienna measured the pull of a gold ball weighing about 90 milligrams, a record at the time. The heaviest particle yet seen interfering with itself, a clump of sodium atoms, is more than a hundred million billion times lighter.",
+      "unknown": "The recipe that turned the other forces quantum works for gravity only at modest energies. Push it to the extremes, at the centre of a black hole or in the first instant of the universe, and it needs an endless list of numbers that no one can supply. There is no experiment to steer by. Nobody has detected a single particle of gravity, or shown that gravity has any quantum property. A few physicists suspect that it has none.",
+      "ideas": [
+        {
+          "id": "strings",
+          "name": "Strings",
+          "text": "Particles are tiny vibrating strings, and one of the vibrations behaves exactly like a particle of gravity. The sums stay finite. It needs extra dimensions, and it permits so many possible universes that it has yet to make a clear, testable claim about ours."
+        },
+        {
+          "id": "loops",
+          "name": "Grains of space",
+          "text": "In loop quantum gravity, area and volume come in smallest steps, as energy does in an atom. No extra dimensions are needed. Showing that ordinary smooth space and Einstein's equations come back at large scales is still unfinished work."
+        },
+        {
+          "id": "classical-gravity",
+          "name": "Gravity stays classical",
+          "text": "Jonathan Oppenheim proposes that gravity is not quantum and nudges matter at random. That avoids quantising space and time. The random nudges should show up in very precise weighing, and existing measurements have already squeezed the idea."
+        }
+      ],
+      "settle": "Hold two small masses in superposition and see whether gravity alone entangles them. Many would call that proof that gravity is quantum. A 2025 paper in Nature disputes the logic, and others dispute the paper. Choosing between full theories needs more.",
+      "next": null,
+      "working": [
+        {
+          "who": "Leiden and Southampton",
+          "what": "Weighing the pull of gravity on levitated magnets lighter than a milligram.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10889343"
+        },
+        {
+          "who": "GQuEST, Caltech and Fermilab",
+          "what": "Building a tabletop interferometer to look for jitter in space that some quantum theories predict.",
+          "url": "https://gquest.fnal.gov"
+        },
+        {
+          "who": "Oxford and University College London",
+          "what": "Arguing that a classical gravity could never entangle two masses, so that finding entanglement would still count.",
+          "url": "https://arxiv.org/abs/2511.07348"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Introduction to Bronstein's \"Quantum theory of weak gravitational fields\"",
+          "by": "Stanley Deser and Alexei Starobinsky",
+          "year": 2011,
+          "url": "https://arxiv.org/abs/1110.5941"
+        },
+        {
+          "title": "Quantum Gravity: An Unfinished Revolution",
+          "by": "Claus Kiefer",
+          "year": 2023,
+          "url": "https://arxiv.org/abs/2302.13047"
+        },
+        {
+          "title": "Classical theories of gravity produce entanglement",
+          "by": "Joseph Aziz and Richard Howl, Nature",
+          "year": 2025,
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12545165/"
+        },
+        {
+          "title": "Probing quantum mechanics using nanoparticle Schrödinger cats",
+          "by": "Pedalino and colleagues, University of Vienna",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2507.21211"
+        },
+        {
+          "title": "Physicists measure smallest gravitational field yet",
+          "by": "Edwin Cartlidge, Physics World",
+          "year": 2021,
+          "url": "https://physicsworld.com/a/physicists-measure-smallest-gravitational-field-yet/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "beginning",
+          "why": "Run the universe backwards and Einstein's gravity ends in infinite density at the beginning. Only a quantum theory of gravity could say whether that was a first moment, a bounce from something earlier, or a sign that the sums had failed."
+        },
+        {
+          "to": "black-hole-interiors",
+          "why": "The centre of a black hole is where gravity and quantum mechanics cannot ignore each other. A working quantum gravity would have to say what is there, and a sound account of the interior would be a strong clue to the theory."
+        },
+        {
+          "to": "weak-gravity",
+          "why": "Gravity is so feeble that its quantum side has never shown itself in any experiment. If the weakness comes from extra dimensions, as some propose, quantum gravity could appear at far lower energies than expected, and perhaps within reach of machines."
+        },
+        {
+          "to": "measurement",
+          "why": "Quantum gravity usually means changing gravity to suit quantum mechanics. If gravity turns out to be what ends superpositions during a measurement, at least part of the change would have to run the other way, and most present attempts may be starting at the wrong end."
+        },
+        {
+          "to": "nature-of-time",
+          "why": "Quantum mechanics needs a clock ticking outside the system, and general relativity says there is no such clock. Joining the two forces a decision on what time is, so a theory of quantum gravity would come with an answer built in."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "nature-of-time",
+      "field": "gravity",
+      "name": "The Nature of Time",
+      "question": "Is time a basic part of nature, or does it emerge?",
+      "status": "framing",
+      "asked": {
+        "year": -350,
+        "approx": true,
+        "who": "Aristotle, asking in his Physics whether time exists at all"
+      },
+      "scene": "In Boulder, Colorado, a cloud of strontium atoms about a millimetre tall keeps two times at once. The atoms at the top tick very slightly faster than those at the bottom, because they sit a hair further from the centre of the Earth. In 2022 a team at the research institute JILA reported measuring the difference.",
+      "known": "Clocks run slower near mass, so there is no single rate at which time passes. Across that millimetre in Boulder the difference is about one part in ten billion billion. Relativity removes the universal present as well: two people moving past each other can disagree about what is happening now on a distant star, and both be right. Quantum mechanics, by contrast, assumes a steady beat supplied from outside. When John Wheeler and Bryce DeWitt combined the two in the 1960s, time dropped out of the equation.",
+      "unknown": "If the deepest equation has no time in it, the change we see has to come from somewhere, and there is no agreed account of where. Saying that clocks measure time does not help, since a clock is one thing changing beside another. Physics does not mark out the present, either, although it seems to us the only moment that is real. Some take that feeling to be a fact about brains. Others say that physics has left something out.",
+      "ideas": [
+        {
+          "id": "block",
+          "name": "Nothing flows",
+          "text": "Past, present and future all exist, laid out like places on a map. Relativity's lack of a shared present is the strongest argument. The difficulty is to say why life feels like one moment at a time if nothing moves."
+        },
+        {
+          "id": "emergent",
+          "name": "Time from entanglement",
+          "text": "Don Page and William Wootters showed in 1983 that a universe with no time overall can still seem to change, when seen from a part of it used as a clock. The theory has not settled which part should count as the clock."
+        },
+        {
+          "id": "real-time",
+          "name": "Time comes first",
+          "text": "Lee Smolin and others hold that time is basic, the present is special, and even the laws of physics may change. It agrees with experience. It has to explain why relativity, tested so well, shows no trace of a special present."
+        }
+      ],
+      "settle": "Perhaps no experiment could. A tested theory of quantum gravity would show whether time belongs to its foundations or only to its approximations. Meanwhile, a clock placed in two rates of time at once would test how quantum mechanics treats time.",
+      "next": null,
+      "working": [
+        {
+          "who": "Jun Ye's group, JILA, Colorado",
+          "what": "Building clocks sharp enough to see gravity change the rate of time within a single cloud of atoms.",
+          "url": "https://arxiv.org/abs/2403.10664"
+        },
+        {
+          "who": "Stevens Institute and NIST",
+          "what": "Working out how a trapped-ion clock could tick at two rates in superposition.",
+          "url": "https://arxiv.org/abs/2509.09573"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Resolving the gravitational redshift across a millimetre-scale atomic sample",
+          "by": "Bothwell and colleagues, Nature",
+          "year": 2022,
+          "url": "https://arxiv.org/abs/2109.12238"
+        },
+        {
+          "title": "Time",
+          "by": "Emery, Markosian and Sullivan, Stanford Encyclopedia of Philosophy",
+          "year": 2025,
+          "url": "https://plato.stanford.edu/archives/win2025/entries/time"
+        },
+        {
+          "title": "Physics, Book IV",
+          "by": "Aristotle, translated by R. P. Hardie and R. K. Gaye",
+          "year": -350,
+          "url": "https://classics.mit.edu/Aristotle/physics.4.iv.html"
+        },
+        {
+          "title": "Quantum Time",
+          "by": "Giovannetti, Lloyd and Maccone",
+          "year": 2015,
+          "url": "https://arxiv.org/abs/1504.04215"
+        },
+        {
+          "title": "Temporal naturalism",
+          "by": "Lee Smolin",
+          "year": 2013,
+          "url": "https://arxiv.org/abs/1310.8539"
+        }
+      ],
+      "doors": [
+        {
+          "to": "arrow-of-time",
+          "why": "Whether time is basic and why it points one way are separate puzzles that press on each other. If time emerges from something without it, the arrow must emerge too, and an explanation of the arrow that takes time for granted is incomplete."
+        },
+        {
+          "to": "hard-problem",
+          "why": "If physics is right that nothing marks out the present, the sense of time passing is something the mind adds. The hard problem then has a sharp test case: explain why a set of events, all equally real, feels like a flow."
+        },
+        {
+          "to": "beginning",
+          "why": "If time emerges from something deeper, it may have emerged at the big bang. Asking what came before the beginning would then be like asking what lies south of the South Pole."
+        },
+        {
+          "to": "quantum-gravity",
+          "why": "The standard way of making gravity quantum gives an equation in which nothing changes. Either time is not basic and has to be recovered from quantum gravity, or time is basic and that road to quantum gravity is the wrong one."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "arrow-of-time",
+      "field": "gravity",
+      "name": "The Arrow of Time",
+      "question": "Why does time run only one way?",
+      "status": "open",
+      "asked": {
+        "year": 1874,
+        "approx": false,
+        "who": "William Thomson, imagining every particle's motion reversed at once"
+      },
+      "scene": "Crack an egg into a pan and film it. Played backwards the film is plainly wrong, and a small child can tell you so. Now film two atoms bouncing off each other. Played backwards, that film shows perfectly good physics. Somewhere between two atoms and one egg, the past and the future part company.",
+      "known": "The laws that govern everyday matter work equally well in reverse, as William Thomson pointed out in 1874. Ludwig Boltzmann's answer was to count. There are vastly more ways to be a scrambled egg than a whole one, so disorder, or entropy, grows. By one careful estimate the visible universe now holds about 10¹⁰⁴ units of it, nearly all in giant black holes. One force does tell the two directions apart. In 2012 the BaBar experiment caught the weak force doing so in particles called B mesons.",
+      "unknown": "Counting explains why entropy should be higher tomorrow. The same argument, run backwards, says it should have been higher yesterday too, and it was not. The usual repair is to assume that the universe began in an astonishingly orderly state. No accepted theory says why it did. The weak force is no help, since its preference is slight and has nothing to do with eggs. The difference between past and future seems to rest on one unexplained fact about the big bang.",
+      "ideas": [
+        {
+          "id": "past-hypothesis",
+          "name": "An orderly start, as law",
+          "text": "Take the orderly beginning as a basic law and stop there. Melting ice, ageing and memory all follow. Many find a law about a single moment unsatisfying, and the philosopher John Earman argues that it cannot even be stated properly in general relativity."
+        },
+        {
+          "id": "two-arrows",
+          "name": "Two arrows",
+          "text": "Julian Barbour and colleagues found that simple systems of particles under gravity almost always pass through one most compact moment, with structure growing away from it on both sides. No special start is needed. The models are far simpler than our universe."
+        },
+        {
+          "id": "smooth-start",
+          "name": "A rule for beginnings",
+          "text": "Roger Penrose proposed that gravity's own disorder must vanish at any beginning, but not at the ends inside black holes. That gives the arrow we see. No established theory of quantum gravity yet produces such a rule."
+        }
+      ],
+      "settle": "A theory of the big bang that gives an orderly start without assuming it, and that also predicts something we can check, perhaps in the oldest light or in ripples of gravity from that time. No single experiment would do.",
+      "next": null,
+      "working": [
+        {
+          "who": "University of Surrey",
+          "what": "Studying how small quantum systems losing energy can support an arrow in either direction.",
+          "url": "https://arxiv.org/abs/2311.08486"
+        },
+        {
+          "who": "Claus Kiefer, University of Cologne",
+          "what": "Asking whether quantum gravity's own equation favours an orderly beginning.",
+          "url": "https://arxiv.org/abs/2407.01727"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Thermodynamic Asymmetry in Time",
+          "by": "Craig Callender, Stanford Encyclopedia of Philosophy",
+          "year": 2026,
+          "url": "https://plato.stanford.edu/entries/time-thermo/"
+        },
+        {
+          "title": "A Larger Estimate of the Entropy of the Universe",
+          "by": "Chas Egan and Charles Lineweaver",
+          "year": 2010,
+          "url": "https://arxiv.org/abs/0909.3983"
+        },
+        {
+          "title": "Observation of Time Reversal Violation in the B0 Meson System",
+          "by": "BaBar Collaboration",
+          "year": 2012,
+          "url": "https://arxiv.org/abs/1207.5832"
+        },
+        {
+          "title": "Statistical Mechanics: A Selective Review of Two Central Issues",
+          "by": "Joel Lebowitz",
+          "year": 2000,
+          "url": "https://arxiv.org/abs/math-ph/0010018"
+        },
+        {
+          "title": "2 Futures Can Explain Time's Mysterious Past",
+          "by": "Lee Billings, Scientific American",
+          "year": 2014,
+          "url": "https://www.scientificamerican.com/article/2-futures-can-explain-time-s-mysterious-past/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "beginning",
+          "why": "Every broken egg traces back to the extraordinary order of the early universe. An account of how the universe began that made such order natural would explain the arrow of time as well. One that leaves it as luck explains neither."
+        },
+        {
+          "to": "ageing",
+          "why": "Bodies age in the direction that eggs break, yet the arrow of time does not make ageing compulsory. Living things buy order with food. Some species barely seem to age, so the reason why we do must lie in biology."
+        },
+        {
+          "to": "matter-antimatter",
+          "why": "The weak force treats matter and antimatter slightly differently, and for the same deep reason it treats past and future slightly differently. The effect found so far is too small to account for the missing antimatter, and it leaves the arrow of time unexplained as well."
+        },
+        {
+          "to": "inflation",
+          "why": "Inflation is often credited with smoothing the early universe. Critics such as Roger Penrose reply that inflation needs an even more orderly patch to start from, so it would deepen the puzzle behind the arrow of time."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "black-hole-interiors",
+      "field": "gravity",
+      "name": "Black Hole Interiors",
+      "question": "What is at the centre of a black hole?",
+      "status": "open",
+      "asked": {
+        "year": 1939,
+        "approx": false,
+        "who": "J. Robert Oppenheimer and Hartland Snyder, following a star's collapse"
+      },
+      "scene": "On 1 September 1939 the Physical Review carried a short paper by Robert Oppenheimer and his student Hartland Snyder. They had followed a heavy star falling in on itself. Seen from far away, the collapse slows and fades without ever finishing. For someone riding down on the surface it is over in a finite time, and there the equations stop.",
+      "known": "The outsides match the theory wherever anyone has checked. The Event Horizon Telescope has pictured the shadow of a black hole weighing 6.5 billion Suns. In January 2025 detectors heard two merge, and the newborn one rang as Roy Kerr's 1963 description says it should, as closely as the data could tell. General relativity is definite about the inside too. Roger Penrose proved in 1965 that once ordinary matter has trapped light, some paths through space and time must simply end. In the simplest case that ending is a moment in the future more than a place.",
+      "unknown": "An end to space and time is a sign that the theory has run out, since it ignores the quantum effects that ought to rule there. No signal can come back to tell us. Even the theorem is argued over: in 2023 Kerr himself objected that a path which ends need not end in anything infinite, and other relativists have answered him. The way in is uncertain as well, because some quantum arguments put something violent at the horizon itself.",
+      "ideas": [
+        {
+          "id": "true-end",
+          "name": "A true ending",
+          "text": "Space and time really do stop. Newer proofs extend Penrose's to cover some quantum effects, which makes endings harder to escape. Most physicists still expect a complete theory to put something in their place."
+        },
+        {
+          "id": "bounce",
+          "name": "A bounce",
+          "text": "In loop quantum gravity, collapse halts at an enormous density and rebounds, perhaps coming out as a white hole. The infinity goes away. The calculations use simplified, highly symmetrical models, and nobody has seen a white hole."
+        },
+        {
+          "id": "fuzzball",
+          "name": "No inside at all",
+          "text": "In string theory a black hole may be a tangled ball of strings, with no empty interior and no centre. For certain special black holes, string theory counts the entropy exactly. Ordinary ones, like those in the sky, are still beyond it."
+        }
+      ],
+      "settle": "No probe can report back, so the answer has to come from theory, helped by clues outside: echoes after a merger, or small departures from Kerr's description. A tested theory of quantum gravity would carry the most weight.",
+      "next": {
+        "when": "2035",
+        "what": "Planned launch of LISA, which is to track small objects circling giant black holes and test Kerr's description closely.",
+        "url": "https://arxiv.org/abs/2601.15365"
+      },
+      "working": [
+        {
+          "who": "LIGO, Virgo and KAGRA",
+          "what": "Listening to newly merged black holes ring, to check that they are what theory says.",
+          "url": "https://arxiv.org/abs/2509.08054"
+        },
+        {
+          "who": "Event Horizon Telescope",
+          "what": "Watching the ring around M87's black hole change from year to year.",
+          "url": "https://arxiv.org/abs/2509.24593"
+        }
+      ],
+      "help": [
+        {
+          "what": "Sort noise glitches in gravitational-wave data by type, to help improve the detectors, with Gravity Spy on Zooniverse.",
+          "url": "https://www.zooniverse.org/projects/zooniverse/gravity-spy"
+        },
+        {
+          "what": "Check new telescope images for colliding neutron stars, which can make black holes, with the BlackHoleFinder phone app.",
+          "url": "https://www.astronomy.com/science/blackholefinder-invites-you-to-discover-new-black-holes/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Stellar structure and compact objects before 1940: Towards relativistic astrophysics",
+          "by": "Luisa Bonolis, Max Planck Institute for the History of Science",
+          "year": 2017,
+          "url": "https://arxiv.org/abs/1703.09991"
+        },
+        {
+          "title": "Do Black Holes have Singularities?",
+          "by": "Roy Kerr",
+          "year": 2023,
+          "url": "https://arxiv.org/abs/2312.00841"
+        },
+        {
+          "title": "GW250114: Testing Hawking's Area Law and the Kerr Nature of Black Holes",
+          "by": "LIGO, Virgo and KAGRA Collaborations",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2509.08054"
+        },
+        {
+          "title": "Singularities in Space-Time Prove Hard to Kill",
+          "by": "Charlie Wood, Quanta Magazine",
+          "year": 2025,
+          "url": "https://www.quantamagazine.org/singularities-in-space-time-prove-hard-to-kill-20250527/"
+        },
+        {
+          "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+          "by": "Event Horizon Telescope Collaboration",
+          "year": 2019,
+          "url": "https://arxiv.org/abs/1906.11238"
+        }
+      ],
+      "doors": [
+        {
+          "to": "information-paradox",
+          "why": "If a black hole has no true interior, nothing is lost inside it, and the information paradox takes a different shape. If matter really does meet an end of time at the centre, its record seems to end there too, unless a copy gets out."
+        },
+        {
+          "to": "quantum-gravity",
+          "why": "General relativity predicts its own failure at the centre of a black hole. That makes the interior the place where a theory of quantum gravity has to earn its keep, and one of the few where rival theories say plainly different things."
+        },
+        {
+          "to": "beginning",
+          "why": "The mathematics that puts an end of time inside black holes also puts a start of time at the big bang. If quantum effects turn that start into a bounce, the universe may have had a past before its beginning."
+        },
+        {
+          "to": "dark-energy",
+          "why": "One team proposes that black holes hold vacuum energy where the centre should be, and that together they drive the universe apart. The evidence is disputed. If it held up, dark energy and the interiors of black holes would have a single explanation."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "information-paradox",
+      "field": "gravity",
+      "name": "Information Paradox",
+      "question": "Do black holes destroy the information that falls into them?",
+      "status": "open",
+      "asked": {
+        "year": 1976,
+        "approx": false,
+        "who": "Stephen Hawking, arguing that evaporating black holes erase their past"
+      },
+      "scene": "Throw a diary into a black hole and wait. In 1974 Stephen Hawking worked out that black holes glow faintly, shrink, and should in the end vanish. In 1976 he published the consequence. Beyond totals such as mass and spin, the glow tells nothing of what fell in, so once the hole has gone, the diary's words are nowhere in the universe.",
+      "known": "Quantum mechanics says that the present, in principle, always fixes the past. Burn a diary and the smoke, light and ash still encode it. Hawking's glow looks random. It is also weak: a black hole as heavy as the Sun would sit about a ten-millionth of a degree above absolute zero, colder than empty space. Two papers in 2019 calculated how the entropy of the glow changes over a black hole's life. It rose and then fell, along the Page curve, the path Don Page had shown it must take if nothing is lost.",
+      "unknown": "Those calculations give an answer that fits information getting out. They do not show how it gets out, or what a person falling in would meet. Most were done in simplified universes, some with fewer dimensions, and critics argue that the method may fail for gravity that reaches as far as ours does. William Unruh and Robert Wald maintain that losing information would break no fundamental principle of physics. No telescope has seen the glow, so nature has not been consulted.",
+      "ideas": [
+        {
+          "id": "gets-out",
+          "name": "It gets out",
+          "text": "The glow carries the record in faint links among its particles. The 2019 calculations support this, using gravity's own rules for entropy. They give the total without showing how the record is written into the glow."
+        },
+        {
+          "id": "is-lost",
+          "name": "It is lost",
+          "text": "The outside world truly forgets, as Hawking first said. Unruh and Wald argue that this is what our tested theories predict. It clashes with the best examples of holography, in which nothing is ever lost."
+        },
+        {
+          "id": "remnant",
+          "name": "A relic keeps it",
+          "text": "Evaporation stops and leaves a tiny, lasting relic that holds the record. Nothing is destroyed. The relic would need limitless storage in a speck, and such specks ought to turn up all over particle physics."
+        },
+        {
+          "id": "firewall",
+          "name": "A wall of fire",
+          "text": "If the glow keeps the record, the link between the two sides of the horizon may have to break, and anyone falling in would burn. That contradicts Einstein's view that crossing a horizon should feel like nothing in particular."
+        }
+      ],
+      "settle": "Seeing the last flash of an evaporating black hole would show that they do vanish, though reading its record would be far harder. Otherwise it needs a tested theory that follows one black hole from birth to end.",
+      "next": null,
+      "working": [
+        {
+          "who": "University of Massachusetts Amherst",
+          "what": "Arguing that, on certain assumptions, small ancient black holes could be seen exploding within ten years.",
+          "url": "https://arxiv.org/abs/2503.10755"
+        },
+        {
+          "who": "Laboratoire Kastler Brossel, Paris",
+          "what": "Planning measurements of the equivalent of Hawking's glow at a horizon made in a fluid of light.",
+          "url": "https://arxiv.org/abs/2511.12339"
+        },
+        {
+          "who": "Netta Engelhardt, MIT",
+          "what": "Using geometry to work out what a black hole's glow can carry away.",
+          "url": "https://physics.mit.edu/news/journal/physicsatmit_2023_engelhardt_feature"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Breakdown of predictability in gravitational collapse",
+          "by": "Stephen Hawking, Physical Review D",
+          "year": 1976,
+          "url": "https://link.aps.org/pdf/10.1103/PhysRevD.14.2460"
+        },
+        {
+          "title": "The entropy of Hawking radiation",
+          "by": "Almheiri, Hartman, Maldacena, Shaghoulian and Tajdini",
+          "year": 2020,
+          "url": "https://arxiv.org/abs/2006.06872"
+        },
+        {
+          "title": "Information Loss",
+          "by": "William Unruh and Robert Wald",
+          "year": 2017,
+          "url": "https://arxiv.org/abs/1703.02140"
+        },
+        {
+          "title": "Inconsistency of islands in theories with long-range gravity",
+          "by": "Geng, Karch and colleagues, Journal of High Energy Physics",
+          "year": 2022,
+          "url": "https://arxiv.org/abs/2107.03390"
+        },
+        {
+          "title": "New Calculations Show How to Escape Hawking's Black Hole Paradox",
+          "by": "Charlie Wood, Quanta Magazine",
+          "year": 2023,
+          "url": "https://www.quantamagazine.org/new-calculations-show-how-to-escape-hawkings-black-hole-paradox-20230802/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "holography",
+          "why": "If holography is right, a black hole can be described completely by a theory on a distant surface where nothing is ever erased. Information would then have to survive. If black holes do destroy it, that kind of holography cannot hold for our universe."
+        },
+        {
+          "to": "entanglement",
+          "why": "Entanglement can be complete with one partner only. For a black hole's glow to carry information out, its particles need links with each other and with the interior too. Something has to give, either in entanglement's rules or at the horizon."
+        },
+        {
+          "to": "cosmic-rays",
+          "why": "The final flash of a small black hole would fling out particles of extreme energy. Some physicists suggest a record-breaking neutrino caught in 2023 came from such a flash. If so, a neutrino telescope built to trace cosmic rays may already have seen a black hole evaporate."
+        },
+        {
+          "to": "black-hole-interiors",
+          "why": "What became of the diary depends on what it met. A bounce at the centre might return its record to the outside universe, while a true end of time seems to destroy it. An answer about the interior would go far towards settling what happens to information."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "holography",
+      "field": "gravity",
+      "name": "Holography",
+      "question": "Could space be a projection from a surface with one dimension fewer?",
+      "status": "open",
+      "asked": {
+        "year": 1993,
+        "approx": false,
+        "who": "Gerard 't Hooft, proposing that gravity needs one dimension fewer"
+      },
+      "scene": "Fill a room with books and the most it can hold grows with its volume. Keep cramming until the lot collapses into a black hole and the sum changes. The greatest amount of information a region can hold is set by the area of its walls, as if the books had been written on the wallpaper all along.",
+      "known": "The area rule came out of work on black holes by Jacob Bekenstein and Stephen Hawking in the 1970s. In 1993 Gerard 't Hooft proposed that it applies to everything. In 1997 Juan Maldacena found a worked example: a universe with gravity that matches, item by item, a theory without gravity living on its edge. Nearly three decades of checking have not broken the match. That universe is unlike ours. It has an edge and curves the opposite way, while ours is expanding ever faster with no edge in sight.",
+      "unknown": "Nobody has a version for our own universe. Without an edge there is no obvious place for the flatter theory to live. Attempts have put it on the sky, on the horizon that expansion draws around us, and in the infinite future. None fully works. Maldacena's match is itself unproved, though most who use it treat it as fact. And if a true match were found, both descriptions might be equally real, so that asking which one is the projection would be a mistake.",
+      "ideas": [
+        {
+          "id": "on-the-sky",
+          "name": "Written on the sky",
+          "text": "In nearly empty space, gravity might be rewritten as a theory on the sphere of the night sky. Patterns in how particles scatter fit that hope. Nobody has yet written down such a theory for gravity like ours."
+        },
+        {
+          "id": "on-the-horizon",
+          "name": "Written on our horizon",
+          "text": "Expansion surrounds each of us with a horizon that has an entropy, as a black hole's does. A theory might live there. Some recent calculations give a closed universe only one possible state, an awkward result that is still argued over."
+        },
+        {
+          "id": "special-case",
+          "name": "Only a special case",
+          "text": "Holography may belong to Maldacena's universe and stop there. Latham Boyle of Edinburgh thinks the area rule for black holes comes from entanglement, with no hologram needed. Supporters point out that nobody deep inside could easily tell the two kinds of universe apart."
+        }
+      ],
+      "settle": "A theory on a surface that reproduces gravity in an expanding universe and predicts something new. Laboratories can hunt for the jitter in space that certain versions expect. Finding none would rule out only those versions.",
+      "next": null,
+      "working": [
+        {
+          "who": "Simons Collaboration on Celestial Holography",
+          "what": "Trying to rewrite gravity in nearly empty space as a theory on the sky.",
+          "url": "https://www.simonsfoundation.org/mathematics-physical-sciences/celestial-holography/"
+        },
+        {
+          "who": "GQuEST, Caltech and Fermilab",
+          "what": "Building an interferometer that counts single photons to look for holographic jitter in space.",
+          "url": "https://arxiv.org/abs/2404.07524"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Dimensional Reduction in Quantum Gravity",
+          "by": "Gerard 't Hooft",
+          "year": 1993,
+          "url": "https://arxiv.org/abs/gr-qc/9310026"
+        },
+        {
+          "title": "The World as a Hologram",
+          "by": "Leonard Susskind",
+          "year": 1994,
+          "url": "https://arxiv.org/abs/hep-th/9409089"
+        },
+        {
+          "title": "Gravity Seems Holographic. What Does That Mean for Reality?",
+          "by": "Charlie Wood, Quanta Magazine",
+          "year": 2026,
+          "url": "https://quantamagazine.org/gravity-seems-holographic-what-does-that-mean-for-reality-20260925"
+        },
+        {
+          "title": "Is Our Universe a Hologram? Physicists Debate Famous Idea on Its 25th Anniversary",
+          "by": "Anil Ananthaswamy, Scientific American",
+          "year": 2022,
+          "url": "https://www.scientificamerican.com/article/is-our-universe-a-hologram-physicists-debate-famous-idea-on-its-25th-anniversary/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "dark-energy",
+          "why": "Dark energy gives our universe the opposite curvature to the one where holography seems to work. If dark energy is constant, holography must be rebuilt for a space with no edge. If it is fading, the space to be described keeps changing."
+        },
+        {
+          "to": "quantum-gravity",
+          "why": "In Maldacena's universe, holography appears to be a complete theory of quantum gravity, written in the language of ordinary quantum mechanics. If the trick can be carried over to our universe, the problem of quantising gravity would already have a solution on some distant surface."
+        },
+        {
+          "to": "three-dimensions",
+          "why": "If holography holds here, everything in three dimensions of space can be described using two. Asking why space has three would then become a question about how the third arises from the way things on the surface are entangled."
+        },
+        {
+          "to": "information-paradox",
+          "why": "The strongest reason for thinking black holes keep their information is holography, where nothing can be erased. That argument is only as good as the match. Without a version for our universe, the paradox stays open for the black holes we see."
+        },
+        {
+          "to": "quantum-computers",
+          "why": "In 2022 a small quantum computer ran a stripped-down holographic model, and its authors said they had seen the signature of a wormhole. Others disputed how much the model showed. Larger quantum computers could run versions that ordinary machines cannot check."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "three-dimensions",
+      "field": "gravity",
+      "name": "Three Dimensions",
+      "question": "Why does space have three dimensions?",
+      "status": "open",
+      "asked": {
+        "year": 1747,
+        "approx": false,
+        "who": "Immanuel Kant, linking the number to how gravity weakens with distance"
+      },
+      "scene": "In a laboratory in Seattle, a patterned metal disc hangs on a fine fibre, about a twentieth of a millimetre above another disc. Physicists watch for the slightest twist. They are testing whether gravity still fades with the square of distance when things are that close. If it did not, some of it might be leaking into dimensions nobody has seen.",
+      "known": "The way gravity spreads tells you how many dimensions it has to spread into. In three, it thins with the square of the distance, a link Immanuel Kant suggested in 1747. That rule has been tested down to 52 micrometres and passed. It holds on the grand scale too: in 2017 ripples from two colliding neutron stars arrived with no sign that any had leaked away. In 1917 Paul Ehrenfest showed how much rides on the number. With four dimensions of space, planets would have no stable orbits.",
+      "unknown": "No law fixes the number. Einstein's equations work in any number of dimensions and are simply told to use three of space and one of time. String theory does demand a figure, nine of space, which leaves six to hide and no accepted reason why three grew large. Perhaps nobody could live in most of the alternatives. That does not say whether the alternatives were ever possible. Nor is three certain at the smallest scales, where some theories find fewer.",
+      "ideas": [
+        {
+          "id": "unwound-strings",
+          "name": "Strings that came undone",
+          "text": "In the hot early universe, strings wrapped round every dimension and kept it small. Strings seldom meet in more than three dimensions, so only three could unwrap and grow. Later calculations found that three large dimensions can emerge this way but are not the likely outcome."
+        },
+        {
+          "id": "only-three-livable",
+          "name": "Only three will do",
+          "text": "Max Tegmark argued in 1997 that other numbers give unstable atoms and orbits, worlds without gravity and perhaps too simple for life, or ones nobody could predict. So we find ourselves in three. That explains something only if worlds with other numbers exist."
+        },
+        {
+          "id": "built-from-pieces",
+          "name": "Built from pieces",
+          "text": "Computer models that glue space and time together from tiny blocks give four smooth dimensions at large scales and about two at the smallest. The blocks are four-dimensional to begin with, so the models do not explain the number from nothing."
+        }
+      ],
+      "settle": "Gravity straying from its usual rule at short range, or energy going missing in particle collisions, would reveal extra dimensions. Explaining why three are large needs a theory in which that number comes out as an answer.",
+      "next": null,
+      "working": [
+        {
+          "who": "Eöt-Wash Group, University of Washington",
+          "what": "Testing gravity's rule at ever smaller distances with twisting balances.",
+          "url": "https://www.npl.washington.edu/eotwash/inverse-square-law"
+        },
+        {
+          "who": "ATLAS, CERN",
+          "what": "Searching proton collisions for tiny black holes that hidden dimensions would allow. None so far.",
+          "url": "https://arxiv.org/abs/2604.19495"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "New Test of the Gravitational 1/r² Law at Separations down to 52 μm",
+          "by": "Lee, Adelberger, Cook, Fleischer and Heckel",
+          "year": 2020,
+          "url": "https://arxiv.org/abs/2002.11761"
+        },
+        {
+          "title": "Limits on the number of spacetime dimensions from GW170817",
+          "by": "Pardo, Fishbach, Holz and Spergel",
+          "year": 2018,
+          "url": "https://arxiv.org/abs/1801.08160"
+        },
+        {
+          "title": "On the dimensionality of spacetime",
+          "by": "Max Tegmark",
+          "year": 1997,
+          "url": "https://arxiv.org/abs/gr-qc/9702052"
+        },
+        {
+          "title": "On Kant's first insight into the problem of space dimensionality and its physical foundations",
+          "by": "Francisco Caruso and Roberto Moreira Xavier",
+          "year": 2009,
+          "url": "https://arxiv.org/abs/0907.3531"
+        },
+        {
+          "title": "Gravitational waves provide dose of reality about extra dimensions",
+          "by": "Louise Lerner, University of Chicago News",
+          "year": 2018,
+          "url": "https://news.uchicago.edu/story/gravitational-waves-provide-dose-reality-about-extra-dimensions"
+        }
+      ],
+      "doors": [
+        {
+          "to": "weak-gravity",
+          "why": "One explanation of gravity's weakness is that it spreads into dimensions the other forces cannot enter. If so, space has more than three dimensions, and gravity should strengthen sharply at short distances. The balances in Seattle are looking for exactly that."
+        },
+        {
+          "to": "constants",
+          "why": "The number of dimensions and the constants of nature look like settings that could have been otherwise. In string theory they are tied together, because the shape of the hidden dimensions fixes the constants. Explain one and you may get the other."
+        },
+        {
+          "to": "holography",
+          "why": "Holography suggests that a dimension can be bookkeeping: the same physics described with one fewer. If it applies to our universe, the count of three would depend on which description you pick, and would no longer be a bare fact."
+        },
+        {
+          "to": "quantum-gravity",
+          "why": "Several attempts at quantum gravity find that space and time together, four-dimensional to us, act as if they had about two dimensions at the smallest scales. If so, three is a large-scale habit of space, and quantum gravity would have to explain how it forms."
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ],
+  "answered": [
+    {
+      "id": "atoms",
+      "field": "quantum",
+      "name": "Atoms",
+      "question": "Do atoms really exist?",
+      "asked": -440,
+      "answered": 1909,
+      "how": "In 1905 Albert Einstein calculated how far a speck in water should wander if molecules were jostling it. From 1908 Jean Perrin and his students tracked grains of resin under a microscope and found just that. Several unrelated methods gave nearly the same count of molecules in a given amount of matter. Even Wilhelm Ostwald, a famous doubter, gave in.",
+      "url": "https://arxiv.org/abs/0705.1951"
+    },
+    {
+      "id": "gravitational-waves",
+      "field": "gravity",
+      "name": "Gravitational Waves",
+      "question": "Does gravity travel as waves?",
+      "asked": 1916,
+      "answered": 2015,
+      "how": "Einstein predicted ripples in space in 1916 and later doubted them himself. On 14 September 2015 the arms of detectors in Louisiana and Washington State stretched by a tiny fraction of a proton's width, seven thousandths of a second apart. The cause was two black holes, about 29 and 36 times the Sun's mass, that merged about 1.3 billion years ago.",
+      "url": "https://arxiv.org/abs/1609.09400"
+    }
+  ]
+}

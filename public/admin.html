@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Look after the theories</title>
+<style>
+  :root {
+    --sheet: #fbf6e6; --ink: #10212b; --ink-2: #4a5a62; --rule: #d9cda3; --land: #f2dfa7; --magenta: #c2186b;
+    --serif: "Alegreya", Georgia, serif; --sans: "Alegreya Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; color: var(--ink); background: var(--sheet); font: 18px/1.45 var(--sans); }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; }
+  h1 { margin: 0 0 8px; font: 700 32px/1.15 var(--serif); }
+  h2 { margin: 40px 0 0; font: 700 23px/1.2 var(--serif); }
+  p { margin: 0 0 12px; max-width: 62ch; }
+  .quiet { color: var(--ink-2); font-size: 16px; }
+  label { display: block; margin: 20px 0 6px; font-weight: 700; }
+  input { width: 100%; max-width: 420px; height: 44px; padding: 0 12px; color: inherit; background: transparent; border: 1px solid var(--ink-2); border-radius: 2px; font: inherit; }
+  button { min-height: 40px; padding: 8px 14px; color: inherit; background: transparent; border: 1px solid var(--ink-2); border-radius: 2px; font: inherit; font-size: 16px; line-height: 1.2; cursor: pointer; }
+  button:hover { border-color: var(--ink); background: var(--land); }
+  button:disabled { opacity: 0.5; cursor: default; }
+  button.main { color: var(--sheet); background: var(--ink); border-color: var(--ink); font-weight: 700; }
+  button.danger { color: var(--magenta); border-color: var(--magenta); }
+  :focus-visible { outline: 2px solid var(--magenta); outline-offset: 2px; }
+  a { color: inherit; text-decoration-color: var(--magenta); text-underline-offset: 3px; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+  #said { min-height: 26px; margin: 16px 0 0; }
+  #said.bad { color: var(--magenta); }
+  ul { margin: 12px 0 0; padding: 0; list-style: none; }
+  li { padding: 16px 0; border-top: 1px solid var(--rule); }
+  .text { margin: 0; max-width: none; font-family: var(--serif); font-size: 19px; white-space: pre-line; overflow-wrap: anywhere; }
+  .meta { margin: 6px 0 0; max-width: none; color: var(--ink-2); font-size: 16px; overflow-wrap: anywhere; }
+  .flag { color: var(--magenta); font-weight: 700; }
+  code { padding: 2px 4px; background: var(--land); border-radius: 2px; font-size: 16px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Look after the theories</h1>
+
+  <form id="door">
+    <p>Enter the key you saved in Vercel as <code>ADMIN_KEY</code>. This tab remembers it until you close it.</p>
+    <label for="key">Key</label>
+    <input id="key" type="password" autocomplete="current-password" spellcheck="false">
+    <div class="row"><button class="main" type="submit">Open</button><button type="button" id="make">I need a key</button></div>
+    <p id="made" hidden style="margin-top:16px">Here is a new one: <code id="fresh"></code><br>Save it somewhere safe, then add it in Vercel as <code>ADMIN_KEY</code> and redeploy.</p>
+  </form>
+
+  <div id="desk" hidden>
+    <p class="quiet" id="sum"></p>
+    <div class="row"><button type="button" id="again">Refresh</button><button type="button" id="leave">Forget the key</button></div>
+  </div>
+  <p id="said" role="status"></p>
+
+  <div id="lists" hidden>
+    <section><h2>Hidden</h2><p class="quiet">Nobody can see these. Restoring one also stops later reports from hiding it again.</p><ul id="hidden"></ul></section>
+    <section><h2>Reported</h2><p class="quiet">Still on show. Three reports hide a theory unless you have chosen to keep it.</p><ul id="reported"></ul></section>
+    <section><h2>Newest</h2><ul id="newest"></ul><div class="row"><button type="button" id="older" hidden>Show older</button></div></section>
+  </div>
+</main>
+
+<script src="/admin.js"></script>
+</body>
+</html>

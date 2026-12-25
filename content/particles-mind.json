@@ -1,0 +1,1419 @@
+{
+  "questions": [
+    {
+      "id": "weak-gravity",
+      "field": "particles",
+      "name": "Gravity's Weakness",
+      "question": "Why is gravity so much weaker than the other forces?",
+      "status": "framing",
+      "asked": {
+        "year": 1937,
+        "approx": true,
+        "who": "Paul Dirac, struck by the ratio between electric and gravitational pull"
+      },
+      "scene": "Rub a balloon on a jumper and hold it over a scrap of paper. The paper jumps. A dusting of borrowed electrons has just out-pulled the entire Earth. Inside a hydrogen atom the contest is even more lopsided: the electric pull between proton and electron beats their gravity by a factor of about 10³⁹.",
+      "known": "Physicists now put the puzzle in terms of energy. The Higgs boson, whose field gives other elementary particles their mass, weighs in at 125 billion electronvolts (GeV). Gravity between particles should become strong only near 10¹⁹ GeV, about a hundred thousand trillion times higher. In quantum theory a particle like the Higgs ought to be dragged up towards the heaviest scale it can feel. It sits near the bottom. Gravity, meanwhile, has been checked down to 52 micrometres and still follows Newton's rule.",
+      "unknown": "Experts split on whether anything needs explaining. One side says that effects which must cancel to some thirty decimal places are a clue, and expected new particles near the Higgs to do the cancelling. The Large Hadron Collider has found none. The other side, Sabine Hossenfelder among them, answers that a constant is only unlikely if you know the odds, and nobody has odds for universes. On that view the weakness is a measured fact and the search for its cause was a mistake.",
+      "ideas": [
+        {
+          "id": "supersymmetry",
+          "name": "Supersymmetry",
+          "text": "Every known particle has a heavier partner, and the two sets of effects on the Higgs cancel. It is mathematically tight and was predicted to show up near the Higgs mass. Searches at the LHC since 2010 have found none of the partners."
+        },
+        {
+          "id": "extra-dimensions",
+          "name": "Leaking gravity",
+          "text": "Gravity is as strong as the rest but spreads into hidden dimensions, so we feel a diluted share. The idea can be tested on a laboratory bench. Both the bench tests and the LHC have so far come back empty."
+        },
+        {
+          "id": "selection",
+          "name": "One universe of many",
+          "text": "The Higgs mass varies from place to place in a larger cosmos, and complex atoms need it small. It explains why colliders see nothing new. Its trouble is that the other places cannot be visited or, so far, tested."
+        },
+        {
+          "id": "no-puzzle",
+          "name": "Nothing to explain",
+          "text": "The Higgs mass is simply a number to be measured, like any other. This fits all the data and assumes nothing extra. Critics reply that asking why numbers look odd has paid off before: it gave the mass of the charm quark before that particle was found."
+        }
+      ],
+      "settle": "A superpartner, a heavy relative of the Higgs or a departure from Newton's law at short range would point to a cause. An empty search settles nothing, since a world with no new particles within reach is perfectly consistent.",
+      "next": {
+        "when": "mid-2030",
+        "what": "After a shutdown begun in 2026, the High-Luminosity LHC is due to start, built for ten times the collisions originally planned.",
+        "url": "https://home.cern/science/accelerators/hilumi-lhc"
+      },
+      "working": [
+        {
+          "who": "ATLAS and CMS, CERN",
+          "what": "Combing recorded LHC collisions for superpartners and extra dimensions, and measuring how the Higgs interacts with itself.",
+          "url": "https://arxiv.org/abs/2504.00672"
+        },
+        {
+          "who": "Eöt-Wash group, University of Washington",
+          "what": "Testing Newton's law with torsion balances at separations down to about a twentieth of a millimetre.",
+          "url": "https://arxiv.org/abs/2002.11761"
+        }
+      ],
+      "help": [
+        {
+          "what": "Lend your computer's idle time to LHC@home, which runs collision and accelerator simulations for CERN.",
+          "url": "https://lhcathome.cern.ch/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The hierarchy problem and new dimensions at a millimeter",
+          "by": "Nima Arkani-Hamed, Savas Dimopoulos and Gia Dvali, Physics Letters B",
+          "year": 1998,
+          "url": "https://arxiv.org/abs/hep-ph/9803315"
+        },
+        {
+          "title": "New Test of the Gravitational 1/r² Law at Separations down to 52 μm",
+          "by": "J. G. Lee and colleagues, Physical Review Letters",
+          "year": 2020,
+          "url": "https://arxiv.org/pdf/2002.11761"
+        },
+        {
+          "title": "A Deepening Crisis Forces Physicists to Rethink Structure of Nature's Laws",
+          "by": "Natalie Wolchover, Quanta Magazine",
+          "year": 2022,
+          "url": "https://www.quantamagazine.org/a-deepening-crisis-forces-physicists-to-rethink-the-structure-of-natures-laws-20220301/"
+        },
+        {
+          "title": "Naturalness: A Snowmass White Paper",
+          "by": "Nathaniel Craig",
+          "year": 2022,
+          "url": "https://arxiv.org/abs/2205.05708"
+        },
+        {
+          "title": "Lost in Math? A review of 'Lost in Math: How Beauty Leads Physics Astray', by Sabine Hossenfelder",
+          "by": "Jeremy Butterfield, Physics in Perspective",
+          "year": 2019,
+          "url": "https://arxiv.org/pdf/1902.03480"
+        }
+      ],
+      "doors": [
+        {
+          "to": "dark-energy",
+          "why": "Quantum theory expects both the Higgs mass and the energy of empty space to be enormously larger than they are. If one is small only because observers need it small, the same argument could cover the other, and no new particle need exist."
+        },
+        {
+          "to": "three-dimensions",
+          "why": "If gravity is feeble because it leaks into hidden directions, space has more than three dimensions, and the rule for gravity's pull should change at their size. One torsion balance on a bench could bear on both puzzles."
+        },
+        {
+          "to": "dark-matter",
+          "why": "The partner particles proposed to keep the Higgs light came with a bonus: in many versions the lightest is stable and could be dark matter. Each empty search at the LHC weakens a favourite answer to both gravity's weakness and dark matter."
+        },
+        {
+          "to": "constants",
+          "why": "Gravity's feebleness is one constant that looks odd among many. If the constants of nature are accidents of our particular universe, its weakness needs no mechanism. If a mechanism for gravity is found, the rest look more likely to have reasons too."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "magnetic-monopoles",
+      "field": "particles",
+      "name": "Magnetic Monopoles",
+      "question": "Can a magnetic north pole exist without a south?",
+      "status": "open",
+      "asked": {
+        "year": 1931,
+        "approx": false,
+        "who": "Paul Dirac, in a paper on quantised singularities in the electromagnetic field"
+      },
+      "scene": "On Sunday 14 February 1982, in an empty laboratory at Stanford, a chart recorder wired to a small superconducting loop drew one sudden step. It was the size a single magnetic pole would leave by passing through. Blas Cabrera found it when he read the chart. Bigger loops were built. One in London jumped once in 1985. Nothing has followed.",
+      "known": "Saw a bar magnet in half and you get two magnets, each with a north and a south. Every magnet ever cut has behaved that way. Yet in 1931 Paul Dirac showed that a single lone pole, anywhere, would force all electric charge to come in equal steps, which it does. In 1974 Gerard 't Hooft and Alexander Polyakov found that theories uniting the forces produce such poles whether you want them or not. Lead collisions at CERN's LHC have ruled out the simplest kind below 80 to 120 GeV (billion electronvolts), depending on the model used.",
+      "unknown": "Nobody can say how heavy a monopole is, and that decides where to look. The unified theories point to something around 10¹⁶ GeV, far beyond any machine, so such poles could only be left over from the first instant of the universe. They should then have been common. A burst of early expansion could have thinned them until almost none are left within reach. Finding none is therefore weak evidence. Cabrera's step was never confirmed, and a mechanical jolt may have caused it.",
+      "ideas": [
+        {
+          "id": "relics",
+          "name": "Heavy relics",
+          "text": "Monopoles formed as the infant universe cooled and still drift through space. Unified theories demand them, which is the best reason to believe. They would be too heavy to make on Earth, and inflation may have spread them too thin to meet."
+        },
+        {
+          "id": "light-poles",
+          "name": "Lighter poles",
+          "text": "Some versions of the theory allow monopoles light enough for a collider. They could be made in the fierce magnetic fields of passing lead nuclei at the LHC. The searches there have so far turned up nothing."
+        },
+        {
+          "id": "no-poles",
+          "name": "No poles at all",
+          "text": "Magnetism only ever comes from moving charge and spin, as every measurement to date suggests. It is the simplest reading of the evidence. It leaves the exact match between the charges of proton and electron needing some other cause."
+        }
+      ],
+      "settle": "One pole trapped in a lump of metal would set off the same permanent current each time it passed through a superconducting loop, in any laboratory. Two separate detectors recording the same passage would also do. Empty searches can only show how rare monopoles must be.",
+      "next": null,
+      "working": [
+        {
+          "who": "MoEDAL, CERN",
+          "what": "Hunting for trapped monopoles in metal bars and old beam pipe exposed to LHC collisions.",
+          "url": "https://arxiv.org/abs/2402.15682"
+        },
+        {
+          "who": "ATLAS, CERN",
+          "what": "Searching recorded collisions for pairs of monopoles made when lead nuclei graze past one another.",
+          "url": "https://arxiv.org/abs/2408.11035"
+        },
+        {
+          "who": "IceCube, South Pole",
+          "what": "Watching a cubic kilometre of Antarctic ice for the bright track of a fast monopole.",
+          "url": "https://arxiv.org/abs/2109.13719"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Quantised singularities in the electromagnetic field",
+          "by": "Paul Dirac, Proceedings of the Royal Society A",
+          "year": 1931,
+          "url": "https://ui.adsabs.harvard.edu/abs/1931RSPSA.133...60D/abstract"
+        },
+        {
+          "title": "Search for magnetic monopole pair production in ultraperipheral Pb+Pb collisions",
+          "by": "ATLAS Collaboration",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2408.11035"
+        },
+        {
+          "title": "Introduction to Magnetic Monopoles",
+          "by": "Arttu Rajantie",
+          "year": 2012,
+          "url": "https://arxiv.org/abs/1204.3077"
+        },
+        {
+          "title": "Cabrera counts flux quanta to find a Dirac monopole",
+          "by": "Gloria B. Lubkin, Physics Today",
+          "year": 1982,
+          "url": "https://aip.brightspotcdn.com/PTO.v35.i6.17_1.online.pdf"
+        },
+        {
+          "title": "Magnetic monopoles revisited: Models and searches at colliders and in the cosmos",
+          "by": "Nick Mavromatos and Vasiliki Mitsou",
+          "year": 2020,
+          "url": "https://arxiv.org/abs/2005.05100"
+        }
+      ],
+      "doors": [
+        {
+          "to": "inflation",
+          "why": "Alan Guth was worrying about the missing monopoles when he hit on inflation, which would thin them almost to nothing. A steady trickle of heavy monopoles today would be hard to square with inflation as usually told."
+        },
+        {
+          "to": "constants",
+          "why": "Dirac showed that one magnetic monopole would fix electric charge in equal steps and tie its strength to the monopole's own. Finding one would explain why charge comes only in whole steps, though the size of the step would still have to be measured."
+        },
+        {
+          "to": "matter-antimatter",
+          "why": "The unified theories that predict magnetic monopoles also let protons decay, breaking the rule that keeps matter from vanishing. A universe that started even between matter and antimatter needs that rule broken. A monopole would make such theories far more believable."
+        },
+        {
+          "to": "cosmic-rays",
+          "why": "Light monopoles would be whipped to tremendous speeds by the galaxy's magnetic field and strike the atmosphere like cosmic rays. Detectors built to trace the highest-energy cosmic rays therefore also search for single magnetic poles."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "neutrino-mass",
+      "field": "particles",
+      "name": "Neutrino Mass",
+      "question": "How heavy are neutrinos, and what makes them so light?",
+      "status": "open",
+      "asked": {
+        "year": 1930,
+        "approx": false,
+        "who": "Wolfgang Pauli, guessing the new particle's mass in a letter to colleagues in Tübingen"
+      },
+      "scene": "On 4 December 1930 Wolfgang Pauli skipped a physics meeting in Tübingen and sent a letter that opened \"Dear Radioactive Ladies and Gentlemen\". It proposed an unseen particle to rescue the conservation of energy, and guessed that it weighed at most a hundredth of a proton. He was too generous by a factor of at least twenty million.",
+      "known": "Neutrinos change type as they travel, which they could not do if all of them had no mass. At Karlsruhe the KATRIN experiment, whose spectrometer is the size of a house, measures electrons from decaying tritium to see how much energy the neutrino keeps back. After 259 days of data it reported in 2025, with 90 per cent confidence, that the mass is below 0.45 electronvolts. An electron is more than a million times heavier. No other known particle with mass comes close to being so light.",
+      "unknown": "KATRIN gives a ceiling, and the changes of type give only differences between masses, so the true values are missing. So is their order. Nobody knows either whether a neutrino is its own antiparticle, as Ettore Majorana suggested in 1937. KATRIN cannot tell, because its electrons look the same in both cases. That needs a rare nuclear decay that emits two electrons and no neutrinos. In xenon, the KamLAND-Zen experiment finds that its half-life, if it happens at all, is longer than 3.8 × 10²⁶ years.",
+      "ideas": [
+        {
+          "id": "seesaw",
+          "name": "The seesaw",
+          "text": "Each neutrino has an extremely heavy partner, and the heavier the partner, the lighter the neutrino. It explains the tiny masses in a single stroke and makes neutrinos their own antiparticles. The partners may be too heavy ever to be made."
+        },
+        {
+          "id": "dirac",
+          "name": "Ordinary but feeble",
+          "text": "Neutrinos get mass from the Higgs field as electrons do, with a far weaker grip. It needs no new kind of particle behaviour. It does need a coupling around a million million times weaker than the top quark's, with no reason given."
+        },
+        {
+          "id": "loops",
+          "name": "Borrowed mass",
+          "text": "Neutrinos have no mass at first and pick up a little through fleeting encounters with undiscovered particles. That makes smallness natural and could put the new particles within a collider's range. So far none has turned up."
+        }
+      ],
+      "settle": "Neutrinoless double beta decay, seen in two different elements, would prove that neutrinos are their own antiparticles. For the mass itself, tritium experiments, cosmology and the mass ordering would all have to agree on one set of numbers.",
+      "next": {
+        "when": "early 2030s",
+        "what": "JUNO, running since August 2025, should have the roughly six years of data needed to say which neutrino is heaviest.",
+        "url": "https://physicstoday.aip.org/news/next-generation-underground-neutrino-detector-in-china-up-and-running"
+      },
+      "working": [
+        {
+          "who": "KATRIN, Karlsruhe",
+          "what": "Analysing about 1,000 days of tritium data gathered by 2025, sensitive to masses down to 0.3 electronvolts.",
+          "url": "https://arxiv.org/pdf/2601.00248"
+        },
+        {
+          "who": "JUNO, Jiangmen, China",
+          "what": "Measuring reactor neutrinos in 20,000 tonnes of liquid to find the order of the masses.",
+          "url": "https://physicstoday.aip.org/news/next-generation-underground-neutrino-detector-in-china-up-and-running"
+        },
+        {
+          "who": "LEGEND-200, Gran Sasso",
+          "what": "Watching enriched germanium under an Italian mountain for double beta decay without neutrinos.",
+          "url": "https://arxiv.org/pdf/2505.10440"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Direct neutrino-mass measurement based on 259 days of KATRIN data",
+          "by": "KATRIN Collaboration, Science",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2406.13516"
+        },
+        {
+          "title": "Search for Majorana Neutrinos with the Complete KamLAND-Zen Dataset",
+          "by": "KamLAND-Zen Collaboration, Physical Review Letters",
+          "year": 2025,
+          "url": "https://arxiv.org/pdf/2406.11438"
+        },
+        {
+          "title": "Pauli's letter of the 4th of December 1930",
+          "by": "Wolfgang Pauli, translation at Royal Holloway, University of London",
+          "year": 1930,
+          "url": "https://www.pp.rhul.ac.uk/~ptd/TEACHING/PH2510/pauli-letter.html"
+        },
+        {
+          "title": "KATRIN sets tighter limit on neutrino mass",
+          "by": "Physics World",
+          "year": 2025,
+          "url": "https://physicsworld.com/a/katrin-sets-tighter-limit-on-neutrino-mass/"
+        },
+        {
+          "title": "Next-generation underground neutrino detector in China up and running",
+          "by": "Physics Today",
+          "year": 2025,
+          "url": "https://physicstoday.aip.org/news/next-generation-underground-neutrino-detector-in-china-up-and-running"
+        }
+      ],
+      "doors": [
+        {
+          "to": "matter-antimatter",
+          "why": "If neutrinos are their own antiparticles, their heavy partners in the early universe could have decayed slightly more often into matter. That small bias might be why anything is left. Neutrinoless double beta decay would lend that story support."
+        },
+        {
+          "to": "dark-energy",
+          "why": "Galaxy maps weigh all the neutrinos in the universe at once, and the answer depends on how dark energy behaves. If dark energy is fading, neutrinos have room to weigh what laboratories require. If it is constant, the maps squeeze them uncomfortably."
+        },
+        {
+          "to": "dark-matter",
+          "why": "A fourth, heavier kind of neutrino that feels almost nothing but gravity could be dark matter. If it mixes slightly with the others, it would leave a kink in the tritium electrons that weigh ordinary neutrinos, so one apparatus can hunt for both."
+        },
+        {
+          "to": "three-generations",
+          "why": "Each generation of matter has a neutrino of its own, yet neutrinos mix between generations far more freely than quarks do. Any rule that explains the three copies has to explain the odd masses of neutrinos as well."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "three-generations",
+      "field": "particles",
+      "name": "Three Generations",
+      "question": "Why does nature build every matter particle in three weights?",
+      "status": "open",
+      "asked": {
+        "year": 1947,
+        "approx": true,
+        "who": "Isidor Rabi, once the muon proved to be nothing more than a heavy electron"
+      },
+      "scene": "In 1937 Carl Anderson and Seth Neddermeyer, sorting cosmic-ray tracks at Caltech, reported a particle no theory had asked for. It behaved like an electron in every way and weighed about 200 times as much. When its nature finally became clear in the 1940s, Isidor Rabi is said to have asked, \"Who ordered that?\" It was the right complaint.",
+      "known": "The everyday world runs on four matter particles: two quarks, the electron and a neutrino. Nature supplies that set again, heavier, and then again. The electron's copies are the muon, about 207 times heavier, and the tau, about 3,500 times. The heavy sets fall apart almost at once. There seem to be exactly three. Collisions at CERN's LEP machine measured how many kinds of light neutrino exist and got 2.9963, give or take 0.0074.",
+      "unknown": "The Standard Model would work with one generation, so it cannot say why there are three, or why the copies weigh what they do. Thirteen of its adjustable numbers, against three for the strengths of the forces, describe quark and electron-family masses and mixing, all filled in by experiment. The natural guess is that the heavier copies are the light ones in an excited state, like a plucked string. A muon should then settle into an electron with a flash of light. None has ever been seen to.",
+      "ideas": [
+        {
+          "id": "family-symmetry",
+          "name": "A family symmetry",
+          "text": "A hidden symmetry relates the three sets and broke in stages, giving each a different mass. It can reproduce the pattern of masses neatly. Evidence is the trouble: at best, future experiments could reveal signs of some versions."
+        },
+        {
+          "id": "hidden-shape",
+          "name": "Shape of hidden space",
+          "text": "In string theory the number of copies is set by the holes in tiny curled-up dimensions. The count of three then becomes geometry. Unfortunately a vast number of shapes are allowed, and nothing yet picks ours."
+        },
+        {
+          "id": "smaller-parts",
+          "name": "Smaller parts",
+          "text": "Quarks and electrons are built from something smaller, and the generations are different arrangements. It worked for atoms and for nuclei. Colliders have probed quarks and electrons at ever finer scales and found no parts."
+        }
+      ],
+      "settle": "A muon turning into three electrons, or any other forbidden jump between copies, would show that something unknown connects the generations. A theory that predicts even one mass ratio before measurement would count for more still.",
+      "next": {
+        "when": "late 2027",
+        "what": "Mu2e at Fermilab is scheduled to begin its first physics run, about a month of hunting for muons that become electrons.",
+        "url": "https://arxiv.org/abs/2612.04125"
+      },
+      "working": [
+        {
+          "who": "Mu3e, Paul Scherrer Institute",
+          "what": "Built to check whether a muon ever decays into three electrons, which the Standard Model all but forbids.",
+          "url": "https://arxiv.org/abs/1301.6113"
+        },
+        {
+          "who": "Belle II, Japan",
+          "what": "Testing whether B particles treat the tau and its lighter cousins alike.",
+          "url": "https://arxiv.org/pdf/2504.11220"
+        },
+        {
+          "who": "Mu2e, Fermilab",
+          "what": "Testing its detectors before looking for muons that turn directly into electrons beside a nucleus.",
+          "url": "https://arxiv.org/abs/2612.04125"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Improved Bhabha cross section at LEP and the number of light neutrino species",
+          "by": "Patrick Janot and Stanisław Jadach, Physics Letters B",
+          "year": 2020,
+          "url": "https://arxiv.org/pdf/1912.02067"
+        },
+        {
+          "title": "Muon Decay and Physics Beyond the Standard Model",
+          "by": "Yoshitaka Kuno and Yasuhiro Okada",
+          "year": 1999,
+          "url": "https://arxiv.org/abs/hep-ph/9909265"
+        },
+        {
+          "title": "Recent Progress in Flavor Model Building",
+          "by": "Wolfgang Altmannshofer and Admir Greljo",
+          "year": 2024,
+          "url": "https://arxiv.org/html/2412.04549v1"
+        },
+        {
+          "title": "Why Do Matter Particles Come in Threes? A Physics Titan Weighs In",
+          "by": "Charlie Wood, Quanta Magazine",
+          "year": 2020,
+          "url": "https://www.quantamagazine.org/why-do-matter-particles-come-in-threes-a-physics-titan-weighs-in-20200330/"
+        },
+        {
+          "title": "Precision Muon Physics",
+          "by": "T. P. Gorringe and D. W. Hertzog",
+          "year": 2015,
+          "url": "https://arxiv.org/abs/1506.01465"
+        }
+      ],
+      "doors": [
+        {
+          "to": "matter-antimatter",
+          "why": "In the Standard Model, quarks can treat matter and antimatter differently only if there are at least three generations. The effect measured so far is far too small to explain why matter won, so the extra copies cannot be the whole answer."
+        },
+        {
+          "to": "constants",
+          "why": "Most of the unexplained numbers in particle physics are the masses and mixings of the three generations. A rule that produced the three copies and their weights would explain most of those constants at once."
+        },
+        {
+          "to": "three-dimensions",
+          "why": "If space has extra dimensions curled up too small to see, their shape could decide how many generations of matter exist. Then three copies of the electron and three visible dimensions would both be facts about geometry."
+        },
+        {
+          "to": "neutrino-mass",
+          "why": "Each generation of matter has its own neutrino, and the three swap identities in flight. Learning which neutrino is heaviest would test whether they follow the ladder of masses that the other three-generation families climb."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "constants",
+      "field": "particles",
+      "name": "The Constants",
+      "question": "Why do the constants of nature have the values they have?",
+      "status": "open",
+      "asked": {
+        "year": 1929,
+        "approx": true,
+        "who": "Arthur Eddington, trying to derive the strength of electricity by pure thought"
+      },
+      "scene": "In 1929 Arthur Eddington, famous for confirming that the Sun bends starlight, announced that he had worked out from pure mathematics why electricity is as strong as it is. The answer was the whole number 136. When better measurements came out nearer 137, he found a reason to add one. His colleagues were not persuaded.",
+      "known": "The number Eddington wanted is the fine-structure constant, which sets how strongly light and matter grip each other. In 2020 a team in Paris measured how rubidium atoms recoil when they absorb laser light, and found it to be 1 divided by 137.035999206, good to 81 parts in a trillion. Atomic clocks compared in Germany show that it is not drifting by more than a few parts in a billion billion each year. By one careful count, particle physics and cosmology need 31 such numbers, and each has to be got by measuring.",
+      "unknown": "Nobody can calculate a single one of them from something deeper. The hope since Eddington has been a final theory with no loose dials, and nearly a century of trying has produced none that works. String theory once looked like the candidate and now appears to allow an immense number of possible universes. Even the measuring has a snag: a Berkeley experiment using caesium disagrees with Paris by about 5.5 times their combined margin of error, so at least one of them probably hides an error.",
+      "ideas": [
+        {
+          "id": "final-theory",
+          "name": "A final theory",
+          "text": "Some deeper law allows only one set of values. Physics has done this before: the strength of magnetism turned out to follow from electricity and light. No accepted theory yet produces a constant from mathematics alone."
+        },
+        {
+          "id": "many-universes",
+          "name": "Many universes",
+          "text": "The values differ from universe to universe, and we live where they allow stars and chemistry. Steven Weinberg used this in 1987 to cap the cosmological constant, years before it was measured. Critics object that universes we cannot observe can excuse almost any number."
+        },
+        {
+          "id": "changing",
+          "name": "They depend on where",
+          "text": "The constants are set by fields that could take other values long ago or far away. Several theories beyond the present one expect that. Clocks, old quasar light and a natural reactor in Gabon have found no agreed sign of change."
+        },
+        {
+          "id": "brute",
+          "name": "They just are",
+          "text": "Explanations stop somewhere, and they may stop here. The view assumes nothing and conflicts with nothing. It has one practical fault, which is that it would have told Newton and Maxwell to stop as well."
+        }
+      ],
+      "settle": "A theory that yields one constant to its measured digits, with nothing slipped in by hand, would settle much of it. Proof that a constant drifts would show it is not basic. If they vary from universe to universe, perhaps nothing could.",
+      "next": null,
+      "working": [
+        {
+          "who": "JILA and TU Wien",
+          "what": "Building a thorium nuclear clock, expected to be far more sensitive to any drift in the fine-structure constant.",
+          "url": "https://arxiv.org/abs/2407.17300"
+        },
+        {
+          "who": "Kastler Brossel Laboratory, Paris",
+          "what": "Measuring the fine-structure constant by the recoil of rubidium atoms struck by laser light.",
+          "url": "https://www.cnrs.fr/en/press/french-team-has-improved-measurement-fundamental-physical-constant"
+        },
+        {
+          "who": "PTB, Braunschweig",
+          "what": "Comparing optical clocks of different kinds to see whether any constant is changing.",
+          "url": "https://arxiv.org/abs/2010.06620"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Fundamental constants: from measurement to the universe, a window on gravitation and cosmology",
+          "by": "Jean-Philippe Uzan",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2410.07281"
+        },
+        {
+          "title": "Physicists Nail Down the 'Magic Number' That Shapes the Universe",
+          "by": "Natalie Wolchover, Quanta Magazine",
+          "year": 2020,
+          "url": "https://www.quantamagazine.org/physicists-measure-the-magic-fine-structure-constant-20201202/"
+        },
+        {
+          "title": "Improved limits for violations of local position invariance from atomic clock comparisons",
+          "by": "Richard Lange and colleagues, Physical Review Letters",
+          "year": 2021,
+          "url": "https://arxiv.org/pdf/2010.06620"
+        },
+        {
+          "title": "On Arthur Eddington's Theory of Everything",
+          "by": "Helge Kragh",
+          "year": 2015,
+          "url": "https://arxiv.org/pdf/1510.04046"
+        },
+        {
+          "title": "Dimensionless constants, cosmology and other dark matters",
+          "by": "Max Tegmark, Anthony Aguirre, Martin Rees and Frank Wilczek, Physical Review D",
+          "year": 2006,
+          "url": "https://arxiv.org/pdf/astro-ph/0511774"
+        }
+      ],
+      "doors": [
+        {
+          "to": "why-maths-works",
+          "why": "If a constant of nature were ever derived from mathematics alone, it would be strong evidence that the universe is mathematical underneath. If the constants are accidents, mathematics describes the rules but cannot supply the numbers."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "Small changes to some constants could rule out stars or carbon chemistry. If life elsewhere turns out to run on quite different chemistry, the claim that the constants are finely tuned for life becomes weaker."
+        },
+        {
+          "to": "dark-energy",
+          "why": "The energy of empty space is the most extreme constant of all. If dark energy proves to be changing with time, a light field may be driving it, and in many theories the same field would make other constants drift too."
+        },
+        {
+          "to": "magnetic-monopoles",
+          "why": "A single magnetic monopole would explain why electric charge comes in equal steps, and would link its size to the pole's strength. Few other discoveries could tie one constant of nature so firmly to another."
+        },
+        {
+          "to": "weak-gravity",
+          "why": "Gravity's weakness is one of the most lopsided entries in the list of constants. If the values were settled by chance, it needs no cause. If new physics is found to hold gravity down, chance becomes a poorer explanation for the others."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "cosmic-rays",
+      "field": "particles",
+      "name": "Cosmic Rays",
+      "question": "Where do cosmic rays come from, above all the most powerful?",
+      "status": "open",
+      "asked": {
+        "year": 1912,
+        "approx": false,
+        "who": "Victor Hess, whose balloon flights showed radiation growing stronger with height"
+      },
+      "scene": "Before dawn on 27 May 2021, 23 detectors standing in the Utah desert were hit at once. They had caught the debris of one particle striking the air far above, with about 240 billion billion electronvolts of energy. The researchers named it Amaterasu, after the Japanese sun goddess. It seemed to come from an almost empty part of the sky.",
+      "known": "Cosmic rays are mostly bare atomic nuclei. Amaterasu carried about as much energy as a brick dropped from waist height, packed into something smaller than an atom. In Argentina the Pierre Auger Observatory has recorded the strongest rays since 2004 and now covers 3,000 square kilometres. It found that the powerful ones arrive slightly unevenly, from beyond our galaxy, and that they grow heavier as the energy rises. Weaker ones are partly traced: China's LHAASO has linked some to black holes feeding on companion stars.",
+      "unknown": "The obvious method is to look back along the path, and it fails. Cosmic rays are electrically charged, so magnetic fields between the galaxies bend them by amounts nobody can map well. Distance is limited too, because the most energetic ones lose energy to the faint afterglow of the big bang. Their sources must be fairly near, by cosmic standards. Yet Amaterasu seems to point back to the Local Void, where there are hardly any galaxies at all.",
+      "ideas": [
+        {
+          "id": "active-galaxies",
+          "name": "Black-hole jets",
+          "text": "Giant black holes fire jets that could act as accelerators millions of light years long. Nearby Centaurus A lies in a mildly crowded patch of cosmic-ray sky. The match is suggestive, short of proof, and no nearby jet lies in Amaterasu's direction."
+        },
+        {
+          "id": "star-mergers",
+          "name": "Colliding neutron stars",
+          "text": "When two neutron stars merge they briefly make huge magnetic fields and very heavy nuclei. Glennys Farrar argued in 2025 that this accounts for how alike the rays are in energy per unit of charge. It predicts particles heavier than iron, which detectors cannot yet pick out."
+        },
+        {
+          "id": "starbursts",
+          "name": "Starburst galaxies",
+          "text": "Galaxies making stars at a furious rate drive strong winds, and arrival directions match a catalogue of them better than chance. The match is hard to interpret, because the tests ignore how our galaxy's magnetic field shifts each ray."
+        }
+      ],
+      "settle": "Identifying each particle's charge as it lands would show how far it was bent, and let astronomers trace the least-deflected ones home. A neutrino or gamma ray arriving from the same spot would seal the case.",
+      "next": {
+        "when": "to at least 2035",
+        "what": "The Pierre Auger Observatory runs on with upgraded detectors that separate light nuclei from heavy ones.",
+        "url": "https://arxiv.org/abs/2508.08056"
+      },
+      "working": [
+        {
+          "who": "Pierre Auger Observatory, Argentina",
+          "what": "Measuring the mass of the highest-energy arrivals over 3,000 square kilometres of grassland.",
+          "url": "https://arxiv.org/abs/2507.10292"
+        },
+        {
+          "who": "Telescope Array, Utah",
+          "what": "Enlarging its desert array, with half the extension running, to catch more of the rarest northern events.",
+          "url": "https://arxiv.org/abs/2606.28051"
+        },
+        {
+          "who": "LHAASO, Sichuan",
+          "what": "Mapping gamma rays that betray cosmic accelerators inside the Milky Way.",
+          "url": "https://arxiv.org/abs/2410.08988"
+        }
+      ],
+      "help": [
+        {
+          "what": "Turn a phone with its camera covered into a small cosmic-ray detector with the CREDO app.",
+          "url": "https://scistarter.org/credo-cosmic-ray-extremely-distributed-observatory"
+        }
+      ],
+      "sources": [
+        {
+          "title": "An extremely energetic cosmic ray observed by a surface detector array",
+          "by": "Telescope Array Collaboration, Science",
+          "year": 2023,
+          "url": "https://arxiv.org/pdf/2311.14231"
+        },
+        {
+          "title": "Telescope Array detects second highest-energy cosmic ray ever",
+          "by": "University of Utah",
+          "year": 2023,
+          "url": "https://www.physics.utah.edu/news/telescope-array-detects-second-highest-energy-cosmic-ray-ever/"
+        },
+        {
+          "title": "Binary neutron star mergers as the source of the highest energy cosmic rays",
+          "by": "Glennys Farrar, Physical Review Letters",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2405.12004v2"
+        },
+        {
+          "title": "Probing UHECR sources: Constraints from cosmic-ray measurements",
+          "by": "Teresa Bister",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2508.20767"
+        },
+        {
+          "title": "Measurements of the Penetrating Radiation during Seven Balloon Flights",
+          "by": "Victor Hess, translated by A. De Angelis and C. Arcaro",
+          "year": 1912,
+          "url": "https://arxiv.org/abs/1808.02927"
+        }
+      ],
+      "doors": [
+        {
+          "to": "dark-matter",
+          "why": "One proposal says that some of the most energetic cosmic rays are the wreckage of superheavy dark matter particles decaying nearby. They would arrive with many gamma rays. Auger has found no clear stream of those, which limits both the idea and that kind of dark matter."
+        },
+        {
+          "to": "early-black-holes",
+          "why": "Jets from giant black holes are leading suspects for launching the strongest cosmic rays. If such black holes were already common when the universe was young, particles like Amaterasu may have been launched for most of cosmic history, though only nearby ones reach us with such energy."
+        },
+        {
+          "to": "magnetic-monopoles",
+          "why": "A light enough magnetic monopole would be hurled along by the same fields that bend cosmic rays, reaching enormous energy with no exotic engine. Arrays built for cosmic rays have therefore looked for monopole tracks, and their silence limits how many exist."
+        },
+        {
+          "to": "three-generations",
+          "why": "Cosmic rays striking the air gave us the muon, the first hint that matter comes in extra copies. Showers from the most powerful rays still contain more muons than models expect, so either the models or the particles are misread."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "hard-problem",
+      "field": "mind",
+      "name": "The Hard Problem",
+      "question": "Why is there any inner experience at all?",
+      "status": "framing",
+      "asked": {
+        "year": 1714,
+        "approx": true,
+        "who": "Gottfried Leibniz, imagining a walk around inside a machine that perceives"
+      },
+      "scene": "In 1714 Gottfried Leibniz asked his readers to picture a machine that thinks and feels, enlarged until they could stroll into it as into a windmill. Inside they would find parts pushing other parts. Nowhere would they find a thing that explained perception. Swap the gears for neurons and philosophers are still standing in the mill.",
+      "known": "Changes in the brain and changes in experience go together with great reliability. In 2025 a team that included rival theorists published a test meant to put both sides at risk. Integrated information theory predicted steady synchrony at the back of the brain. Global workspace theory predicted a fresh burst at the front when a picture vanished. In 256 people, watched with three kinds of brain recording, neither turned up as promised. Each camp published its own reading of the result, and both have some explaining to do.",
+      "unknown": "Experiments like that find which activity accompanies experience. They leave open why anything should accompany it, and what kind of link it is. Experience might be the same thing as certain physical processes, or be produced by them, or be something further that physics leaves out. David Chalmers named this the hard problem in 1995. Others reject the label. They hold that once every report and reaction is explained, the feeling that something is left over will be explained too.",
+      "ideas": [
+        {
+          "id": "physicalism",
+          "name": "It is physical",
+          "text": "Experience is a physical process, much as heat is moving molecules. Physics seems to have no gaps where anything else could push, and brain injuries can alter any part of a mind. Nobody has shown why the process should feel like something."
+        },
+        {
+          "id": "dualism",
+          "name": "It is something extra",
+          "text": "Experience is real and is not contained in any physical description. This takes the gap at face value. Its trouble is as old as Elisabeth of Bohemia's letters to Descartes in 1643: how does something non-physical move a body?"
+        },
+        {
+          "id": "panpsychism",
+          "name": "It goes all the way down",
+          "text": "Some trace of experience belongs to matter itself, and brains combine it. Consciousness then never has to appear from nowhere. The hard part is the combining, since no one can say how tiny experiences add up to one person's."
+        },
+        {
+          "id": "illusionism",
+          "name": "The gap is an illusion",
+          "text": "The brain describes its own workings to itself as a private inner show, and philosophers such as Keith Frankish say that description is wrong. It turns the puzzle into ordinary science. Many object that seeming to feel pain is already pain."
+        }
+      ],
+      "settle": "No agreed experiment exists. A theory that said from physical facts alone who feels what, and was confirmed wherever people could report back, would win many over. Dualists and illusionists would still read the result in their own ways.",
+      "next": null,
+      "working": [
+        {
+          "who": "Cogitate Consortium",
+          "what": "Testing rival theories against each other, with predictions fixed in advance and the data open to all.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136/"
+        },
+        {
+          "who": "Giulio Tononi and colleagues, Wisconsin-Madison",
+          "what": "Developing integrated information theory and working out what it says about brains and computers.",
+          "url": "https://arxiv.org/abs/2412.04571"
+        },
+        {
+          "who": "Sussex Centre for Consciousness Science",
+          "what": "Studying how perception differs between people, and where the line lies between conscious and unconscious thought.",
+          "url": "https://www.sussex.ac.uk/research/centres/sussex-centre-for-consciousness-science/research/plm"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+          "by": "Cogitate Consortium and colleagues, Nature",
+          "year": 2025,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12137136/"
+        },
+        {
+          "title": "Facing Up to the Problem of Consciousness",
+          "by": "David Chalmers, Journal of Consciousness Studies",
+          "year": 1995,
+          "url": "https://web-archive.southampton.ac.uk/cogprints.org/316/"
+        },
+        {
+          "title": "Leibniz's Philosophy of Mind",
+          "by": "Stanford Encyclopedia of Philosophy, summer 2026 edition",
+          "year": 2026,
+          "url": "https://plato.stanford.edu/archives/sum2026/entries/leibniz-mind/"
+        },
+        {
+          "title": "Where Does Consciousness Come From? Two Neuroscience Theories Go Head-to-Head",
+          "by": "Scientific American",
+          "year": 2025,
+          "url": "https://www.scientificamerican.com/article/where-does-consciousness-come-from-two-neuroscience-theories-go-head-to-head/"
+        },
+        {
+          "title": "From cacophony to hierarchy: a principled framework for assessing AI consciousness",
+          "by": "Shamil Chandaria, Anil Seth and colleagues, with a survey of theories of mind",
+          "year": 2026,
+          "url": "https://arxiv.org/abs/2609.35618"
+        }
+      ],
+      "doors": [
+        {
+          "to": "machine-consciousness",
+          "why": "If experience is a matter of what a system does, a machine doing the same would have it. If it belongs to living matter, or lies beyond physics, copying behaviour copies nothing. Each answer to the hard problem gives its own verdict on machines."
+        },
+        {
+          "to": "anaesthesia",
+          "why": "Anaesthetics are the nearest thing to a switch for experience. Learning exactly what the drugs change would narrow down which brain processes matter. The hard problem of why those processes are accompanied by feeling would still be standing afterwards."
+        },
+        {
+          "to": "measurement",
+          "why": "Eugene Wigner, one of the pioneers of quantum physics, argued that its laws could not be stated consistently without a conscious mind. If so, experience would have a job in physics. Few physicists have followed him, and if measurement needs no mind the two puzzles are separate."
+        },
+        {
+          "to": "animal-minds",
+          "why": "Nobody can observe another creature's experience directly, and that is the hard problem at its most practical. A theory that explained why brains feel would also say which animals do. Until then, evidence from animals has to rest on behaviour and anatomy."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "sleep",
+      "field": "mind",
+      "name": "Sleep",
+      "question": "Why do animals have to sleep?",
+      "status": "open",
+      "asked": {
+        "year": -350,
+        "approx": true,
+        "who": "Aristotle, in On Sleep and Sleeplessness, asking what causes it"
+      },
+      "scene": "On King George Island, off Antarctica, chinstrap penguins guard their eggs from skuas and from each other's beaks. They nod off for no more than about four seconds at a time, over 10,000 times a day. Added together it comes to over eleven hours. The penguins cannot afford to sleep and have found a way to do it anyway.",
+      "known": "Going without is dangerous. In an experiment published in 1989, ten rats kept awake all died, or were put down when death seemed near, within 11 to 32 days. No anatomical cause was found. Sleep is also older than brains. Jellyfish, which have only a loose net of nerves, slow down at regular times and need extra rest after a disturbed night. In sleeping mice the contacts between brain cells shrink by about 18 per cent, then grow again during waking.",
+      "unknown": "Many things go on during sleep, and it is hard to tell which of them sleep is for. Rest is the obvious answer, but lying awake does not replace a lost night. A popular explanation held that sleep rinses waste from the brain. In 2024 a London team measured the clearance of a dye in mice and found it slower during sleep, and the two sides still argue over methods. No single task has been shown to be what makes staying awake fatal.",
+      "ideas": [
+        {
+          "id": "synapse-reset",
+          "name": "Turning down the volume",
+          "text": "Learning strengthens connections all day, and sleep trims them back so the brain can learn again. Electron microscope images of mouse brain show the shrinkage. The largest contacts are mostly spared, though, and new ones also form during sleep, so trimming cannot be the whole story."
+        },
+        {
+          "id": "cell-repair",
+          "name": "Repairing nerve cells",
+          "text": "Waking damages the DNA in nerve cells and sleep allows time to mend it. Recent work on jellyfish and sea anemones supports this. Repair also happens in cells that never sleep, so why nerves need unconsciousness is unclear."
+        },
+        {
+          "id": "energy-overflow",
+          "name": "Overloaded power units",
+          "text": "In fruit flies, the cells that bring on sleep react to electrons leaking from their mitochondria. That would tie sleep to breathing oxygen. The evidence is strongest for flies, and it explains the urge to sleep better than what sleep achieves."
+        },
+        {
+          "id": "waste-clearance",
+          "name": "Washing out waste",
+          "text": "Fluid moving through the sleeping brain carries off the debris of the day. That would give sleep one plain job. Measurements in mice now disagree about whether the flow speeds up or slows down in sleep."
+        }
+      ],
+      "settle": "Do the suspected job some other way in an animal kept awake. If it stayed healthy without sleep, that job is what sleep is for. If every candidate failed the test, sleep probably has several purposes at once.",
+      "next": null,
+      "working": [
+        {
+          "who": "Gero Miesenböck's group, Oxford",
+          "what": "Tracing how the state of mitochondria in fruit-fly nerve cells builds up the pressure to sleep.",
+          "url": "https://www.ox.ac.uk/news/2025-07-18-why-do-we-need-sleep-oxford-researchers-find-answer-may-lie-mitochondria"
+        },
+        {
+          "who": "Lior Appelbaum's group, Bar-Ilan University",
+          "what": "Measuring DNA damage and repair in sleeping jellyfish and sea anemones.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775026/"
+        },
+        {
+          "who": "Giulio Tononi and Chiara Cirelli, Wisconsin",
+          "what": "Measuring how connections between nerve cells shrink and grow across a night.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313037/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Sleep deprivation in the rat: III. Total sleep deprivation",
+          "by": "Carol Everson, Bernard Bergmann and Allan Rechtschaffen, Sleep",
+          "year": 1989,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2928622/"
+        },
+        {
+          "title": "Penguins obtain large quantities of sleep via seconds-long microsleeps",
+          "by": "Max Planck Society",
+          "year": 2023,
+          "url": "https://www.mpg.de/21169426/1127-orni-penguins-nesting-in-a-dangerous-environment-obtain-large-quantities-of-sleep-via-seconds-long-microsleeps-154562-x"
+        },
+        {
+          "title": "Ultrastructural evidence for synaptic scaling across the wake/sleep cycle",
+          "by": "Luisa de Vivo and colleagues, Science",
+          "year": 2017,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5313037/"
+        },
+        {
+          "title": "Brain clearance is reduced during sleep and anesthesia",
+          "by": "Andawei Miao and colleagues, Nature Neuroscience",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11156584"
+        },
+        {
+          "title": "On Sleep and Sleeplessness",
+          "by": "Aristotle, translated by J. I. Beare",
+          "year": -350,
+          "url": "https://classics.mit.edu/Aristotle/sleep.html"
+        }
+      ],
+      "doors": [
+        {
+          "to": "dreams",
+          "why": "If sleep exists to tidy the brain's connections, dreams may be what the tidying feels like from inside. If dreams turn out to have a job of their own, then that job is one more reason sleep cannot be skipped."
+        },
+        {
+          "to": "memory",
+          "why": "A night's sleep after learning makes a memory last longer. Whether sleep strengthens the right connections or weakens the wrong ones depends on how memories are stored, so an answer to either would sharpen the other."
+        },
+        {
+          "to": "ageing",
+          "why": "Both sleep and ageing are tied to damage building up in cells. If repair is what sleep is for, then failing sleep could be one of the causes of ageing."
+        },
+        {
+          "to": "complex-cells",
+          "why": "If sleep is a price paid for burning oxygen in mitochondria, its roots reach back to the moment one cell swallowed another and kept it as a power supply. The event that made complex cells would then also be why animals must rest."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "dreams",
+      "field": "mind",
+      "name": "Dreams",
+      "question": "What are dreams for, if they are for anything?",
+      "status": "open",
+      "asked": {
+        "year": -350,
+        "approx": true,
+        "who": "Aristotle, in On Dreams, asking which faculty of the soul they belong to"
+      },
+      "scene": "A young man asleep in a laboratory near Chicago was dreaming, and knew it. From outside the dream a voice asked him for eight minus six. He moved his eyes left and right twice, and the electrodes beside them recorded the answer. He had done a sum for someone awake without waking up.",
+      "known": "Four separate laboratories ran that experiment, with 36 people. Of 158 questions put to sleepers who had signalled that they knew they were dreaming, about 18 per cent got the right answer and most got no reply. Dreams happen outside REM (rapid eye movement) sleep too, though less often, and people report some of them as hardly more than a thought. In both kinds of sleep, a region at the back of the brain looks more awake when someone is dreaming. Certain brain injuries can end dreaming and leave REM sleep intact.",
+      "unknown": "Researchers can now say roughly when a person dreams. They cannot say what difference it makes. Sleep clearly helps memory, but the brain also replays the day during quiet waking, with no dream, so the dream itself may do nothing. Testing that is awkward, because nobody can remove the dream and keep the sleep. Outside rare lucid dreams, the only record is what people recall on waking, by which time most dreams are lost. No explanation of why dreams are so odd has won agreement.",
+      "ideas": [
+        {
+          "id": "by-product",
+          "name": "A by-product",
+          "text": "The sleeping brain fires for its own reasons and the mind makes a story of it. Many theories of sleep treat dreams this way, and no function has been proved. The theory has trouble with how often dreams draw on everyday life and its moods."
+        },
+        {
+          "id": "rehearsal",
+          "name": "Rehearsal",
+          "text": "Dreams let us practise danger safely, which would explain the chases and attacks in them. One 2026 review puts threats in only 8.5 to 20 per cent of dreams, and a diary study found no rise during the Covid pandemic."
+        },
+        {
+          "id": "memory-sorting",
+          "name": "Sorting the day",
+          "text": "Dreaming blends new memories with old ones. In a 2026 study of 20 people, puzzles that turned up in dreams were solved 42 per cent of the time next morning, against 17 for the rest. That does not prove the dream did the work."
+        },
+        {
+          "id": "overfitting",
+          "name": "Useful nonsense",
+          "text": "Brains, like artificial networks, can learn one day's lessons too narrowly, and strange dreams may loosen them. Erik Hoel's proposal explains why dreams are weird. It rests mostly on an analogy with machines so far."
+        }
+      ],
+      "settle": "Change the content of dreams without changing the sleep, in enough people, and see whether they learn, feel or cope differently. Sound cues and lucid dreamers are starting to make that possible.",
+      "next": null,
+      "working": [
+        {
+          "who": "Ken Paller's laboratory, Northwestern University",
+          "what": "Using sounds to steer dreams and exchanging signals with people who are asleep.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12875123/"
+        },
+        {
+          "who": "DREAM database, Monash University",
+          "what": "Pooling sleep recordings and dream reports from many laboratories so anyone can study them.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12350935/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Real-time dialogue between experimenters and dreamers during REM sleep",
+          "by": "Karen Konkoly and colleagues, Current Biology",
+          "year": 2021,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/"
+        },
+        {
+          "title": "On Dreams",
+          "by": "Aristotle, translated by J. I. Beare",
+          "year": -350,
+          "url": "https://classics.mit.edu/Aristotle/dreams.html"
+        },
+        {
+          "title": "The neuroscience of dreaming: neural mechanisms, phenomenological characteristics, and proposed functions",
+          "by": "Kehan Hu and Zengfeng Su, a review article",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845967/"
+        },
+        {
+          "title": "The Overfitted Brain: Dreams evolved to assist generalization",
+          "by": "Erik Hoel, Patterns",
+          "year": 2021,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8134940"
+        },
+        {
+          "title": "Dream engineering can help solve puzzling questions",
+          "by": "Northwestern University",
+          "year": 2026,
+          "url": "https://news.northwestern.edu/stories/2026/02/dream-engineering-can-help-solve-puzzling-questions"
+        }
+      ],
+      "doors": [
+        {
+          "to": "hard-problem",
+          "why": "A dreamer has a vivid world with almost nothing coming in through the senses, so experience can run on the brain's own activity. Comparing sleepers who dream with sleepers who do not is one of the cleanest ways to study the hard problem's physical side."
+        },
+        {
+          "to": "animal-minds",
+          "why": "Sleeping octopuses flash through the same skin patterns they use when awake, perhaps replaying the day. If that is dreaming, then dreams, and the inner life they imply, probably arose at least twice, in animals with no recent ancestor in common."
+        },
+        {
+          "to": "memory",
+          "why": "If dreams are memories being sorted, then what turns up in them is a readout of how the brain files its past. If dreams are noise, memory does its sorting elsewhere, and dream reports tell us little about it."
+        },
+        {
+          "to": "animal-navigation",
+          "why": "Cells that track where a rat is fire again in the same order while it sleeps, as if it were running the route once more. If dreams grew out of that replay, they may have begun as a way for animals to keep their maps."
+        },
+        {
+          "to": "machine-consciousness",
+          "why": "One theory of dreams borrows from machine learning: strange inputs stop a network from learning too narrowly. If brains and artificial networks need the same trick, that shows a shared method of learning. It would leave open whether machines experience anything."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "memory",
+      "field": "mind",
+      "name": "Memory",
+      "question": "What is a memory made of, and why does it last?",
+      "status": "open",
+      "asked": {
+        "year": 1904,
+        "approx": false,
+        "who": "Richard Semon, who named the physical trace of a memory the engram"
+      },
+      "scene": "In 2026 a team at the University of Tsukuba described putting mice into something like hibernation. While the animals lay cold and still, more than half of the connections between cells in part of the hippocampus disappeared. Then the mice warmed up again. They still remembered what they had learned before it began.",
+      "known": "Particular cells do carry particular memories. In 2013 researchers at MIT used light to wake a mouse's memory of one box while it got a shock in another. It then feared the first box, where nothing bad had ever happened. A cubic millimetre of mouse brain, mapped in 2025, holds over 200,000 cells and about 500 million connections. In a survey of 312 neuroscientists, 70.5 per cent agreed that long-term memory lies mainly in the pattern and strength of connections.",
+      "unknown": "That leaves nearly three in ten who did not agree, and there was no consensus on which features of the brain matter. Most proteins are replaced within months, yet a childhood memory can last a lifetime. Something must keep the pattern while its parts are swapped out. The Tsukuba mice add a second problem. More than half the connections there went and the memory stayed. Either those were not holding it or something guided them back, and most that regrew did so in the same places.",
+      "ideas": [
+        {
+          "id": "synapse-pattern",
+          "name": "Pattern of connections",
+          "text": "A memory is a set of strengthened links between cells. Cells that carry a memory do show stronger and denser links, and the 2026 mice kept certain clusters intact. It still has to explain how the strength outlives the molecules."
+        },
+        {
+          "id": "molecular-lock",
+          "name": "A molecule that renews itself",
+          "text": "Two proteins, KIBRA and PKMzeta, hold each other at strengthened connections and guide in their own replacements. Breaking the pair erased memories up to a month old in mice. Mice born without PKMzeta still remember, though, perhaps because a related protein stands in."
+        },
+        {
+          "id": "inside-cells",
+          "name": "Inside the cell",
+          "text": "The lasting record sits within the nerve cell, perhaps in how its DNA is packaged, and connections only express it. That would survive the loss of synapses. No one has yet read a specific memory out of a cell this way."
+        }
+      ],
+      "settle": "Read a memory from a preserved brain that the reader knew nothing about, or write one in by changing only the suspected ingredient. Doing it in a fly or a mouse would be enough.",
+      "next": null,
+      "working": [
+        {
+          "who": "University of Tsukuba, Japan",
+          "what": "Using artificial hibernation in mice to see which connections a memory can lose.",
+          "url": "https://www.biorxiv.org/content/10.64898/2025.12.09.692927.full.pdf"
+        },
+        {
+          "who": "Todd Sacktor and André Fenton, New York",
+          "what": "Testing whether the KIBRA and PKMzeta pair keeps old memories alive.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12803119/"
+        },
+        {
+          "who": "Allen Institute and the MICrONS team",
+          "what": "Linking a wiring map of mouse visual cortex to what each cell responds to.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11981939/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "What are memories made of? A survey of neuroscientists on the structural basis of long-term memory",
+          "by": "Ariel Zeleznikow-Johnston and colleagues, PLOS One",
+          "year": 2025,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12186944/"
+        },
+        {
+          "title": "Artificial hibernation reveals secrets of long-term memory",
+          "by": "International Institute for Integrative Sleep Medicine, University of Tsukuba",
+          "year": 2026,
+          "url": "https://wpi-iiis.tsukuba.ac.jp/news/3365/"
+        },
+        {
+          "title": "The Molecular Bond That Helps Secure Your Memories",
+          "by": "Quanta Magazine",
+          "year": 2025,
+          "url": "https://www.quantamagazine.org/the-molecular-bond-that-helps-secure-your-memories-20250507/"
+        },
+        {
+          "title": "Memory engrams: Recalling the past and imagining the future",
+          "by": "Sheena Josselyn and Susumu Tonegawa, Science",
+          "year": 2020,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7577560/"
+        },
+        {
+          "title": "Functional connectomics spanning multiple areas of mouse visual cortex",
+          "by": "The MICrONS Consortium, Nature",
+          "year": 2025,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11981939/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "sleep",
+          "why": "Sleep after learning helps new memories last. If memory is stored in the strength of connections, sleep may have to prune some without erasing what matters, and how it chooses is part of both puzzles."
+        },
+        {
+          "to": "ageing",
+          "why": "Every memory lives in material that is constantly replaced, and ageing is in part that replacement going wrong. If the molecule or structure that keeps memories were known, forgetting in old age might be treated apart from ageing itself."
+        },
+        {
+          "to": "body-shape",
+          "why": "Flatworms trained and then beheaded have been reported to show traces of the training after growing new heads. If that holds up, some memory lies outside the brain, perhaps in the same signals that tell a body what shape to rebuild."
+        },
+        {
+          "to": "machine-consciousness",
+          "why": "Artificial networks store what they learn in the strengths of connections, an idea borrowed from brains. If real memory turns out to live somewhere else, the comparison between brains and machines loses one of its main supports."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "anaesthesia",
+      "field": "mind",
+      "name": "Anaesthesia",
+      "question": "How do anaesthetics switch off awareness?",
+      "status": "open",
+      "asked": {
+        "year": 1846,
+        "approx": true,
+        "who": "Doctors in Boston, after William Morton's public demonstration of ether"
+      },
+      "scene": "On 16 October 1846, in a Boston operating theatre, a dentist named William Morton gave Gilbert Abbott ether to breathe from a glass globe. A surgeon then cut into the lump on Abbott's neck. Abbott lay still at first, then began to move and mutter. A report in the hospital's records says he felt scraping but no pain. Nobody knew why.",
+      "known": "The drugs that do this have almost nothing in common. One is xenon, a single atom that hardly reacts with anything. Around 1900 Hans Meyer and Charles Overton noticed that the better one dissolves in olive oil, the stronger it usually is. Ether even stops a Venus flytrap from snapping shut. Anaesthesia is also less complete than it looks. When 338 young adults were asked to squeeze a researcher's hand after being put under, 11 per cent did so. People who respond like this usually remember nothing.",
+      "unknown": "The targets of some drugs are well mapped. Propofol boosts the brain's main calming signal, and ketamine blocks one of its exciting ones. The gap lies between a drug sitting in a protein and a person ceasing to be there. The simple picture of a brain powered down is wrong. Ketamine leaves the cortex busy, and people it makes unresponsive can later report vivid experiences. Doctors also cannot be sure when awareness has gone. Someone who cannot move or remember may still have been present.",
+      "ideas": [
+        {
+          "id": "receptors",
+          "name": "Quieted receptors",
+          "text": "Anaesthetics slip into proteins on nerve cells and damp their signals. Mice with one altered receptor keep their reflexes under propofol and wake sooner, which is strong evidence. Different drugs use different receptors, so this alone does not explain why they all end in the same place."
+        },
+        {
+          "id": "lost-stability",
+          "name": "Networks losing balance",
+          "text": "In 2026 an MIT team found that propofol, ketamine and dexmedetomidine all made brain activity less stable. That could be the common step. The work was in animals, and it does not yet say why unstable activity should mean no awareness."
+        },
+        {
+          "id": "microtubules",
+          "name": "Inside the cell's skeleton",
+          "text": "Some anaesthetic gases bind to microtubules, the tiny tubes that stiffen cells. In one small test with a single gas, rats given a tube-stabilising drug took longer to pass out. The step from there to quantum theories of mind is contested."
+        }
+      ],
+      "settle": "A single measurable change that appears whenever awareness goes, whichever drug is used, and vanishes when it returns. Reversing that change alone, with the drug still in the blood, should wake the patient.",
+      "next": null,
+      "working": [
+        {
+          "who": "Earl Miller, Ila Fiete and colleagues, MIT",
+          "what": "Comparing how different anaesthetics upset the stability of brain activity.",
+          "url": "https://bcs.mit.edu/news/three-anesthesia-drugs-all-have-same-effect-brain-mit-researchers-find"
+        },
+        {
+          "who": "Richard Lennertz and colleagues, at ten hospitals",
+          "what": "Measuring how often anaesthetised patients can still respond, and which patients they are.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10375493"
+        },
+        {
+          "who": "Michael Wiest's laboratory, Wellesley College",
+          "what": "Testing whether drugs that stabilise microtubules delay loss of consciousness in rats.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11363512/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Connected consciousness after tracheal intubation in young adults: an international multicentre cohort study",
+          "by": "Richard Lennertz and colleagues, British Journal of Anaesthesia",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10375493"
+        },
+        {
+          "title": "Cellular and Microcircuit Mechanisms of Anesthetic Disruption of Conscious-State Organization",
+          "by": "Bernard Kordas, Cells, a review article",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511029/"
+        },
+        {
+          "title": "Ether Day Revisited: The Surgical Records of Edward Gilbert Abbott",
+          "by": "Paul Firth, Annals of Surgery Open",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10431558/"
+        },
+        {
+          "title": "Touch, light, wounding: how anaesthetics affect plant sensing abilities",
+          "by": "Andrej Pavlovič, Plant Cell Reports",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11586303/"
+        },
+        {
+          "title": "Three anesthesia drugs all have the same effect in the brain, MIT researchers find",
+          "by": "MIT Department of Brain and Cognitive Sciences",
+          "year": 2026,
+          "url": "https://bcs.mit.edu/news/three-anesthesia-drugs-all-have-same-effect-brain-mit-researchers-find"
+        }
+      ],
+      "doors": [
+        {
+          "to": "hard-problem",
+          "why": "An anaesthetic can take experience away and give it back the same day. Whatever the drugs change is a strong candidate for what experience depends on. Knowing it would still leave the hard problem: why that process comes with any feeling at all."
+        },
+        {
+          "to": "sleep",
+          "why": "Some anaesthetics work partly by switching on the brain's own sleep circuits, yet nobody can be shaken awake from deep anaesthesia. Where the two states differ shows what sleep keeps running that anaesthesia turns off."
+        },
+        {
+          "to": "origin-of-life",
+          "why": "Ether quiets a Venus flytrap as well as a person. If one mechanism is at work in both, whatever anaesthetics act on is older than nerves, and may belong to the basic machinery that early cells already possessed."
+        },
+        {
+          "to": "animal-minds",
+          "why": "An anaesthetic stops a fly from moving much as it stops a person. If researchers knew which change marks the loss of awareness in people, they could look for the same change in animals, and learn which had awareness to lose."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "machine-consciousness",
+      "field": "mind",
+      "name": "Machine Consciousness",
+      "question": "Could a machine ever be conscious?",
+      "status": "open",
+      "asked": {
+        "year": 1949,
+        "approx": true,
+        "who": "Geoffrey Jefferson, surgeon, in a London lecture on the mind of mechanical man"
+      },
+      "scene": "In June 1949 the brain surgeon Geoffrey Jefferson told an audience in London that no machine could be said to equal a brain until it wrote a sonnet because of something it felt. Two days later The Times quoted a reply from Alan Turing, who worked with an early computer in Manchester. In 1950 he answered Jefferson at length.",
+      "known": "Turing replied that we cannot check inside other people either, and politely assume they think. That courtesy is harder to extend to language programs, which learn from human descriptions of inner life. In 2023 nineteen researchers drew up 14 indicators from leading scientific theories. They judged that no system of the day was conscious, and saw no obvious technical barrier to building one that met the list. In a 2024 survey of 582 AI researchers, the middle estimate of the chance of machine experience was 1 per cent then and 70 per cent by 2100.",
+      "unknown": "The indicators work only if the theories behind them are right, and the theories contradict one another. Many assume that the right computation is enough, whatever it runs on. Others say it has to be the right kind of physical thing. A perfect simulation of a storm leaves everybody dry, and a simulated mind might be equally empty. Behaviour cannot decide between them, and there is no instrument that detects experience in people, animals or machines. Some philosophers conclude that we may never know.",
+      "ideas": [
+        {
+          "id": "right-computation",
+          "name": "The right computation",
+          "text": "Consciousness depends on how information is processed, so silicon would do as well as cells. Several leading theories can be written this way. Its weak point is the assumption itself, which has never been tested apart from living brains."
+        },
+        {
+          "id": "needs-life",
+          "name": "Only living things",
+          "text": "Anil Seth argues that consciousness is bound up with being a body that must keep itself alive. Every agreed case of consciousness is alive, which fits. Critics ask which feature of life is needed, and why it could not be built."
+        },
+        {
+          "id": "right-hardware",
+          "name": "The right physical structure",
+          "text": "Integrated information theory counts causes inside the hardware, so an ordinary digital computer has almost no consciousness whatever program it runs. The rule is precise. The theory is disputed, and it could rate a plain grid of linked parts above a far cleverer machine."
+        },
+        {
+          "id": "cannot-know",
+          "name": "No way to tell",
+          "text": "Tom McClelland holds that the evidence supports neither side and may never do so, and that agnosticism is the honest position. It avoids overclaiming in both directions. Critics object that somebody will still have to decide how such machines are treated."
+        }
+      ],
+      "settle": "Nothing available today could. It would take a theory of consciousness confirmed in people and animals, and general enough to apply to machines, or a way to replace parts of a brain with circuits and ask what changed.",
+      "next": null,
+      "working": [
+        {
+          "who": "Patrick Butlin, Robert Long and colleagues",
+          "what": "Drawing indicators of consciousness from scientific theories and checking AI systems against them.",
+          "url": "https://arxiv.org/abs/2308.08708"
+        },
+        {
+          "who": "Digital Consciousness Model, Rethink Priorities",
+          "what": "Combining many theories into one statistical estimate, and showing how much depends on the starting assumptions.",
+          "url": "https://arxiv.org/abs/2601.17060"
+        },
+        {
+          "who": "Shamil Chandaria (Google DeepMind), Anil Seth and colleagues",
+          "what": "Setting out rival requirements for consciousness in machines, from computation to hardware to living bodies.",
+          "url": "https://arxiv.org/abs/2609.35618"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+          "by": "Patrick Butlin, Robert Long and colleagues",
+          "year": 2023,
+          "url": "https://arxiv.org/abs/2308.08708"
+        },
+        {
+          "title": "Turing's Test, a Beautiful Thought Experiment",
+          "by": "Bernardo Gonçalves, on Jefferson and Turing in 1949",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2401.00009"
+        },
+        {
+          "title": "Subjective Experience in AI Systems: What Do AI Researchers and the Public Believe?",
+          "by": "Noemi Dreksler, Lucius Caviola and colleagues",
+          "year": 2025,
+          "url": "https://arxiv.org/abs/2506.11945"
+        },
+        {
+          "title": "Dissociating Artificial Intelligence from Artificial Consciousness",
+          "by": "Graham Findlay and colleagues",
+          "year": 2024,
+          "url": "https://arxiv.org/abs/2412.04571"
+        },
+        {
+          "title": "We may never be able to tell if AI becomes conscious, argues philosopher",
+          "by": "University of Cambridge",
+          "year": 2025,
+          "url": "https://www.cam.ac.uk/research/news/we-may-never-be-able-to-tell-if-ai-becomes-conscious-argues-philosopher"
+        }
+      ],
+      "doors": [
+        {
+          "to": "hard-problem",
+          "why": "Machines turn the hard problem into a practical one. If experience is nothing beyond the right processing, a machine could have it. If experience needs something more, no amount of processing will do, and knowing which is true means answering the hard problem first."
+        },
+        {
+          "to": "animal-minds",
+          "why": "Animals and machines are doubtful cases for opposite reasons. An octopus shares our cells and says nothing, while a language program talks fluently and shares none of our biology. A test trusted for animals may mislead for machines, and the reverse."
+        },
+        {
+          "to": "p-vs-np",
+          "why": "If minds are computations, conscious machines would face the same limits as any computer, and P versus NP describes some of those limits. A proof either way would help show what thinking machines could do quickly. It would say nothing about whether they feel."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "If consciousness can run on machines, the oldest minds in the galaxy may have been built, and searches should look for engineering as well as biology. If it needs living cells, a silent machine civilisation would have nobody at home."
+        }
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "animal-minds",
+      "field": "mind",
+      "name": "Animal Minds",
+      "question": "Which animals feel, and what is it like to be them?",
+      "status": "open",
+      "asked": {
+        "year": 1580,
+        "approx": true,
+        "who": "Michel de Montaigne, wondering who was amusing whom when he played with his cat"
+      },
+      "scene": "In a laboratory in London, bumblebees on their way to a feeding table were given small wooden balls. The balls held no food and led nowhere. The bees rolled them all the same, and came back to do it again. One bee did it 117 times. The researchers reported it as play.",
+      "known": "A striped reef fish, the cleaner wrasse, will scrape at a mark on its own throat after seeing it in a mirror, and seems to know its own face in a photograph. Some 45 bees took part in the ball study, and the young rolled more than the old, as in mammals. In April 2024 a group of scientists and philosophers signed a declaration in New York. It found strong support for consciousness in mammals and birds, and a realistic possibility in all animals with backbones and many without, including octopuses, crabs and insects.",
+      "unknown": "A realistic possibility is a long way from a yes. Behaviour that looks like pain could run in a small brain with nothing felt, and no measurement tells the two apart. Asking which animals resemble us favours apes and dogs, and an octopus, with most of its nerve cells in its arms, resembles nobody. Even if feeling were certain, its character would not be. Thomas Nagel argued in 1974 that no study of a bat's sonar says what it is like to be the bat.",
+      "ideas": [
+        {
+          "id": "widespread",
+          "name": "Old and widespread",
+          "text": "Feeling came early, perhaps with the first animals that learned from good and bad outcomes over half a billion years ago. It explains signs of it in such distant branches. Learning can also occur without awareness, even in people."
+        },
+        {
+          "id": "needs-cortex",
+          "name": "Only certain brains",
+          "text": "Consciousness needs particular circuits, such as those of the mammal cortex, or thoughts about one's own thoughts. Human brain injuries lend some support. Crows and octopuses manage clever things with very different wiring, which makes any such rule look narrow."
+        },
+        {
+          "id": "many-kinds",
+          "name": "Many kinds of mind",
+          "text": "Consciousness has several separate ingredients, and species have different amounts of each. This replaces a yes or no with a profile that can be studied. Sceptics reply that it still assumes there is somebody there to be profiled."
+        }
+      ],
+      "settle": "A marker of awareness proven in people, who can say what they felt, and then found or shown missing in other species. Agreement on that marker would decide which animals feel. What it is like for them may stay out of reach.",
+      "next": null,
+      "working": [
+        {
+          "who": "Jeremy Coller Centre for Animal Sentience, LSE",
+          "what": "Gathering evidence on which creatures feel, invertebrates included, and using it to shape laws and welfare codes.",
+          "url": "https://www.lse.ac.uk/sentience/news"
+        },
+        {
+          "who": "Lars Chittka's laboratory, Queen Mary University of London",
+          "what": "Testing bees for play, emotion and signs that they feel injury.",
+          "url": "https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html"
+        },
+        {
+          "who": "Osaka Metropolitan University",
+          "what": "Using mirrors and photographs to find out how much fish know about themselves.",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963968/"
+        }
+      ],
+      "help": [],
+      "sources": [
+        {
+          "title": "Cleaner fish recognize self in a mirror via self-face recognition like humans",
+          "by": "Masanori Kohda and colleagues, PNAS",
+          "year": 2023,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963968/"
+        },
+        {
+          "title": "First-ever study shows bumble bees 'play'",
+          "by": "Queen Mary University of London",
+          "year": 2022,
+          "url": "https://www.qmul.ac.uk/news/latest-news/2022/se/first-ever-study-shows-bumble-bees-play.html"
+        },
+        {
+          "title": "Insects and Other Animals Have Consciousness, Experts Declare",
+          "by": "Dan Falk, Quanta Magazine",
+          "year": 2024,
+          "url": "https://www.quantamagazine.org/insects-and-other-animals-have-consciousness-experts-declare-20240419/"
+        },
+        {
+          "title": "Neuroscience of animal consciousness: still agnostic after all",
+          "by": "Yoram Gutfreund, a sceptical review",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11496166/"
+        },
+        {
+          "title": "Michel de Montaigne",
+          "by": "Stanford Encyclopedia of Philosophy, on his Essays and his doubts about human superiority",
+          "year": 2026,
+          "url": "https://plato.stanford.edu/entries/montaigne/"
+        }
+      ],
+      "doors": [
+        {
+          "to": "machine-consciousness",
+          "why": "Working out whether a bee feels is practice for working out whether a machine does. The bee has nerves and a body but cannot speak. The machine may speak and have neither. Any test that handles both would be close to a real theory."
+        },
+        {
+          "to": "cambrian-explosion",
+          "why": "Eyes, limbs and complex brains appear in the fossil record within a short stretch of the Cambrian. If hunting and hiding then rewarded animals that could feel, inner experience may be as old as the shells and claws in those rocks."
+        },
+        {
+          "to": "whale-song",
+          "why": "Whales learn their songs from each other and change them over years. If the songs mean something to the singers, they would be rare evidence of what another animal's mind attends to. If they do not, clever sound needs no rich mind behind it."
+        },
+        {
+          "to": "are-we-alone",
+          "why": "An octopus is among the closest things to an alien that anyone has met, with a mind that evolved apart from ours. If we cannot tell what it feels, we should expect far more trouble with whatever may live on another planet."
+        }
+      ],
+      "checked": "2026-12-24"
+    }
+  ],
+  "answered": [
+    {
+      "id": "higgs-boson",
+      "field": "particles",
+      "name": "The Higgs Boson",
+      "question": "What gives the elementary particles their mass?",
+      "asked": 1964,
+      "answered": 2012,
+      "how": "In 1964 Robert Brout and François Englert, and separately Peter Higgs, proposed a field filling all of space that could lend particles mass. Higgs noted that it should have a particle of its own. On 4 July 2012 two teams at CERN announced they had found one, at about 125 GeV.",
+      "url": "https://arxiv.org/abs/1504.07217"
+    },
+    {
+      "id": "neuron-doctrine",
+      "field": "mind",
+      "name": "The Neuron",
+      "question": "Is the brain one continuous net or a crowd of separate cells?",
+      "asked": 1872,
+      "answered": 1955,
+      "how": "Joseph von Gerlach described the nervous system as one continuous net in 1872, and Camillo Golgi defended a version of it. Santiago Ramón y Cajal used Golgi's own stain and saw separate cells. Golgi and Cajal shared the 1906 Nobel Prize without settling it. In the mid-1950s electron microscopes showed a thin gap where one nerve cell meets the next.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1569502"
+    }
+  ]
+}
