@@ -1,40 +1,43 @@
 # Ten short films about The Map of the Unknown
 
-**Where this stands, 25 December 2026: paused. All ten scripts are written and checked. No film has been made yet.** Start here to carry on.
+**Where this stands, 25 December 2026: all ten films are made.** They have been checked by eye on one frame a second and round every cut, and their sound has been measured. Nobody has listened to them yet, and none has been posted.
 
 Rules for every film: portrait only, 1080 x 1920. Made from start to finish with code. Hook a stranger, give them a real piece of the unknown, then show the site. Every claim must be supported by `content/*.json`.
 
-| Script | Length | Voice | Planned to be made on |
-| --- | --- | --- | --- |
-| [01 Stay Awake](scripts/01-stay-awake.md) | 51.8 s | yes | laptop |
-| [02 One of These Comes Back](scripts/02-one-of-these-comes-back.md) | 76.8 s | yes | cloud |
-| [03 The Middle of the Night](scripts/03-the-middle-of-the-night.md) | 75 s | yes | laptop |
-| [04 Say Stop](scripts/04-say-stop.md) | 69 s | yes | cloud |
-| [05 One of These Lines Is False](scripts/05-one-of-these-lines-is-false.md) | 55 s | none | laptop |
-| [06 Weigh It](scripts/06-weigh-it.md) | 60 s | yes | cloud |
-| [07 One Second Is One Year](scripts/07-one-second-is-one-year.md) | 76 s | yes | laptop |
-| [08 Stops at 38](scripts/08-stops-at-38.md) | 60 s | yes | laptop |
-| [09 One More, Then Sleep](scripts/09-one-more-then-sleep.md) | 84 s | yes | cloud |
-| [10 The Music Box](scripts/10-the-music-box.md) | 60 s | none | cloud |
+| Film | Script | Length | Frames a second | Size | Voice | Time to draw |
+| --- | --- | --- | --- | --- | --- | --- |
+| [01 Stay Awake](films/01-stay-awake) | [script](scripts/01-stay-awake.md) | 51.8 s | 30 | 22 MB | yes | 10 min |
+| [02 One of These Comes Back](films/02-one-of-these-comes-back) | [script](scripts/02-one-of-these-comes-back.md) | 76.8 s | 60 | 89 MB | yes | 13 min |
+| [03 The Middle of the Night](films/03-the-middle-of-the-night) | [script](scripts/03-the-middle-of-the-night.md) | 75 s | 30 | 63 MB | yes | 15 min |
+| [04 Say Stop](films/04-say-stop) | [script](scripts/04-say-stop.md) | 69 s | 30 | 61 MB | yes | 10 min |
+| [05 One of These Lines Is False](films/05-one-of-these-lines-is-false) | [script](scripts/05-one-of-these-lines-is-false.md) | 55 s | 60 | 30 MB | none | 11 min |
+| [06 Weigh It](films/06-weigh-it) | [script](scripts/06-weigh-it.md) | 60 s | 30 | 56 MB | yes | 14 min |
+| [07 One Second Is One Year](films/07-one-second-is-one-year) | [script](scripts/07-one-second-is-one-year.md) | 76 s | 60 | 71 MB | yes | 15 min |
+| [08 Stops at 38](films/08-stops-at-38) | [script](scripts/08-stops-at-38.md) | 60 s | 30 | 75 MB | yes | 4 min |
+| [09 One More, Then Sleep](films/09-one-more-then-sleep) | [script](scripts/09-one-more-then-sleep.md) | 84 s | 30 | 86 MB | yes | 11 min |
+| [10 The Music Box](films/10-the-music-box) | [script](scripts/10-the-music-box.md) | 60 s | 30 | 54 MB | none | 13 min |
 
-The split is there to find out which side is faster. The laptop's five need no FluidSynth, which is awkward to set up on Windows. The films differ a lot in how heavy they are, so for a fair answer also time `node videos/kit/film.cjs <folder>` on both, with nothing else running.
+The times are from a cloud machine with four processor cores and no graphics card, with several films being drawn at once, so one film alone is faster. The plan was to make five of them on a laptop to see which side is faster. No laptop was connected, so the cloud made all ten and there is no comparison.
 
-## To carry on
-1. Take one film each. A script is complete alone: shots, words, voice lines with measured times, sound, numbers, sources, a list of checks, and production notes at the end.
-2. Run everything from the top folder of this repository. The tools are in `videos/kit/`:
-   - `canvas.cjs` turns a page that draws one frame at a time into a film, stills or a contact sheet. `kit.js` has small helpers for such pages.
-   - `finish.py` puts the sound on, sets the loudness, checks the file and makes contact sheets.
-   - `film.cjs` films the site in portrait, frame by frame. `FILM_GPU=1` and `FILM_CHANNEL=msedge` are for a computer with a graphics card and have not been tried.
-   - `say.py` makes the voice (Kokoro, free, local) and measures every line.
-   - `music-box/` is the finished tune for film 10, with a rough mix. `weigh-it/` is the galaxy and the string sound for film 06.
-3. Put finished films in `videos/final/`, which git ignores. Report how long each took to render, and its length.
+The title and caption to post with each film are under "Post" in its script. Switch on the "AI-generated" label when posting.
+
+## To make or change a film
+1. Build the site and run it at http://localhost:3100: `node scripts/dev-server.mjs dist 3100`.
+2. From the top folder of this repository run `videos/films/<name>/make.sh`. It makes everything from nothing: voice, footage of the site, picture, sound and cover. The finished film and its cover land in `videos/final/`, which git ignores. The top of each `make.sh` says how to redo only a part.
+3. It needs Node with Playwright, ffmpeg, FluidSynth with `FluidR3_GM.sf2`, and a Python with numpy, scipy, soundfile, mido, pillow and Kokoro (`~/tts/bin/python` unless told otherwise).
 4. Do not post any film. That is the owner's to do.
 
+The tools are in `videos/kit/`:
+- `canvas.cjs` turns a page that draws one frame at a time into a film, stills or a contact sheet. `kit.js` has small helpers for such pages.
+- `finish.py` puts the sound on, sets the loudness, checks the file and makes the cover and contact sheets.
+- `film.cjs` films the site in portrait, frame by frame. `FILM_GPU=1` and `FILM_CHANNEL=msedge` are for a computer with a graphics card and have not been tried.
+- `say.py` makes the voice (Kokoro, free, local) and measures every line.
+- `music-box/` is the tune for film 10. `weigh-it/` is the galaxy and the string sound for film 06.
+
 ## Known and not known
-- Every voice line was spoken with the real voice twice, and the lengths match the scripts.
-- Pictures were judged on stills. Nothing has been seen in motion.
-- Nobody has listened to any of the sound. It has only been measured, so the first cuts need a person's ear.
-- The hardest parts: the joins between the 3D sea, the flat map and the points in 03; the loop in 01; the turn at 41 to 51 seconds in 02.
+- Every film is 1080 x 1920 with the length its script asks for, at -14 LUFS, with no peak above -1 dBTP.
+- Every voice line was found in the finished sound at its planned time, louder than what is under it. Whether it sounds good is for a person's ear.
+- In 02 the picture is squeezed a little harder than in the others, to stay under 100 MB.
 
 ## The rest of this folder
 - `sketches/` has one folder per film with stills and the code that drew them. The stills show the look. Where a sketch and its script disagree, the script is right. The code is rough, and its paths point at a machine that is gone.
